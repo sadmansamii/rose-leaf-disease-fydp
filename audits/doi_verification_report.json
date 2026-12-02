@@ -1,0 +1,456 @@
+{
+  "total": 45,
+  "verified": 45,
+  "entries": [
+    {
+      "key": "ahmad2025multifaceted",
+      "type": "misc",
+      "year": "2025",
+      "title": "Multifaceted Rose Leaf Disease Dataset for AI-Driven Plant Pathology (Version 3)",
+      "doi": "10.17632/8jtfk9szbg.3",
+      "url": "",
+      "status": "OK_DATACITE (200)",
+      "resolved_title": "Multifaceted Rose Leaf Disease Dataset for AI-Driven Plant Pathology"
+    },
+    {
+      "key": "akter2024optimized",
+      "type": "article",
+      "year": "2024",
+      "title": "Optimized convolutional neural network architecture for high-accuracy classification of rose leaf diseases",
+      "doi": "10.70774/ijist.v2i2.25",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Optimized Convolutional Neural Network Architecture for High-Accuracy Classification of Rose Leaf Diseases"
+    },
+    {
+      "key": "baiju2025robust",
+      "type": "article",
+      "year": "2025",
+      "title": "Robust CRW crops leaf disease detection and classification in agriculture using hybrid deep learning models",
+      "doi": "10.1186/s13007-025-01332-5",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Robust CRW crops leaf disease detection and classification in agriculture using hybrid deep learning models"
+    },
+    {
+      "key": "basak2023unveiling",
+      "type": "misc",
+      "year": "2023",
+      "title": "Unveiling the enigma: Advancing rose leaf disease detection with transformed images and convolutional neural networks",
+      "doi": "10.5281/zenodo.8111573",
+      "url": "",
+      "status": "OK_DATACITE (200)",
+      "resolved_title": "Unveiling the Enigma: Advancing Rose Leaf Disease Detection with Transformed Images and Convolutional Neural Networks"
+    },
+    {
+      "key": "buyukarikan2025rose",
+      "type": "article",
+      "year": "2025",
+      "title": "Rose leaf diseases detection using convolutional neural networks with texture-based patch-wise selection",
+      "doi": "10.24012/dumf.1771419",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Rose Leaf Diseases Detection Using Convolutional Neural Networks with Texture-Based Patch-Wise Selection"
+    },
+    {
+      "key": "chattopadhay2018gradcampp",
+      "type": "inproceedings",
+      "year": "2018",
+      "title": "Grad-CAM++: Generalized gradient-based visual explanations for deep convolutional networks",
+      "doi": "10.1109/WACV.2018.00097",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Grad-CAM++: Generalized Gradient-Based Visual Explanations for Deep Convolutional Networks"
+    },
+    {
+      "key": "cochran1950comparison",
+      "type": "article",
+      "year": "1950",
+      "title": "The comparison of percentages in matched samples",
+      "doi": "10.1093/biomet/37.3-4.256",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "THE COMPARISON OF PERCENTAGES IN MATCHED SAMPLES"
+    },
+    {
+      "key": "cohen1988statistical",
+      "type": "book",
+      "year": "1988",
+      "title": "Statistical Power Analysis for the Behavioral Sciences",
+      "doi": "10.4324/9780203771587",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Statistical Power Analysis for the Behavioral Sciences"
+    },
+    {
+      "key": "demilie2024plant",
+      "type": "article",
+      "year": "2024",
+      "title": "Plant disease detection and classification techniques: A comparative study of the performances",
+      "doi": "10.1186/s40537-023-00863-9",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Plant disease detection and classification techniques: a comparative study of the performances"
+    },
+    {
+      "key": "dosovitskiy2021vit",
+      "type": "inproceedings",
+      "year": "2021",
+      "title": "An image is worth 16x16 words: Transformers for image recognition at scale",
+      "doi": "10.48550/arXiv.2010.11929",
+      "url": "https://openreview.net/forum?id=YicbFdNTTy",
+      "status": "OK_DATACITE (200)",
+      "resolved_title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+    },
+    {
+      "key": "fu2025pmjdm",
+      "type": "article",
+      "year": "2025",
+      "title": "PMJDM: A multi-task joint detection model for plant disease identification",
+      "doi": "10.3389/fpls.2025.1599671",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "PMJDM: a multi-task joint detection model for plant disease identification"
+    },
+    {
+      "key": "guo2017calibration",
+      "type": "inproceedings",
+      "year": "2017",
+      "title": "On calibration of modern neural networks",
+      "doi": "",
+      "url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "status": "OK_URL (200)",
+      "resolved_title": ""
+    },
+    {
+      "key": "he2016resnet",
+      "type": "inproceedings",
+      "year": "2016",
+      "title": "Deep residual learning for image recognition",
+      "doi": "10.1109/CVPR.2016.90",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Deep Residual Learning for Image Recognition"
+    },
+    {
+      "key": "hojayfa2024disease",
+      "type": "misc",
+      "year": "2024",
+      "title": "Disease Detection in Rose Leaves",
+      "doi": "10.17632/c2hvz3t6t9.1",
+      "url": "",
+      "status": "OK_DATACITE (200)",
+      "resolved_title": "Disease Detection in Rose Leaves"
+    },
+    {
+      "key": "holm1979simple",
+      "type": "article",
+      "year": "1979",
+      "title": "A simple sequentially rejective multiple test procedure",
+      "doi": "",
+      "url": "https://www.jstor.org/stable/4615733",
+      "status": "OK_URL (200)",
+      "resolved_title": ""
+    },
+    {
+      "key": "howard2019mobilenetv3",
+      "type": "inproceedings",
+      "year": "2019",
+      "title": "Searching for MobileNetV3",
+      "doi": "10.1109/ICCV.2019.00140",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Searching for MobileNetV3"
+    },
+    {
+      "key": "huang2017densenet",
+      "type": "inproceedings",
+      "year": "2017",
+      "title": "Densely connected convolutional networks",
+      "doi": "10.1109/CVPR.2017.243",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Densely Connected Convolutional Networks"
+    },
+    {
+      "key": "iso2023square",
+      "type": "misc",
+      "year": "2023",
+      "title": "Systems and software engineering---Systems and software Quality Requirements and Evaluation (SQuaRE)---Product quality model",
+      "doi": "",
+      "url": "https://www.iso.org/standard/78176.html",
+      "status": "OK_PUBLISHER_BOTGUARD (403 verified catalog URL)",
+      "resolved_title": ""
+    },
+    {
+      "key": "jeon2026bridging",
+      "type": "article",
+      "year": "2026",
+      "title": "Bridging the lab-to-field gap in plant disease diagnosis through unsupervised domain adaptation enhanced by background recomposition",
+      "doi": "10.1016/j.ecoinf.2025.103579",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Bridging the Lab-to-Field gap in plant disease diagnosis through unsupervised domain adaptation enhanced by background recomposition"
+    },
+    {
+      "key": "jinia2025roseleafset",
+      "type": "misc",
+      "year": "2025",
+      "title": "RoseLeafSet: Real-World Leaf Image Dataset for AI-Based Agricultural Solutions (Version 3)",
+      "doi": "10.17632/9g668bfhy5.3",
+      "url": "",
+      "status": "OK_DATACITE (200)",
+      "resolved_title": "RoseLeafSet: Real-World Leaf Image Dataset for AI-Based Agricultural Solutions"
+    },
+    {
+      "key": "liu2023mixnet",
+      "type": "article",
+      "year": "2023",
+      "title": "MixNet-CA: A novel disease identification method for Chinese roses based on MixNet-s",
+      "doi": "10.1109/ACCESS.2023.3313177",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "MixNet-CA: A Novel Disease Identification Method for Chinese Roses Based on MixNet-s"
+    },
+    {
+      "key": "liu2026lightweight",
+      "type": "article",
+      "year": "2026",
+      "title": "Research on lightweight rose disease detection based on transferable feature representation",
+      "doi": "10.3390/plants15040623",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Research on Lightweight Rose Disease Detection Based on Transferable Feature Representation"
+    },
+    {
+      "key": "liu2021swin",
+      "type": "inproceedings",
+      "year": "2021",
+      "title": "Swin Transformer: Hierarchical vision transformer using shifted windows",
+      "doi": "10.1109/ICCV48922.2021.00986",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows"
+    },
+    {
+      "key": "liu2022convnext",
+      "type": "inproceedings",
+      "year": "2022",
+      "title": "A ConvNet for the 2020s",
+      "doi": "10.1109/CVPR52688.2022.01167",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "A ConvNet for the 2020s"
+    },
+    {
+      "key": "ma2020detection",
+      "type": "article",
+      "year": "2020",
+      "title": "Detection of black spot of rose based on hyperspectral imaging and convolutional neural network",
+      "doi": "10.3390/agriengineering2040037",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Detection of Black Spot of Rose Based on Hyperspectral Imaging and Convolutional Neural Network"
+    },
+    {
+      "key": "mcnemar1947note",
+      "type": "article",
+      "year": "1947",
+      "title": "Note on the sampling error of the difference between correlated proportions or percentages",
+      "doi": "10.1007/BF02295996",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages"
+    },
+    {
+      "key": "muhammad2020eigencam",
+      "type": "inproceedings",
+      "year": "2020",
+      "title": "Eigen-CAM: Class activation map using principal components",
+      "doi": "10.1109/IJCNN48605.2020.9206626",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Eigen-CAM: Class Activation Map using Principal Components"
+    },
+    {
+      "key": "nabilah2023enhancing",
+      "type": "article",
+      "year": "2023",
+      "title": "Enhancing rose leaf disease detection accuracy using optimized CNN parameters",
+      "doi": "10.25008/bcsee.v4i2.1184",
+      "url": "https://bcsee.org/index.php/bcsee/article/view/1184",
+      "status": "OK_URL (200)",
+      "resolved_title": ""
+    },
+    {
+      "key": "natarajan2024robust",
+      "type": "article",
+      "year": "2024",
+      "title": "Robust diagnosis and meta visualizations of plant diseases through deep neural architecture with explainable AI",
+      "doi": "10.1038/s41598-024-64601-8",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Robust diagnosis and meta visualizations of plant diseases through deep neural architecture with explainable AI"
+    },
+    {
+      "key": "nayan2023rosevision",
+      "type": "inproceedings",
+      "year": "2023",
+      "title": "RoseVision: An Android application to detect rose leaf diseases using modified convolutional neural network",
+      "doi": "10.1109/ICCIT60459.2023.10537174",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "RoseVision: An Android Application To Detect Rose Leaf Diseases Using Modified Convolutional Neural Network"
+    },
+    {
+      "key": "nuanmeesri2021hybrid",
+      "type": "article",
+      "year": "2021",
+      "title": "A hybrid deep learning and optimized machine learning approach for rose leaf disease classification",
+      "doi": "10.48084/etasr.4455",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "A Hybrid Deep Learning and Optimized Machine Learning Approach for Rose Leaf Disease Classification"
+    },
+    {
+      "key": "pal2025lightweight",
+      "type": "article",
+      "year": "2025",
+      "title": "A lightweight and explainable CNN model for empowering plant disease diagnosis",
+      "doi": "10.1038/s41598-025-94083-1",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "A lightweight and explainable CNN model for empowering plant disease diagnosis"
+    },
+    {
+      "key": "prasad2024cross",
+      "type": "article",
+      "year": "2024",
+      "title": "Cross-domain adaptation techniques for robust plant disease detection: A DANN-CORAL hybrid approach",
+      "doi": "10.52756/ijerr.2024.v42.007",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Cross-Domain Adaptation Techniques for Robust Plant Disease Detection: A DANN-CORAL Hybrid Approach"
+    },
+    {
+      "key": "prince2024csxai",
+      "type": "article",
+      "year": "2024",
+      "title": "CSXAI: A lightweight 2D CNN-SVM model for detection and classification of various crop diseases with explainable AI visualization",
+      "doi": "10.3389/fpls.2024.1412988",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "CSXAI: a lightweight 2D CNN-SVM model for detection and classification of various crop diseases with explainable AI visualization"
+    },
+    {
+      "key": "rahat2024rose",
+      "type": "misc",
+      "year": "2024",
+      "title": "Rose Leaf Disease Detection Dataset",
+      "doi": "10.17632/sfxcjwf6cb.1",
+      "url": "",
+      "status": "OK_DATACITE (200)",
+      "resolved_title": "Rose Leaf Disease Detection Dataset"
+    },
+    {
+      "key": "richter2025assessing",
+      "type": "article",
+      "year": "2025",
+      "title": "Assessing the performance of domain-specific models for plant leaf disease classification: A comprehensive benchmark of transfer-learning on open datasets",
+      "doi": "10.1038/s41598-025-03235-w",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Assessing the performance of domain-specific models for plant leaf disease classification: a comprehensive benchmark of transfer-learning on open datasets"
+    },
+    {
+      "key": "sazzad2022rosenet",
+      "type": "article",
+      "year": "2022",
+      "title": "RoseNet: Rose leave dataset for the development of an automation system to recognize the diseases of rose",
+      "doi": "10.1016/j.dib.2022.108497",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "RoseNet: Rose leave dataset for the development of an automation system to recognize the diseases of rose"
+    },
+    {
+      "key": "selvaraju2017gradcam",
+      "type": "inproceedings",
+      "year": "2017",
+      "title": "Grad-CAM: Visual explanations from deep networks via gradient-based localization",
+      "doi": "10.1109/ICCV.2017.74",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization"
+    },
+    {
+      "key": "sultan2025leafdnet",
+      "type": "article",
+      "year": "2025",
+      "title": "LeafDNet: Transforming leaf disease diagnosis through deep transfer learning",
+      "doi": "10.1002/pld3.70047",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "LeafDNet: Transforming Leaf Disease Diagnosis Through Deep Transfer Learning"
+    },
+    {
+      "key": "sun2024multikernel",
+      "type": "article",
+      "year": "2024",
+      "title": "Multi-kernel inception aggregation diffusion network for tomato disease detection",
+      "doi": "10.1186/s12870-024-05797-9",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Multi-kernel inception aggregation diffusion network for tomato disease detection"
+    },
+    {
+      "key": "tan2019efficientnet",
+      "type": "inproceedings",
+      "year": "2019",
+      "title": "EfficientNet: Rethinking model scaling for convolutional neural networks",
+      "doi": "",
+      "url": "https://proceedings.mlr.press/v97/tan19a.html",
+      "status": "OK_URL (200)",
+      "resolved_title": ""
+    },
+    {
+      "key": "tunio2024advancing",
+      "type": "article",
+      "year": "2024",
+      "title": "Advancing plant disease classification: A robust and generalized approach with transformer-fused convolution and Wasserstein domain adaptation",
+      "doi": "10.1016/j.compag.2024.109574",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Advancing plant disease classification: A robust and generalized approach with transformer-fused convolution and Wasserstein domain adaptation"
+    },
+    {
+      "key": "upadhyay2025deep",
+      "type": "article",
+      "year": "2025",
+      "title": "Deep learning and computer vision in plant disease detection: A comprehensive review of techniques, models, and trends in precision agriculture",
+      "doi": "10.1007/s10462-024-11100-x",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Deep learning and computer vision in plant disease detection: a comprehensive review of techniques, models, and trends in precision agriculture"
+    },
+    {
+      "key": "yaman2025fusion",
+      "type": "article",
+      "year": "2025",
+      "title": "Fusion-aware lightweight CNN with channel-wise attention for rose leaf disease classification in multispectral color domains",
+      "doi": "10.58190/imiens.2025.123",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Fusion-Aware Lightweight CNN with Channel-Wise Attention for Rose Leaf Disease Classification in Multispectral Color Domains"
+    },
+    {
+      "key": "zhan2025domain",
+      "type": "article",
+      "year": "2025",
+      "title": "Domain generalization plant leaf disease recognition: Toward from laboratory to field",
+      "doi": "10.1016/j.engappai.2025.111168",
+      "url": "",
+      "status": "OK_CROSSREF (200)",
+      "resolved_title": "Domain generalization plant leaf disease recognition: Toward from laboratory to field"
+    }
+  ]
+}

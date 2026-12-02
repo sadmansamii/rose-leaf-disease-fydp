@@ -1,0 +1,290 @@
+[
+  {
+    "run_id": "convnext_tiny__pad_reflect__seed102",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.949
+  },
+  {
+    "run_id": "convnext_tiny__pad_reflect__seed102",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 64.437
+  },
+  {
+    "run_id": "convnext_tiny__pad_reflect__seed202",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.381
+  },
+  {
+    "run_id": "convnext_tiny__pad_reflect__seed202",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 61.62
+  },
+  {
+    "run_id": "convnext_tiny__pad_reflect__seed42",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.464
+  },
+  {
+    "run_id": "convnext_tiny__pad_reflect__seed42",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 66.197
+  },
+  {
+    "run_id": "densenet121__pad_reflect__seed102",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.949
+  },
+  {
+    "run_id": "densenet121__pad_reflect__seed102",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 54.577
+  },
+  {
+    "run_id": "densenet121__pad_reflect__seed202",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.733
+  },
+  {
+    "run_id": "densenet121__pad_reflect__seed202",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 57.042
+  },
+  {
+    "run_id": "densenet121__pad_reflect__seed42",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.841
+  },
+  {
+    "run_id": "densenet121__pad_reflect__seed42",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 59.155
+  },
+  {
+    "run_id": "efficientnet_b3__pad_reflect__seed102",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.41
+  },
+  {
+    "run_id": "efficientnet_b3__pad_reflect__seed102",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 58.803
+  },
+  {
+    "run_id": "efficientnet_b3__pad_reflect__seed202",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.572
+  },
+  {
+    "run_id": "efficientnet_b3__pad_reflect__seed202",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 61.62
+  },
+  {
+    "run_id": "efficientnet_b3__pad_reflect__seed42",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 96.924
+  },
+  {
+    "run_id": "efficientnet_b3__pad_reflect__seed42",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 64.437
+  },
+  {
+    "run_id": "efficientnet_b3__pad_zero__seed102",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 96.924
+  },
+  {
+    "run_id": "efficientnet_b3__pad_zero__seed102",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 61.268
+  },
+  {
+    "run_id": "efficientnet_b3__pad_zero__seed202",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.302
+  },
+  {
+    "run_id": "efficientnet_b3__pad_zero__seed202",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 64.789
+  },
+  {
+    "run_id": "efficientnet_b3__pad_zero__seed42",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 96.33
+  },
+  {
+    "run_id": "efficientnet_b3__pad_zero__seed42",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 64.085
+  },
+  {
+    "run_id": "mobilenet_v3_large__pad_reflect__seed102",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.273
+  },
+  {
+    "run_id": "mobilenet_v3_large__pad_reflect__seed102",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 63.028
+  },
+  {
+    "run_id": "mobilenet_v3_large__pad_reflect__seed202",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.219
+  },
+  {
+    "run_id": "mobilenet_v3_large__pad_reflect__seed202",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 61.268
+  },
+  {
+    "run_id": "mobilenet_v3_large__pad_reflect__seed42",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.895
+  },
+  {
+    "run_id": "mobilenet_v3_large__pad_reflect__seed42",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 58.099
+  },
+  {
+    "run_id": "resnet50__pad_reflect__seed102",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.219
+  },
+  {
+    "run_id": "resnet50__pad_reflect__seed102",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 59.507
+  },
+  {
+    "run_id": "resnet50__pad_reflect__seed202",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.003
+  },
+  {
+    "run_id": "resnet50__pad_reflect__seed202",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 67.958
+  },
+  {
+    "run_id": "resnet50__pad_reflect__seed42",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.111
+  },
+  {
+    "run_id": "resnet50__pad_reflect__seed42",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 58.451
+  },
+  {
+    "run_id": "swin_t__pad_reflect__seed102",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.273
+  },
+  {
+    "run_id": "swin_t__pad_reflect__seed102",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 54.93
+  },
+  {
+    "run_id": "swin_t__pad_reflect__seed202",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.057
+  },
+  {
+    "run_id": "swin_t__pad_reflect__seed202",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 58.803
+  },
+  {
+    "run_id": "swin_t__pad_reflect__seed42",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.651
+  },
+  {
+    "run_id": "swin_t__pad_reflect__seed42",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 59.859
+  },
+  {
+    "run_id": "vit_b_16__pad_reflect__seed102",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.895
+  },
+  {
+    "run_id": "vit_b_16__pad_reflect__seed102",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 54.225
+  },
+  {
+    "run_id": "vit_b_16__pad_reflect__seed202",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 98.273
+  },
+  {
+    "run_id": "vit_b_16__pad_reflect__seed202",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 60.563
+  },
+  {
+    "run_id": "vit_b_16__pad_reflect__seed42",
+    "split": "test",
+    "n": 1853,
+    "accuracy_pct": 97.679
+  },
+  {
+    "run_id": "vit_b_16__pad_reflect__seed42",
+    "split": "external",
+    "n": 284,
+    "accuracy_pct": 55.986
+  }
+]

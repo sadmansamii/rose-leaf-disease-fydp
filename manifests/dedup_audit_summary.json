@@ -1,0 +1,66 @@
+{
+  "raw_primary_decoded": 13305,
+  "corrupt_primary_skipped": 1,
+  "external_decoded": 284,
+  "primary_external_exact_sha256_matches": 0,
+  "primary_external_phash_overlap_clusters_removed": 0,
+  "primary_images_removed_for_external_overlap": 0,
+  "exact_sha256_duplicate_groups": 886,
+  "exact_sha256_excess_copies_removed": 956,
+  "phash_threshold": 2,
+  "total_dedup_clusters": 11394,
+  "multi_image_clusters": 1235,
+  "max_cluster_size": 14,
+  "mixed_label_clusters": 109,
+  "canonical_unique_primary_total": 12349,
+  "train_count": 8640,
+  "valid_count": 1856,
+  "test_count": 1853,
+  "cross_split_sha256_leakage": 0,
+  "cross_split_cluster_leakage": 0,
+  "min_train_test_phash_hamming": 4,
+  "per_class_split_counts": {
+    "Black Spot": {
+      "train": 2068,
+      "valid": 444,
+      "test": 443,
+      "external": 12
+    },
+    "Downy Mildew": {
+      "train": 757,
+      "valid": 163,
+      "test": 163,
+      "external": 108
+    },
+    "Fresh Leaf": {
+      "train": 2670,
+      "valid": 573,
+      "test": 572,
+      "external": 110
+    },
+    "Insect Hole": {
+      "train": 1237,
+      "valid": 266,
+      "test": 266,
+      "external": 35
+    },
+    "Powdery Mildew": {
+      "train": 658,
+      "valid": 142,
+      "test": 141,
+      "external": 19
+    },
+    "Rose Mosaic": {
+      "train": 677,
+      "valid": 145,
+      "test": 145,
+      "external": 0
+    },
+    "Rose Rust": {
+      "train": 573,
+      "valid": 123,
+      "test": 123,
+      "external": 0
+    }
+  }
+}

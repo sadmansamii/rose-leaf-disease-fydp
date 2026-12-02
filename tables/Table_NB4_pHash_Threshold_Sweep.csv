@@ -1,0 +1,7 @@
+phash_dH_threshold,total_images,total_clusters,singleton_clusters,multi_image_clusters,images_in_multi_clusters,excess_images_merged,largest_cluster_size,mixed_label_clusters
+0,12349,11913,11683,230,666,436,10,8
+2,12349,11394,10907,487,1442,955,13,105
+4,12349,9758,9068,690,3281,2591,646,195
+6,12349,7363,6685,678,5664,4986,3767,148
+8,12349,5156,4544,612,7805,7193,6111,67
+10,12349,3680,3129,551,9220,8669,7583,24

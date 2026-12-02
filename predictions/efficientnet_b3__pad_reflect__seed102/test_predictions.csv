@@ -1,0 +1,1854 @@
+filename,cluster_id,true_idx,true_label,pred_idx,pred_label,confidence,correct
+Black Spot_1000.jpg,3,0,Black Spot,0,Black Spot,0.9896297076671007,1
+Black Spot_1010.jpg,14,0,Black Spot,0,Black Spot,0.7205408163474203,1
+Black Spot_1027.jpg,31,0,Black Spot,0,Black Spot,0.9986651911574524,1
+Black Spot_1028.jpg,32,0,Black Spot,0,Black Spot,0.9985852590244446,1
+Black Spot_1043.jpg,49,0,Black Spot,0,Black Spot,0.9999076690845168,1
+Black Spot_1047.jpg,52,0,Black Spot,0,Black Spot,0.999998469381522,1
+Black Spot_1048.jpg,53,0,Black Spot,0,Black Spot,0.9999982213101497,1
+Black Spot_1051.jpg,57,0,Black Spot,0,Black Spot,0.8365590983646761,1
+Black Spot_107.jpg,77,0,Black Spot,0,Black Spot,0.9992861868494853,1
+Black Spot_1072.jpg,80,0,Black Spot,0,Black Spot,0.9999073211999332,1
+Black Spot_1093.jpg,103,0,Black Spot,0,Black Spot,0.9997231688986306,1
+Black Spot_1095.jpg,105,0,Black Spot,0,Black Spot,0.9999785799537065,1
+Black Spot_1098.jpg,108,0,Black Spot,0,Black Spot,0.9999920699529155,1
+Black Spot_11.jpg,110,0,Black Spot,0,Black Spot,0.9999919014172449,1
+Black Spot_1100.jpg,112,0,Black Spot,0,Black Spot,0.9999308136581154,1
+Black Spot_1102.jpg,114,0,Black Spot,0,Black Spot,0.9998746763203975,1
+Black Spot_1109.jpg,121,0,Black Spot,0,Black Spot,0.9990844947851618,1
+Black Spot_1123.jpg,136,0,Black Spot,0,Black Spot,0.9992580610789057,1
+Black Spot_1124.jpg,137,0,Black Spot,0,Black Spot,0.9998449365501566,1
+Black Spot_1127.jpg,140,0,Black Spot,0,Black Spot,0.9995859439099617,1
+Black Spot_1130.jpg,144,0,Black Spot,0,Black Spot,0.9994668091788105,1
+Black Spot_1143.jpg,156,0,Black Spot,0,Black Spot,0.9993859121872204,1
+Black Spot_115.jpg,163,0,Black Spot,0,Black Spot,0.9772939116650579,1
+Black Spot_1150.jpg,164,0,Black Spot,0,Black Spot,0.9985824815917399,1
+Black Spot_1152.jpg,166,0,Black Spot,0,Black Spot,0.9991038286736972,1
+Black Spot_1169.jpg,183,0,Black Spot,0,Black Spot,0.999630197487939,1
+Black Spot_1186.jpg,202,0,Black Spot,0,Black Spot,0.9906021570197151,1
+Black Spot_1188.jpg,204,0,Black Spot,0,Black Spot,0.9654300798536005,1
+Black Spot_119.jpg,206,0,Black Spot,0,Black Spot,0.9968015434313588,1
+Black Spot_1196.jpg,212,0,Black Spot,0,Black Spot,0.9996343446687099,1
+Black Spot_1197.jpg,213,0,Black Spot,0,Black Spot,0.9999383176905564,1
+Black Spot_1200.jpg,217,0,Black Spot,0,Black Spot,0.9994250289520791,1
+Black Spot_1223.jpg,239,0,Black Spot,0,Black Spot,0.9876467021521345,1
+Black Spot_1229.jpg,245,0,Black Spot,0,Black Spot,0.9999989439923378,1
+Black Spot_1231.jpg,248,0,Black Spot,0,Black Spot,0.9999433632973185,1
+Black Spot_1236.jpg,253,0,Black Spot,0,Black Spot,0.9988752688507001,1
+Black Spot_1237.jpg,254,0,Black Spot,0,Black Spot,0.9998758176987566,1
+Black Spot_124.jpg,257,0,Black Spot,0,Black Spot,0.9994797768293967,1
+Black Spot_1245.jpg,261,0,Black Spot,0,Black Spot,0.9984819191309755,1
+Black Spot_1255.jpg,269,0,Black Spot,0,Black Spot,0.9948385369794305,1
+Black Spot_1258.jpg,272,0,Black Spot,0,Black Spot,0.9997104161280731,1
+Black Spot_1274.jpg,290,0,Black Spot,0,Black Spot,0.9987927940957979,1
+Black Spot_1282.jpg,298,0,Black Spot,0,Black Spot,0.9994514277529437,1
+Black Spot_1289.JPG,305,0,Black Spot,0,Black Spot,0.9999051732157674,1
+Black Spot_1292.JPG,309,0,Black Spot,0,Black Spot,0.9992656763686,1
+Black Spot_1297.JPG,314,0,Black Spot,0,Black Spot,0.9997802664059284,1
+Black Spot_1299.JPG,316,0,Black Spot,0,Black Spot,0.9999281245881568,1
+Black Spot_1301.JPG,320,0,Black Spot,0,Black Spot,0.9999865890766106,1
+Black Spot_1304.JPG,323,0,Black Spot,0,Black Spot,0.9997772330152631,1
+Black Spot_1312.JPG,332,0,Black Spot,0,Black Spot,0.9998025485473349,1
+Black Spot_1315.JPG,335,0,Black Spot,0,Black Spot,0.9986775851351885,1
+Black Spot_132.jpg,340,0,Black Spot,0,Black Spot,0.9997706411991502,1
+Black Spot_1321.jpg,342,0,Black Spot,0,Black Spot,0.9944471552617291,1
+Black Spot_1332.jpg,354,0,Black Spot,0,Black Spot,0.9284012060752064,1
+Black Spot_1341.JPG,363,0,Black Spot,0,Black Spot,0.9995592193831738,1
+Black Spot_1347.JPG,369,0,Black Spot,0,Black Spot,0.9985906000571739,1
+Black Spot_1358.JPG,381,0,Black Spot,0,Black Spot,0.9999631783287866,1
+Black Spot_137.jpg,393,0,Black Spot,0,Black Spot,0.9996082098121417,1
+Black Spot_1374.jpg,398,0,Black Spot,0,Black Spot,0.6354869392854542,1
+Black Spot_1376.JPG,400,0,Black Spot,0,Black Spot,0.9931851166532917,1
+Black Spot_1385.jpg,410,0,Black Spot,3,Insect Hole,0.9828214953211611,0
+Black Spot_1390.JPG,416,0,Black Spot,0,Black Spot,0.9986960531044554,1
+Black Spot_140.jpg,427,0,Black Spot,0,Black Spot,0.999548649507211,1
+Black Spot_1401.JPG,429,0,Black Spot,0,Black Spot,0.998653532142897,1
+Black Spot_1403.JPG,431,0,Black Spot,0,Black Spot,0.9999473548472981,1
+Black Spot_1415.JPG,444,0,Black Spot,0,Black Spot,0.9954804840965442,1
+Black Spot_1432.JPG,463,0,Black Spot,0,Black Spot,0.9712493701047948,1
+Black Spot_1442.JPG,474,0,Black Spot,0,Black Spot,0.9998909741349844,1
+Black Spot_1446.JPG,478,0,Black Spot,0,Black Spot,0.9637928164552171,1
+Black Spot_1454.JPG,487,0,Black Spot,0,Black Spot,0.9967964245689633,1
+Black Spot_1455.JPG,488,0,Black Spot,0,Black Spot,0.9993130749805168,1
+Black Spot_1459.JPG,492,0,Black Spot,0,Black Spot,0.9991281387954913,1
+Black Spot_1462.jpg,496,0,Black Spot,0,Black Spot,0.7285714754732403,1
+Black Spot_1463.jpg,497,0,Black Spot,0,Black Spot,0.5268076585771037,1
+Black Spot_1465.JPG,499,0,Black Spot,0,Black Spot,0.9998221427078564,1
+Black Spot_1493.JPG,529,0,Black Spot,0,Black Spot,0.9998443046969934,1
+Black Spot_1498.JPG,534,0,Black Spot,0,Black Spot,0.9999333413346705,1
+Black Spot_150.jpg,537,0,Black Spot,0,Black Spot,0.9991559969240447,1
+Black Spot_1513.JPG,552,0,Black Spot,0,Black Spot,0.9999633492632732,1
+Black Spot_1515.JPG,554,0,Black Spot,0,Black Spot,0.9987962470340387,1
+Black Spot_1529.jpg,569,0,Black Spot,0,Black Spot,0.9983709496728017,1
+Black Spot_1530.JPG,571,0,Black Spot,0,Black Spot,0.9999867424013429,1
+Black Spot_1544.JPG,586,0,Black Spot,0,Black Spot,0.9997205632569747,1
+Black Spot_1549.JPG,591,0,Black Spot,0,Black Spot,0.9988734809692122,1
+Black Spot_1553.JPG,596,0,Black Spot,1,Downy Mildew,0.7389789086084693,0
+Black Spot_1560.JPG,604,0,Black Spot,0,Black Spot,0.9768037414367897,1
+Black Spot_1577.JPG,622,0,Black Spot,0,Black Spot,0.9543360406315874,1
+Black Spot_1578.JPG,623,0,Black Spot,0,Black Spot,0.9948365938074013,1
+Black Spot_1580.JPG,626,0,Black Spot,0,Black Spot,0.9857412227034976,1
+Black Spot_1593.JPG,640,0,Black Spot,0,Black Spot,0.9977601400352619,1
+Black Spot_1598.JPG,645,0,Black Spot,0,Black Spot,0.998761007193517,1
+Black Spot_1612.JPG,662,0,Black Spot,0,Black Spot,0.999773247235547,1
+Black Spot_1614.JPG,664,0,Black Spot,0,Black Spot,0.9999108628144444,1
+Black Spot_1621.JPG,672,0,Black Spot,0,Black Spot,0.9263055118782397,1
+Black Spot_1648.JPG,701,0,Black Spot,0,Black Spot,0.9975269015017059,1
+Black Spot_1653.JPG,707,0,Black Spot,0,Black Spot,0.9969032680772782,1
+Black Spot_1655.JPG,709,0,Black Spot,0,Black Spot,0.9985578250146352,1
+Black Spot_1661.JPG,716,0,Black Spot,0,Black Spot,0.999953030787806,1
+Black Spot_1662.jpg,717,0,Black Spot,0,Black Spot,0.9896162881791805,1
+Black Spot_1664.JPG,719,0,Black Spot,0,Black Spot,0.9983216522203996,1
+Black Spot_1716.jpg,777,0,Black Spot,0,Black Spot,0.9908480068812826,1
+Black Spot_1718.jpg,778,0,Black Spot,1,Downy Mildew,0.6782172601312044,0
+Black Spot_1744.jpg,806,0,Black Spot,3,Insect Hole,0.8434049427343286,0
+Black Spot_1747.jpg,809,0,Black Spot,3,Insect Hole,0.9942738481055231,0
+Black Spot_1749.jpg,811,0,Black Spot,0,Black Spot,0.8045508074999631,1
+Black Spot_1760.JPG,824,0,Black Spot,0,Black Spot,0.9999906023833338,1
+Black Spot_1767.JPG,830,0,Black Spot,0,Black Spot,0.9992534658729016,1
+Black Spot_1772.JPG,836,0,Black Spot,0,Black Spot,0.9987658048142036,1
+Black Spot_1773.JPG,837,0,Black Spot,0,Black Spot,0.9976455706012263,1
+Black Spot_1786.JPG,850,0,Black Spot,0,Black Spot,0.9949727814660017,1
+Black Spot_1795.jpg,860,0,Black Spot,0,Black Spot,0.9987008535700101,1
+Black Spot_1796.jpg,861,0,Black Spot,0,Black Spot,0.9993593821653882,1
+Black Spot_1798.jpg,863,0,Black Spot,0,Black Spot,0.9808046387401602,1
+Black Spot_1803.jpg,870,0,Black Spot,0,Black Spot,0.9940227828805454,1
+Black Spot_1805.jpg,872,0,Black Spot,0,Black Spot,0.9976309558548249,1
+Black Spot_1814.JPG,880,0,Black Spot,0,Black Spot,0.9968923045379803,1
+Black Spot_1817.JPG,883,0,Black Spot,0,Black Spot,0.9984623178777496,1
+Black Spot_1820.JPG,887,0,Black Spot,0,Black Spot,0.9983708014450754,1
+Black Spot_1821.JPG,888,0,Black Spot,0,Black Spot,0.9986869713185689,1
+Black Spot_1822.JPG,889,0,Black Spot,0,Black Spot,0.9997238343256545,1
+Black Spot_1823.JPG,890,0,Black Spot,0,Black Spot,0.9999695477411895,1
+Black Spot_1828.JPG,895,0,Black Spot,0,Black Spot,0.9780868728558386,1
+Black Spot_183.jpg,897,0,Black Spot,0,Black Spot,0.9982561428183321,1
+Black Spot_1835.JPG,902,0,Black Spot,0,Black Spot,0.9999998828078147,1
+Black Spot_1836.JPG,903,0,Black Spot,0,Black Spot,0.9998350536777523,1
+Black Spot_1838.JPG,905,0,Black Spot,0,Black Spot,0.995645522245714,1
+Black Spot_1840.JPG,907,0,Black Spot,0,Black Spot,0.9992631172227457,1
+Black Spot_1855.jpg,923,0,Black Spot,0,Black Spot,0.9984798246134476,1
+Black Spot_1879.JPG,949,0,Black Spot,0,Black Spot,0.9997154327497593,1
+Black Spot_1880.JPG,951,0,Black Spot,0,Black Spot,0.9980528592596076,1
+Black Spot_1886.JPG,956,0,Black Spot,0,Black Spot,0.9999260422777747,1
+Black Spot_1895.JPG,965,0,Black Spot,0,Black Spot,0.9998129729429891,1
+Black Spot_1918.JPG,989,0,Black Spot,0,Black Spot,0.9974887150819728,1
+Black Spot_1925.jpg,997,0,Black Spot,0,Black Spot,0.9980453258504027,1
+Black Spot_1927.jpg,999,0,Black Spot,0,Black Spot,0.9947808807569017,1
+Black Spot_1928.jpg,1000,0,Black Spot,0,Black Spot,0.9957371940870499,1
+Black Spot_1936.jpg,1008,0,Black Spot,0,Black Spot,0.9973918089957227,1
+Black Spot_1938.jpg,1010,0,Black Spot,0,Black Spot,0.9983361460213886,1
+Black Spot_1939.jpg,1011,0,Black Spot,0,Black Spot,0.9952631093681821,1
+Black Spot_194.jpg,1012,0,Black Spot,0,Black Spot,0.9963288136334221,1
+Black Spot_1940.jpg,1013,0,Black Spot,0,Black Spot,0.9970526824990366,1
+Black Spot_1941.jpg,1014,0,Black Spot,0,Black Spot,0.9993615560631542,1
+Black Spot_1963.JPG,1037,0,Black Spot,0,Black Spot,0.9997703732826844,1
+Black Spot_1967.JPG,314,0,Black Spot,0,Black Spot,0.9995356817802802,1
+Black Spot_1971.JPG,1045,0,Black Spot,0,Black Spot,0.9999886672265823,1
+Black Spot_1972.JPG,1046,0,Black Spot,0,Black Spot,0.9994771767874113,1
+Black Spot_1981.JPG,1055,0,Black Spot,0,Black Spot,0.9995755371501178,1
+Black Spot_1984.JPG,1058,0,Black Spot,0,Black Spot,0.9977315525844079,1
+Black Spot_199.jpg,1063,0,Black Spot,0,Black Spot,0.9999120162942072,1
+Black Spot_1995.jpg,1068,0,Black Spot,0,Black Spot,0.999704593595192,1
+Black Spot_2000.jpg,1076,0,Black Spot,0,Black Spot,0.9979262785494218,1
+Black Spot_2004.jpg,1080,0,Black Spot,0,Black Spot,0.9987875526174509,1
+Black Spot_2005.jpg,1081,0,Black Spot,0,Black Spot,0.9941522685147204,1
+Black Spot_2008.jpg,1084,0,Black Spot,0,Black Spot,0.9961816412390369,1
+Black Spot_202.jpg,1097,0,Black Spot,0,Black Spot,0.9973504516891479,1
+Black Spot_2029.JPG,1107,0,Black Spot,0,Black Spot,0.9997303028504376,1
+Black Spot_2034.JPG,1113,0,Black Spot,0,Black Spot,0.9989762047548958,1
+Black Spot_2035.JPG,314,0,Black Spot,0,Black Spot,0.9997013146272652,1
+Black Spot_2037.JPG,1114,0,Black Spot,0,Black Spot,0.9999427027259111,1
+Black Spot_2043.JPG,1121,0,Black Spot,0,Black Spot,0.9989451921302787,1
+Black Spot_2069.jpg,1144,0,Black Spot,0,Black Spot,0.9960276474617471,1
+Black Spot_2080.JPG,1156,0,Black Spot,0,Black Spot,0.999598350965104,1
+Black Spot_2081.JPG,1173,0,Black Spot,0,Black Spot,0.9930381790147437,1
+Black Spot_2092.jpg,1167,0,Black Spot,0,Black Spot,0.9465916113270926,1
+Black Spot_2098.jpg,1173,0,Black Spot,0,Black Spot,0.9996170307874018,1
+Black Spot_2100.jpg,1177,0,Black Spot,0,Black Spot,0.9996413374268939,1
+Black Spot_212.jpg,1197,0,Black Spot,0,Black Spot,0.999154521205135,1
+Black Spot_2125.jpg,1203,0,Black Spot,0,Black Spot,0.9997506361377414,1
+Black Spot_2129.jpg,1207,0,Black Spot,0,Black Spot,0.8013773698018284,1
+Black Spot_213.jpg,1208,0,Black Spot,0,Black Spot,0.9980466682133528,1
+Black Spot_2133.jpg,1211,0,Black Spot,0,Black Spot,0.9988213862556411,1
+Black Spot_2144.jpg,1222,0,Black Spot,0,Black Spot,0.6328647843658083,1
+Black Spot_2153.jpg,1232,0,Black Spot,0,Black Spot,0.9755889993080762,1
+Black Spot_2154.jpg,1233,0,Black Spot,3,Insect Hole,0.7330174277081674,0
+Black Spot_2158.jpg,1237,0,Black Spot,0,Black Spot,0.9999853208053443,1
+Black Spot_2159.jpg,1238,0,Black Spot,0,Black Spot,0.999314657111639,1
+Black Spot_2160.jpg,1237,0,Black Spot,0,Black Spot,0.9985999794625431,1
+Black Spot_2172.jpg,1250,0,Black Spot,0,Black Spot,0.7208166441598651,1
+Black Spot_2175.jpg,1253,0,Black Spot,3,Insect Hole,0.7599970755135143,0
+Black Spot_2178.jpg,1256,0,Black Spot,0,Black Spot,0.9961725485603581,1
+Black Spot_2180.jpg,1259,0,Black Spot,0,Black Spot,0.9979492562129981,1
+Black Spot_2199.jpg,1278,0,Black Spot,0,Black Spot,0.9956875770382276,1
+Black Spot_22.jpg,1279,0,Black Spot,0,Black Spot,0.9992369795227425,1
+Black Spot_2203.jpg,1284,0,Black Spot,0,Black Spot,0.967367937370932,1
+Black Spot_2216.jpg,1295,0,Black Spot,0,Black Spot,0.789450573848701,1
+Black Spot_2218.jpg,1297,0,Black Spot,0,Black Spot,0.9937101378692008,1
+Black Spot_2225.jpg,1304,0,Black Spot,0,Black Spot,0.985909803986061,1
+Black Spot_2232.jpg,1311,0,Black Spot,0,Black Spot,0.9786843186967594,1
+Black Spot_2236.jpg,1173,0,Black Spot,0,Black Spot,0.9791586656006148,1
+Black Spot_2262.jpg,1341,0,Black Spot,0,Black Spot,0.4733448868202768,1
+Black Spot_2273.jpg,1351,0,Black Spot,0,Black Spot,0.9983824024857936,1
+Black Spot_2293.jpg,1371,0,Black Spot,0,Black Spot,0.5227709318111317,1
+Black Spot_2303.jpg,1379,0,Black Spot,0,Black Spot,0.987007177433204,1
+Black Spot_2306.jpg,1381,0,Black Spot,3,Insect Hole,0.9602326376460741,0
+Black Spot_2320.jpg,1395,0,Black Spot,0,Black Spot,0.6227530453972464,1
+Black Spot_2323.jpg,1259,0,Black Spot,0,Black Spot,0.9959193283671799,1
+Black Spot_2325.jpg,1399,0,Black Spot,0,Black Spot,0.9718253361125536,1
+Black Spot_2357.jpg,1427,0,Black Spot,0,Black Spot,0.9927798160326127,1
+Black Spot_2363.jpg,1434,0,Black Spot,0,Black Spot,0.975281543138335,1
+Black Spot_2368.jpg,1439,0,Black Spot,0,Black Spot,0.6528286854998934,1
+Black Spot_2369.jpg,1440,0,Black Spot,0,Black Spot,0.5096824804952063,1
+Black Spot_2384.jpg,1456,0,Black Spot,0,Black Spot,0.6490472517807195,1
+Black Spot_2385.jpg,1457,0,Black Spot,0,Black Spot,0.9977817781007575,1
+Black Spot_2389.jpg,1461,0,Black Spot,0,Black Spot,0.9717067873145563,1
+Black Spot_2397.jpg,1467,0,Black Spot,0,Black Spot,0.9938043914669105,1
+Black Spot_24.jpg,1470,0,Black Spot,0,Black Spot,0.9947691410607988,1
+Black Spot_240.jpg,1471,0,Black Spot,0,Black Spot,0.9899398434232117,1
+Black Spot_2410.jpg,1481,0,Black Spot,0,Black Spot,0.927751452390513,1
+Black Spot_2428.jpg,1493,0,Black Spot,0,Black Spot,0.9773595301600748,1
+Black Spot_2431.jpg,1496,0,Black Spot,0,Black Spot,0.6885179840588403,1
+Black Spot_244.jpg,1504,0,Black Spot,0,Black Spot,0.9994278338631534,1
+Black Spot_2440.jpg,1173,0,Black Spot,0,Black Spot,0.996633277200566,1
+Black Spot_2445.jpg,1509,0,Black Spot,0,Black Spot,0.9970228231757978,1
+Black Spot_2451.jpg,1514,0,Black Spot,0,Black Spot,0.9419752479693774,1
+Black Spot_2458.jpg,1520,0,Black Spot,0,Black Spot,0.9984379264233746,1
+Black Spot_2466.jpg,1529,0,Black Spot,0,Black Spot,0.9998142599074133,1
+Black Spot_2473.jpg,1536,0,Black Spot,0,Black Spot,0.9990056228031595,1
+Black Spot_2479.jpg,1540,0,Black Spot,0,Black Spot,0.647860676803847,1
+Black Spot_2484.jpg,1544,0,Black Spot,0,Black Spot,0.9982715557291548,1
+Black Spot_2486.jpg,1496,0,Black Spot,0,Black Spot,0.9993642273654281,1
+Black Spot_249.jpg,1549,0,Black Spot,0,Black Spot,0.9999221039350856,1
+Black Spot_2492.jpg,1552,0,Black Spot,0,Black Spot,0.9657334655015265,1
+Black Spot_2494.jpg,1554,0,Black Spot,0,Black Spot,0.8683993085199156,1
+Black Spot_2495.jpg,1555,0,Black Spot,0,Black Spot,0.966661809624643,1
+Black Spot_2499.jpg,1558,0,Black Spot,0,Black Spot,0.9890865349433301,1
+Black Spot_2502.jpg,1562,0,Black Spot,2,Fresh Leaf,0.7477482735748818,0
+Black Spot_2506.jpg,1173,0,Black Spot,0,Black Spot,0.9765968519546935,1
+Black Spot_2507.jpg,1564,0,Black Spot,0,Black Spot,0.9946426437924417,1
+Black Spot_2513.jpg,1570,0,Black Spot,0,Black Spot,0.9996694246595645,1
+Black Spot_2524.jpg,1581,0,Black Spot,2,Fresh Leaf,0.7392543951892527,0
+Black Spot_2529.jpg,1586,0,Black Spot,0,Black Spot,0.9999880939080134,1
+Black Spot_253.jpg,1587,0,Black Spot,0,Black Spot,0.9984657100585821,1
+Black Spot_2542.jpg,1601,0,Black Spot,0,Black Spot,0.889381068197184,1
+Black Spot_2548.jpg,1607,0,Black Spot,0,Black Spot,0.836648699469981,1
+Black Spot_2549.jpg,1608,0,Black Spot,0,Black Spot,0.9996040441412449,1
+Black Spot_2554.jpg,1614,0,Black Spot,0,Black Spot,0.9963131623043352,1
+Black Spot_2557.jpg,1617,0,Black Spot,0,Black Spot,0.9876497390230983,1
+Black Spot_256.jpg,1620,0,Black Spot,0,Black Spot,0.9957910598127919,1
+Black Spot_2564.jpg,1625,0,Black Spot,0,Black Spot,0.9996811094245853,1
+Black Spot_2574.jpg,1636,0,Black Spot,0,Black Spot,0.9953279496468984,1
+Black Spot_2577.jpg,1639,0,Black Spot,0,Black Spot,0.9997322511263622,1
+Black Spot_2583.jpg,1646,0,Black Spot,0,Black Spot,0.9852218507138522,1
+Black Spot_2586.jpg,1649,0,Black Spot,0,Black Spot,0.9999503979782208,1
+Black Spot_259.jpg,1653,0,Black Spot,0,Black Spot,0.9950633429944946,1
+Black Spot_2603.jpg,1669,0,Black Spot,0,Black Spot,0.9984365359166228,1
+Black Spot_2604.jpg,1670,0,Black Spot,0,Black Spot,0.9962636954453153,1
+Black Spot_2605.jpg,1671,0,Black Spot,0,Black Spot,0.9607305314969767,1
+Black Spot_2625.jpg,1692,0,Black Spot,0,Black Spot,0.9959335868957636,1
+Black Spot_2627.jpg,1694,0,Black Spot,0,Black Spot,0.9983536208337052,1
+Black Spot_2640.jpg,1707,0,Black Spot,0,Black Spot,0.9999850699113187,1
+Black Spot_2641.jpg,1708,0,Black Spot,2,Fresh Leaf,0.5462310759610085,0
+Black Spot_2651.jpg,1719,0,Black Spot,0,Black Spot,0.9999716993297083,1
+Black Spot_267.jpg,108,0,Black Spot,0,Black Spot,0.9838235064669553,1
+Black Spot_2677.jpg,1745,0,Black Spot,0,Black Spot,0.9996400246952764,1
+Black Spot_2689.jpg,1758,0,Black Spot,0,Black Spot,0.9726235319235118,1
+Black Spot_2691.jpg,1761,0,Black Spot,0,Black Spot,0.7071023864733876,1
+Black Spot_2693.jpg,1762,0,Black Spot,0,Black Spot,0.9893654960754795,1
+Black Spot_2708.jpg,1779,0,Black Spot,0,Black Spot,0.9998770802247579,1
+Black Spot_2718.jpg,1790,0,Black Spot,3,Insect Hole,0.9624933091453256,0
+Black Spot_2722.jpg,1795,0,Black Spot,0,Black Spot,0.9999755052039124,1
+Black Spot_2723.jpg,1796,0,Black Spot,0,Black Spot,0.996396202827135,1
+Black Spot_2749.jpg,1824,0,Black Spot,0,Black Spot,0.9958886728599271,1
+Black Spot_275.jpg,1825,0,Black Spot,0,Black Spot,0.984494015373092,1
+Black Spot_2757.jpg,1833,0,Black Spot,0,Black Spot,0.43872222797748295,1
+Black Spot_2762.jpg,1839,0,Black Spot,2,Fresh Leaf,0.9716890853578104,0
+Black Spot_2765.jpg,1842,0,Black Spot,0,Black Spot,0.9999777740286377,1
+Black Spot_2779.jpg,1856,0,Black Spot,0,Black Spot,0.9999774086002304,1
+Black Spot_278.jpg,1857,0,Black Spot,0,Black Spot,0.997986791802638,1
+Black Spot_2785.jpg,1863,0,Black Spot,0,Black Spot,0.9999933649725292,1
+Black Spot_2786.jpg,1864,0,Black Spot,0,Black Spot,0.991038990420828,1
+Black Spot_2788.jpg,1866,0,Black Spot,0,Black Spot,0.9995923254731639,1
+Black Spot_279.jpg,1867,0,Black Spot,0,Black Spot,0.9949405756071502,1
+Black Spot_2792.jpg,1869,0,Black Spot,0,Black Spot,0.9997508611160638,1
+Black Spot_2797.jpg,1873,0,Black Spot,0,Black Spot,0.9997631740382147,1
+Black Spot_2800.jpg,1878,0,Black Spot,0,Black Spot,0.9946764046830763,1
+Black Spot_2802.jpg,1880,0,Black Spot,0,Black Spot,0.9598237236326028,1
+Black Spot_2813.jpg,1891,0,Black Spot,0,Black Spot,0.9959220881940555,1
+Black Spot_2814.jpg,1892,0,Black Spot,0,Black Spot,0.99997437920265,1
+Black Spot_2821.jpg,1900,0,Black Spot,0,Black Spot,0.999971367198504,1
+Black Spot_2828.jpg,1907,0,Black Spot,0,Black Spot,0.9987316364174306,1
+Black Spot_2829.jpg,1908,0,Black Spot,2,Fresh Leaf,0.5757066421093309,0
+Black Spot_2838.jpg,1918,0,Black Spot,0,Black Spot,0.9868144594142795,1
+Black Spot_2844.jpg,1925,0,Black Spot,0,Black Spot,0.9900793537120407,1
+Black Spot_285.jpg,1931,0,Black Spot,0,Black Spot,0.9899749124974558,1
+Black Spot_2852.jpg,1934,0,Black Spot,0,Black Spot,0.9948260247296323,1
+Black Spot_286.jpg,1942,0,Black Spot,0,Black Spot,0.9962751846887119,1
+Black Spot_2877.jpg,1958,0,Black Spot,0,Black Spot,0.9999127188474795,1
+Black Spot_2879.jpg,1960,0,Black Spot,0,Black Spot,0.9993725411736086,1
+Black Spot_289.jpg,1972,0,Black Spot,0,Black Spot,0.9826696915983457,1
+Black Spot_2900.jpg,1985,0,Black Spot,0,Black Spot,0.9991546948285839,1
+Black Spot_2903.jpg,1988,0,Black Spot,0,Black Spot,0.9996898865129489,1
+Black Spot_2909.jpg,1993,0,Black Spot,0,Black Spot,0.992046397975842,1
+Black Spot_2911.jpg,1996,0,Black Spot,0,Black Spot,0.9962671636151184,1
+Black Spot_2916.jpg,2001,0,Black Spot,0,Black Spot,0.999919672060396,1
+Black Spot_292.jpg,2005,0,Black Spot,0,Black Spot,0.9993502840897239,1
+Black Spot_2926.jpg,2011,0,Black Spot,0,Black Spot,0.9954447801233238,1
+Black Spot_2935.jpg,2020,0,Black Spot,0,Black Spot,0.9907579696023441,1
+Black Spot_2939.jpg,2024,0,Black Spot,0,Black Spot,0.9985645694605397,1
+Black Spot_2953.jpg,2040,0,Black Spot,0,Black Spot,0.9988662800033787,1
+Black Spot_2955.jpg,1796,0,Black Spot,0,Black Spot,0.996096722725985,1
+Black Spot_2957.jpg,2043,0,Black Spot,0,Black Spot,0.9992662867553014,1
+Black Spot_2958.jpg,1993,0,Black Spot,0,Black Spot,0.9886755363124125,1
+Black Spot_2960.jpg,2046,0,Black Spot,0,Black Spot,0.5677282373230635,1
+Black Spot_2961.jpg,2047,0,Black Spot,0,Black Spot,0.9999893659150879,1
+Black Spot_2975.jpg,2059,0,Black Spot,0,Black Spot,0.9996273153137094,1
+Black Spot_2980.jpg,2064,0,Black Spot,0,Black Spot,0.9998603358959821,1
+Black Spot_2984.jpg,2066,0,Black Spot,0,Black Spot,0.9990011522619701,1
+Black Spot_2992.jpg,2074,0,Black Spot,2,Fresh Leaf,0.9151290764525563,0
+Black Spot_2993.jpg,2075,0,Black Spot,3,Insect Hole,0.5377829987779134,0
+Black Spot_2996.jpg,2078,0,Black Spot,0,Black Spot,0.9946740450614684,1
+Black Spot_2998.jpg,2080,0,Black Spot,0,Black Spot,0.8951263645906391,1
+Black Spot_2999.jpg,2081,0,Black Spot,0,Black Spot,0.9999957447265989,1
+Black Spot_3007.jpg,1907,0,Black Spot,0,Black Spot,0.9988804309069871,1
+Black Spot_301.jpg,2092,0,Black Spot,0,Black Spot,0.9991867569010867,1
+Black Spot_302.jpg,2093,0,Black Spot,0,Black Spot,0.9462401694692998,1
+Black Spot_306.jpg,2097,0,Black Spot,0,Black Spot,0.735233741286604,1
+Black Spot_308.jpg,1259,0,Black Spot,0,Black Spot,0.9529343063363032,1
+Black Spot_322.jpg,2113,0,Black Spot,3,Insect Hole,0.5908876328602928,0
+Black Spot_327.jpg,2118,0,Black Spot,0,Black Spot,0.9009926251138229,1
+Black Spot_336.jpg,2128,0,Black Spot,0,Black Spot,0.990347529453288,1
+Black Spot_343.jpg,2136,0,Black Spot,0,Black Spot,0.9997036970113581,1
+Black Spot_345.jpg,2138,0,Black Spot,0,Black Spot,0.999792547034179,1
+Black Spot_346.jpg,2139,0,Black Spot,0,Black Spot,0.9989135545393675,1
+Black Spot_347.jpg,2140,0,Black Spot,0,Black Spot,0.9996703453303967,1
+Black Spot_354.jpg,2148,0,Black Spot,0,Black Spot,0.9994861340879613,1
+Black Spot_356.jpg,2150,0,Black Spot,0,Black Spot,0.9997859124495264,1
+Black Spot_362.jpg,2157,0,Black Spot,0,Black Spot,0.998942088873328,1
+Black Spot_367.jpg,2162,0,Black Spot,0,Black Spot,0.9998411494831865,1
+Black Spot_378.jpg,2174,0,Black Spot,0,Black Spot,0.9918608984423495,1
+Black Spot_381.jpg,2177,0,Black Spot,0,Black Spot,0.9953482463310143,1
+Black Spot_383.jpg,2179,0,Black Spot,0,Black Spot,0.9935609386037807,1
+Black Spot_386.jpg,2182,0,Black Spot,0,Black Spot,0.9980026440177941,1
+Black Spot_389.jpg,2185,0,Black Spot,0,Black Spot,0.9949811474323074,1
+Black Spot_396.jpg,2193,0,Black Spot,0,Black Spot,0.998218148577668,1
+Black Spot_399.jpg,2196,0,Black Spot,0,Black Spot,0.9843469774383737,1
+Black Spot_4.jpg,2197,0,Black Spot,0,Black Spot,0.9999213313034869,1
+Black Spot_407.jpg,2206,0,Black Spot,0,Black Spot,0.9918408007499093,1
+Black Spot_417.jpg,2217,0,Black Spot,0,Black Spot,0.9996452448125881,1
+Black Spot_423.jpg,2224,0,Black Spot,0,Black Spot,0.9982721943487136,1
+Black Spot_429.jpg,2230,0,Black Spot,0,Black Spot,0.997577793231414,1
+Black Spot_432.jpg,2234,0,Black Spot,0,Black Spot,0.9999923629908184,1
+Black Spot_438.jpg,2240,0,Black Spot,0,Black Spot,0.9999178354624403,1
+Black Spot_451.jpg,2255,0,Black Spot,0,Black Spot,0.9995002545570542,1
+Black Spot_454.jpg,2258,0,Black Spot,0,Black Spot,0.9994972792088387,1
+Black Spot_458.jpg,2262,0,Black Spot,0,Black Spot,0.9996548391474732,1
+Black Spot_467.jpg,2270,0,Black Spot,0,Black Spot,0.999584112906553,1
+Black Spot_472.jpg,2276,0,Black Spot,0,Black Spot,0.9997867907284983,1
+Black Spot_484.jpg,2287,0,Black Spot,0,Black Spot,0.9977781014376121,1
+Black Spot_50.jpg,2305,0,Black Spot,0,Black Spot,0.9991359185795938,1
+Black Spot_518.jpg,2325,0,Black Spot,0,Black Spot,0.9877335947608283,1
+Black Spot_52.jpg,2327,0,Black Spot,0,Black Spot,0.9996576719589161,1
+Black Spot_530.jpg,2339,0,Black Spot,0,Black Spot,0.9987674746686621,1
+Black Spot_539.jpg,2348,0,Black Spot,0,Black Spot,0.9979280460536086,1
+Black Spot_541.jpg,2351,0,Black Spot,0,Black Spot,0.9903983546157558,1
+Black Spot_542.jpg,2352,0,Black Spot,0,Black Spot,0.9957097741933044,1
+Black Spot_546.jpg,2356,0,Black Spot,0,Black Spot,0.9997237560826079,1
+Black Spot_552.jpg,2363,0,Black Spot,0,Black Spot,0.9989042211904814,1
+Black Spot_553.jpg,2364,0,Black Spot,0,Black Spot,0.9989358596331596,1
+Black Spot_554.jpg,2365,0,Black Spot,0,Black Spot,0.9884624805171711,1
+Black Spot_563.jpg,2375,0,Black Spot,0,Black Spot,0.9998903871888467,1
+Black Spot_566.jpg,2378,0,Black Spot,0,Black Spot,0.9993487300770446,1
+Black Spot_57.jpg,2381,0,Black Spot,0,Black Spot,0.9990004987783436,1
+Black Spot_570.jpg,2382,0,Black Spot,0,Black Spot,0.9997327584406674,1
+Black Spot_571.jpg,2383,0,Black Spot,0,Black Spot,0.9970415092476438,1
+Black Spot_583.jpg,2396,0,Black Spot,0,Black Spot,0.999977180087043,1
+Black Spot_584.jpg,2397,0,Black Spot,0,Black Spot,0.999953078679989,1
+Black Spot_605.jpg,2420,0,Black Spot,0,Black Spot,0.9983413318925339,1
+Black Spot_612.jpg,2428,0,Black Spot,0,Black Spot,0.9940618844701925,1
+Black Spot_622.jpg,2439,0,Black Spot,0,Black Spot,0.9991351557725257,1
+Black Spot_627.jpg,2444,0,Black Spot,0,Black Spot,0.9984975613594304,1
+Black Spot_636.jpg,2454,0,Black Spot,0,Black Spot,0.9869969727644273,1
+Black Spot_64.jpg,2458,0,Black Spot,0,Black Spot,0.9999677931344169,1
+Black Spot_641.jpg,2460,0,Black Spot,0,Black Spot,0.9999812929504803,1
+Black Spot_642.jpg,2461,0,Black Spot,0,Black Spot,0.9999991772388138,1
+Black Spot_646.jpg,2465,0,Black Spot,0,Black Spot,0.8948729073130932,1
+Black Spot_648.jpg,2467,0,Black Spot,0,Black Spot,0.999994185887541,1
+Black Spot_665.jpg,2484,0,Black Spot,0,Black Spot,0.9992501197683978,1
+Black Spot_667.jpg,2486,0,Black Spot,0,Black Spot,0.9991217488477464,1
+Black Spot_668.jpg,2487,0,Black Spot,0,Black Spot,0.9823114245392864,1
+Black Spot_682.jpg,2503,0,Black Spot,0,Black Spot,0.9998710837319756,1
+Black Spot_683.jpg,2504,0,Black Spot,0,Black Spot,0.9999216360724877,1
+Black Spot_688.jpg,2509,0,Black Spot,0,Black Spot,0.9996120796830974,1
+Black Spot_691.jpg,2513,0,Black Spot,0,Black Spot,0.9999524302992735,1
+Black Spot_693.jpg,2515,0,Black Spot,0,Black Spot,0.9999785427245655,1
+Black Spot_702.jpg,2526,0,Black Spot,0,Black Spot,0.9999744980763319,1
+Black Spot_711.jpg,2536,0,Black Spot,0,Black Spot,0.9999932445315408,1
+Black Spot_719.jpg,2544,0,Black Spot,0,Black Spot,0.9998926959575835,1
+Black Spot_722.jpg,2548,0,Black Spot,0,Black Spot,0.9999909450465708,1
+Black Spot_731.jpg,2558,0,Black Spot,0,Black Spot,0.9996205949278646,1
+Black Spot_748.jpg,2575,0,Black Spot,0,Black Spot,0.9995897944659837,1
+Black Spot_757.jpg,2585,0,Black Spot,0,Black Spot,0.9998467283055859,1
+Black Spot_764.jpg,2593,0,Black Spot,0,Black Spot,0.9986196489691156,1
+Black Spot_765.jpg,2594,0,Black Spot,0,Black Spot,0.999805601201832,1
+Black Spot_770.jpg,2600,0,Black Spot,0,Black Spot,0.9997211435992877,1
+Black Spot_78.jpg,2610,0,Black Spot,0,Black Spot,0.9987853740706127,1
+Black Spot_781.jpg,2612,0,Black Spot,0,Black Spot,0.9998187435838174,1
+Black Spot_79.jpg,2621,0,Black Spot,0,Black Spot,0.9999570842825627,1
+Black Spot_791.jpg,2623,0,Black Spot,0,Black Spot,0.9985237384520766,1
+Black Spot_792.jpg,2624,0,Black Spot,0,Black Spot,0.9974599335471416,1
+Black Spot_793.jpg,2625,0,Black Spot,0,Black Spot,0.999493382168587,1
+Black Spot_794.jpg,2626,0,Black Spot,0,Black Spot,0.8082927790677539,1
+Black Spot_813.jpg,2645,0,Black Spot,0,Black Spot,0.9953262033881171,1
+Black Spot_820.jpg,2653,0,Black Spot,0,Black Spot,0.9942101773196024,1
+Black Spot_821.jpg,2654,0,Black Spot,0,Black Spot,0.9963166102559228,1
+Black Spot_827.jpg,2659,0,Black Spot,0,Black Spot,0.9880333951930281,1
+Black Spot_828.jpg,2660,0,Black Spot,0,Black Spot,0.9881704334190455,1
+Black Spot_833.jpg,2665,0,Black Spot,0,Black Spot,0.9994005816110069,1
+Black Spot_835.jpg,2667,0,Black Spot,0,Black Spot,0.9999337759188882,1
+Black Spot_839.jpg,2671,0,Black Spot,0,Black Spot,0.9999157432723609,1
+Black Spot_843.jpg,2676,0,Black Spot,0,Black Spot,0.9971072379143326,1
+Black Spot_854.jpg,2688,0,Black Spot,0,Black Spot,0.9947154186446412,1
+Black Spot_855.jpg,2689,0,Black Spot,0,Black Spot,0.9982133201286119,1
+Black Spot_872.jpg,2707,0,Black Spot,0,Black Spot,0.999929909782236,1
+Black Spot_875.jpg,2710,0,Black Spot,0,Black Spot,0.9065200738216485,1
+Black Spot_88.jpg,2715,0,Black Spot,0,Black Spot,0.9915666621835976,1
+Black Spot_888.jpg,2722,0,Black Spot,0,Black Spot,0.9999367756784716,1
+Black Spot_89.jpg,2724,0,Black Spot,0,Black Spot,0.9976597928401156,1
+Black Spot_891.jpg,2726,0,Black Spot,0,Black Spot,0.9999073123096364,1
+Black Spot_897.jpg,2732,0,Black Spot,0,Black Spot,0.9990797033761668,1
+Black Spot_902.jpg,2739,0,Black Spot,0,Black Spot,0.9301762959950137,1
+Black Spot_904.jpg,2741,0,Black Spot,3,Insect Hole,0.8713823273310611,0
+Black Spot_910.jpg,2745,0,Black Spot,0,Black Spot,0.9998299032570541,1
+Black Spot_917.jpg,2752,0,Black Spot,0,Black Spot,0.999696391171063,1
+Black Spot_920.jpg,2625,0,Black Spot,0,Black Spot,0.9999070345457838,1
+Black Spot_921.jpg,2755,0,Black Spot,0,Black Spot,0.9973861541768154,1
+Black Spot_923.jpg,2757,0,Black Spot,0,Black Spot,0.9951454035650327,1
+Black Spot_927.jpg,2761,0,Black Spot,0,Black Spot,0.9963402588843991,1
+Black Spot_928.jpg,2762,0,Black Spot,0,Black Spot,0.9996877721707013,1
+Black Spot_938.jpg,2773,0,Black Spot,0,Black Spot,0.9998921948559657,1
+Black Spot_939.jpg,1942,0,Black Spot,0,Black Spot,0.9997426810720189,1
+Black Spot_94.jpg,2774,0,Black Spot,0,Black Spot,0.9999907292758042,1
+Black Spot_947.jpg,2782,0,Black Spot,0,Black Spot,0.9994027782522406,1
+Black Spot_95.jpg,340,0,Black Spot,0,Black Spot,0.9998490371696864,1
+Black Spot_954.jpg,2787,0,Black Spot,0,Black Spot,0.9992904402049387,1
+Black Spot_957.jpg,2789,0,Black Spot,0,Black Spot,0.9999444471082739,1
+Black Spot_960.jpg,2745,0,Black Spot,0,Black Spot,0.9990284505411002,1
+Black Spot_972.jpg,2805,0,Black Spot,0,Black Spot,0.9910033410195305,1
+Black Spot_978.jpg,2811,0,Black Spot,0,Black Spot,0.9996627300505567,1
+Black Spot_98.jpg,2813,0,Black Spot,0,Black Spot,0.9993797622636666,1
+Black Spot_99.jpg,2822,0,Black Spot,0,Black Spot,0.9998796266385263,1
+Black Spot_991.jpg,2824,0,Black Spot,0,Black Spot,0.9814726024417838,1
+Black Spot_996.jpg,2828,0,Black Spot,0,Black Spot,0.9991962452400781,1
+Black Spot_999.jpg,1942,0,Black Spot,0,Black Spot,0.9957693129516287,1
+Downy_Mildew_100.jpg,2833,1,Downy Mildew,1,Downy Mildew,0.871764244629258,1
+Downy_Mildew_1002.jpg,2836,1,Downy Mildew,1,Downy Mildew,0.9988433641827502,1
+Downy_Mildew_1004.jpg,2838,1,Downy Mildew,1,Downy Mildew,0.9986387485815541,1
+Downy_Mildew_1010.jpg,2845,1,Downy Mildew,1,Downy Mildew,0.999052444375606,1
+Downy_Mildew_1013.jpg,2848,1,Downy Mildew,1,Downy Mildew,0.9993100041693852,1
+Downy_Mildew_1017.jpg,2852,1,Downy Mildew,1,Downy Mildew,0.9939921229386394,1
+Downy_Mildew_1019.jpg,2854,1,Downy Mildew,1,Downy Mildew,0.9940634126286124,1
+Downy_Mildew_1022.jpg,2858,1,Downy Mildew,1,Downy Mildew,0.9902266049489887,1
+Downy_Mildew_1027.jpg,2863,1,Downy Mildew,1,Downy Mildew,0.9947648983867187,1
+Downy_Mildew_1031.jpg,2868,1,Downy Mildew,1,Downy Mildew,0.9684644260045263,1
+Downy_Mildew_1042.jpg,2880,1,Downy Mildew,1,Downy Mildew,0.9605532369888959,1
+Downy_Mildew_1048.jpg,2885,1,Downy Mildew,1,Downy Mildew,0.9994611209068635,1
+Downy_Mildew_1050.jpg,2888,1,Downy Mildew,1,Downy Mildew,0.9778609528941195,1
+Downy_Mildew_1058.jpg,2895,1,Downy Mildew,1,Downy Mildew,0.9825757406848161,1
+Downy_Mildew_1077.jpg,2916,1,Downy Mildew,1,Downy Mildew,0.9995011223753235,1
+Downy_Mildew_1079.jpg,2918,1,Downy Mildew,1,Downy Mildew,0.9966494706225864,1
+Downy_Mildew_1090.jpg,2931,1,Downy Mildew,0,Black Spot,0.5019928363538579,0
+Downy_Mildew_110.jpg,2942,1,Downy Mildew,1,Downy Mildew,0.991685884845953,1
+Downy_Mildew_1100.jpg,2943,1,Downy Mildew,1,Downy Mildew,0.946123346022992,1
+Downy_Mildew_1101.jpg,2944,1,Downy Mildew,1,Downy Mildew,0.9883973018457896,1
+Downy_Mildew_112.jpg,2947,1,Downy Mildew,1,Downy Mildew,0.9979994937790916,1
+Downy_Mildew_118.jpg,2952,1,Downy Mildew,1,Downy Mildew,0.9846908330666512,1
+Downy_Mildew_123.jpg,2958,1,Downy Mildew,1,Downy Mildew,0.9991857663680378,1
+Downy_Mildew_126.jpg,2961,1,Downy Mildew,1,Downy Mildew,0.9982975174955938,1
+Downy_Mildew_136.jpg,2971,1,Downy Mildew,1,Downy Mildew,0.9950665103591116,1
+Downy_Mildew_143.jpg,2979,1,Downy Mildew,1,Downy Mildew,0.6740501895147176,1
+Downy_Mildew_147.jpg,2983,1,Downy Mildew,1,Downy Mildew,0.9987677477434247,1
+Downy_Mildew_151.jpg,2988,1,Downy Mildew,1,Downy Mildew,0.998832429208267,1
+Downy_Mildew_157.jpg,2994,1,Downy Mildew,1,Downy Mildew,0.983325987318036,1
+Downy_Mildew_16.jpg,2997,1,Downy Mildew,1,Downy Mildew,0.9729892313288051,1
+Downy_Mildew_161.jpg,2999,1,Downy Mildew,1,Downy Mildew,0.9639013043902831,1
+Downy_Mildew_165.jpg,3003,1,Downy Mildew,1,Downy Mildew,0.9975058238429181,1
+Downy_Mildew_188.jpg,3028,1,Downy Mildew,1,Downy Mildew,0.9999473513044985,1
+Downy_Mildew_19.jpg,3030,1,Downy Mildew,0,Black Spot,0.5376530596535405,0
+Downy_Mildew_190.jpg,3031,1,Downy Mildew,1,Downy Mildew,0.9958852487771119,1
+Downy_Mildew_192.jpg,3033,1,Downy Mildew,1,Downy Mildew,0.9399203395676475,1
+Downy_Mildew_196.jpg,3037,1,Downy Mildew,0,Black Spot,0.6905254896578946,0
+Downy_Mildew_208.jpg,3051,1,Downy Mildew,1,Downy Mildew,0.6698441201316088,1
+Downy_Mildew_229.jpg,3074,1,Downy Mildew,1,Downy Mildew,0.9788389739688172,1
+Downy_Mildew_239.jpg,3085,1,Downy Mildew,1,Downy Mildew,0.9999591554966897,1
+Downy_Mildew_249.jpg,3096,1,Downy Mildew,1,Downy Mildew,0.9980857160178299,1
+Downy_Mildew_253.jpg,3101,1,Downy Mildew,1,Downy Mildew,0.9998782327129813,1
+Downy_Mildew_256.jpg,3104,1,Downy Mildew,1,Downy Mildew,0.9996954978841982,1
+Downy_Mildew_258.jpg,3106,1,Downy Mildew,0,Black Spot,0.5566811293386974,0
+Downy_Mildew_265.jpg,3114,1,Downy Mildew,1,Downy Mildew,0.9989643934347693,1
+Downy_Mildew_266.jpg,3115,1,Downy Mildew,1,Downy Mildew,0.9398835019209738,1
+Downy_Mildew_274.jpg,3124,1,Downy Mildew,1,Downy Mildew,0.9988203612391234,1
+Downy_Mildew_287.jpg,3138,1,Downy Mildew,1,Downy Mildew,0.9731962694121927,1
+Downy_Mildew_291.jpg,3143,1,Downy Mildew,1,Downy Mildew,0.6665825082434141,1
+Downy_Mildew_292.jpg,3144,1,Downy Mildew,1,Downy Mildew,0.9996091193501563,1
+Downy_Mildew_293.jpg,3145,1,Downy Mildew,1,Downy Mildew,0.9546809615290542,1
+Downy_Mildew_295.jpg,3147,1,Downy Mildew,1,Downy Mildew,0.9997578047594563,1
+Downy_Mildew_302.jpg,3156,1,Downy Mildew,1,Downy Mildew,0.9993073352567369,1
+Downy_Mildew_331.jpg,3187,1,Downy Mildew,1,Downy Mildew,0.9965386887135111,1
+Downy_Mildew_333.jpg,3189,1,Downy Mildew,1,Downy Mildew,0.999487464579177,1
+Downy_Mildew_340.jpg,3197,1,Downy Mildew,1,Downy Mildew,0.9898692758107986,1
+Downy_Mildew_344.jpg,3201,1,Downy Mildew,1,Downy Mildew,0.8632196721263902,1
+Downy_Mildew_366.jpg,3224,1,Downy Mildew,1,Downy Mildew,0.9914106589960601,1
+Downy_Mildew_368.jpg,3226,1,Downy Mildew,1,Downy Mildew,0.9959163105559651,1
+Downy_Mildew_371.jpg,3230,1,Downy Mildew,1,Downy Mildew,0.9939751455497344,1
+Downy_Mildew_376.jpg,3235,1,Downy Mildew,0,Black Spot,0.639617033770806,0
+Downy_Mildew_377.jpg,3236,1,Downy Mildew,1,Downy Mildew,0.8838293533102272,1
+Downy_Mildew_401.jpg,3264,1,Downy Mildew,1,Downy Mildew,0.9995920956790663,1
+Downy_Mildew_411.jpg,3275,1,Downy Mildew,1,Downy Mildew,0.9757181383740613,1
+Downy_Mildew_414.jpg,3278,1,Downy Mildew,1,Downy Mildew,0.9973884252741024,1
+Downy_Mildew_426.jpg,3291,1,Downy Mildew,1,Downy Mildew,0.9999398180212874,1
+Downy_Mildew_435.jpg,3301,1,Downy Mildew,1,Downy Mildew,0.9900830483885721,1
+Downy_Mildew_439.jpg,3305,1,Downy Mildew,1,Downy Mildew,0.9984937184640443,1
+Downy_Mildew_441.jpg,3308,1,Downy Mildew,1,Downy Mildew,0.999420225584491,1
+Downy_Mildew_442.jpg,3309,1,Downy Mildew,1,Downy Mildew,0.997569660860228,1
+Downy_Mildew_444.jpg,3311,1,Downy Mildew,1,Downy Mildew,0.9735725400769024,1
+Downy_Mildew_451.jpg,3318,1,Downy Mildew,1,Downy Mildew,0.9971321029230015,1
+Downy_Mildew_454.jpg,3321,1,Downy Mildew,1,Downy Mildew,0.9999740168080952,1
+Downy_Mildew_461.jpg,3329,1,Downy Mildew,1,Downy Mildew,0.9968113187683787,1
+Downy_Mildew_462.jpg,3330,1,Downy Mildew,1,Downy Mildew,0.9945407114140032,1
+Downy_Mildew_469.jpg,3337,1,Downy Mildew,1,Downy Mildew,0.8880470072429896,1
+Downy_Mildew_471.jpg,3340,1,Downy Mildew,1,Downy Mildew,0.999458726276301,1
+Downy_Mildew_48.jpg,3349,1,Downy Mildew,1,Downy Mildew,0.9842832670309437,1
+Downy_Mildew_484.jpg,3354,1,Downy Mildew,1,Downy Mildew,0.9714524930667316,1
+Downy_Mildew_485.jpg,3355,1,Downy Mildew,1,Downy Mildew,0.9916726748336409,1
+Downy_Mildew_486.jpg,3356,1,Downy Mildew,1,Downy Mildew,0.9666042418756653,1
+Downy_Mildew_496.jpg,3367,1,Downy Mildew,1,Downy Mildew,0.7614303625774016,1
+Downy_Mildew_5.jpg,3371,1,Downy Mildew,1,Downy Mildew,0.994135076608494,1
+Downy_Mildew_50.jpg,3372,1,Downy Mildew,1,Downy Mildew,0.9991291331903175,1
+Downy_Mildew_501.jpg,3374,1,Downy Mildew,1,Downy Mildew,0.9998573405845476,1
+Downy_Mildew_520.jpg,3395,1,Downy Mildew,1,Downy Mildew,0.9968585297346102,1
+Downy_Mildew_523.jpg,3398,1,Downy Mildew,1,Downy Mildew,0.9189829115969285,1
+Downy_Mildew_538.jpg,3414,1,Downy Mildew,1,Downy Mildew,0.7414938061306123,1
+Downy_Mildew_557.jpg,3435,1,Downy Mildew,1,Downy Mildew,0.9737291287821794,1
+Downy_Mildew_560.jpg,3439,1,Downy Mildew,1,Downy Mildew,0.9947522609575593,1
+Downy_Mildew_564.jpg,3443,1,Downy Mildew,1,Downy Mildew,0.9916553556658383,1
+Downy_Mildew_578.jpg,3458,1,Downy Mildew,1,Downy Mildew,0.9967746809133639,1
+Downy_Mildew_585.jpg,3466,1,Downy Mildew,1,Downy Mildew,0.9976094401376482,1
+Downy_Mildew_59.jpg,3471,1,Downy Mildew,1,Downy Mildew,0.9975560745964598,1
+Downy_Mildew_590.jpg,3472,1,Downy Mildew,1,Downy Mildew,0.9904423236435204,1
+Downy_Mildew_595.jpg,3477,1,Downy Mildew,1,Downy Mildew,0.9880852337595204,1
+Downy_Mildew_596.jpg,3478,1,Downy Mildew,1,Downy Mildew,0.9938494837383045,1
+Downy_Mildew_598.jpg,3480,1,Downy Mildew,1,Downy Mildew,0.964844670052755,1
+Downy_Mildew_614.jpg,3498,1,Downy Mildew,1,Downy Mildew,0.9682959363782548,1
+Downy_Mildew_618.jpg,3502,1,Downy Mildew,1,Downy Mildew,0.830265481031214,1
+Downy_Mildew_619.jpg,3503,1,Downy Mildew,1,Downy Mildew,0.992025625480423,1
+Downy_Mildew_623.jpg,3508,1,Downy Mildew,1,Downy Mildew,0.9836269734930596,1
+Downy_Mildew_625.jpg,3510,1,Downy Mildew,1,Downy Mildew,0.996915419073673,1
+Downy_Mildew_626.jpg,3511,1,Downy Mildew,1,Downy Mildew,0.815421747355018,1
+Downy_Mildew_638.jpg,3524,1,Downy Mildew,1,Downy Mildew,0.9432775959892091,1
+Downy_Mildew_641.jpg,3528,1,Downy Mildew,1,Downy Mildew,0.9717174371185678,1
+Downy_Mildew_645.jpg,3532,1,Downy Mildew,1,Downy Mildew,0.9997129095209965,1
+Downy_Mildew_649.jpg,3536,1,Downy Mildew,1,Downy Mildew,0.9770185980841761,1
+Downy_Mildew_65.jpg,3537,1,Downy Mildew,1,Downy Mildew,0.9996601096575439,1
+Downy_Mildew_652.jpg,3478,1,Downy Mildew,1,Downy Mildew,0.9997291943711174,1
+Downy_Mildew_654.jpg,3541,1,Downy Mildew,1,Downy Mildew,0.9668610856598143,1
+Downy_Mildew_655.jpg,3542,1,Downy Mildew,1,Downy Mildew,0.8770517096057188,1
+Downy_Mildew_657.jpg,3544,1,Downy Mildew,1,Downy Mildew,0.9986744616005233,1
+Downy_Mildew_66.jpg,3547,1,Downy Mildew,1,Downy Mildew,0.9959275040547838,1
+Downy_Mildew_660.jpg,3548,1,Downy Mildew,1,Downy Mildew,0.9981816328857676,1
+Downy_Mildew_664.jpg,3552,1,Downy Mildew,1,Downy Mildew,0.9796539951081521,1
+Downy_Mildew_667.jpg,3555,1,Downy Mildew,1,Downy Mildew,0.9991551794526009,1
+Downy_Mildew_67.jpg,3558,1,Downy Mildew,1,Downy Mildew,0.8605304612546526,1
+Downy_Mildew_678.jpg,3567,1,Downy Mildew,1,Downy Mildew,0.9989777662215882,1
+Downy_Mildew_679.jpg,3568,1,Downy Mildew,1,Downy Mildew,0.9901444991847994,1
+Downy_Mildew_682.jpg,3572,1,Downy Mildew,1,Downy Mildew,0.9954988341810177,1
+Downy_Mildew_683.jpg,3573,1,Downy Mildew,1,Downy Mildew,0.9921386409641009,1
+Downy_Mildew_69.jpg,3580,1,Downy Mildew,1,Downy Mildew,0.8135107949032965,1
+Downy_Mildew_693.jpg,3584,1,Downy Mildew,1,Downy Mildew,0.999566368798944,1
+Downy_Mildew_707.jpg,3599,1,Downy Mildew,1,Downy Mildew,0.986612439689702,1
+Downy_Mildew_712.jpg,3605,1,Downy Mildew,0,Black Spot,0.9464003256740647,0
+Downy_Mildew_713.jpg,3606,1,Downy Mildew,1,Downy Mildew,0.9966145370658877,1
+Downy_Mildew_714.jpg,3607,1,Downy Mildew,1,Downy Mildew,0.9930980923473812,1
+Downy_Mildew_718.jpg,3611,1,Downy Mildew,1,Downy Mildew,0.9999727038800413,1
+Downy_Mildew_72.jpg,3613,1,Downy Mildew,1,Downy Mildew,0.9284452315419262,1
+Downy_Mildew_756.jpg,3653,1,Downy Mildew,1,Downy Mildew,0.9994299471518452,1
+Downy_Mildew_765.jpg,3663,1,Downy Mildew,1,Downy Mildew,0.986024513140323,1
+Downy_Mildew_767.jpg,3665,1,Downy Mildew,1,Downy Mildew,0.9999284806805558,1
+Downy_Mildew_77.jpg,3668,1,Downy Mildew,1,Downy Mildew,0.9845313276273089,1
+Downy_Mildew_776.jpg,3675,1,Downy Mildew,1,Downy Mildew,0.9999853748088441,1
+Downy_Mildew_779.jpg,3678,1,Downy Mildew,1,Downy Mildew,0.9983591327076664,1
+Downy_Mildew_780.jpg,3675,1,Downy Mildew,1,Downy Mildew,0.9999849994069087,1
+Downy_Mildew_781.jpg,3680,1,Downy Mildew,1,Downy Mildew,0.9572911984844824,1
+Downy_Mildew_795.jpg,3695,1,Downy Mildew,1,Downy Mildew,0.9911873514725809,1
+Downy_Mildew_813.jpg,3715,1,Downy Mildew,1,Downy Mildew,0.9997176989833022,1
+Downy_Mildew_823.jpg,3725,1,Downy Mildew,1,Downy Mildew,0.7503963690065255,1
+Downy_Mildew_830.jpg,3730,1,Downy Mildew,1,Downy Mildew,0.9937204821838848,1
+Downy_Mildew_831.jpg,3731,1,Downy Mildew,1,Downy Mildew,0.9941956371296646,1
+Downy_Mildew_835.jpg,3734,1,Downy Mildew,1,Downy Mildew,0.9437049275696425,1
+Downy_Mildew_837.jpg,3736,1,Downy Mildew,1,Downy Mildew,0.9953288563037787,1
+Downy_Mildew_850.jpg,3750,1,Downy Mildew,1,Downy Mildew,0.9761997500268043,1
+Downy_Mildew_860.jpg,3761,1,Downy Mildew,1,Downy Mildew,0.9980233545823471,1
+Downy_Mildew_88.jpg,3780,1,Downy Mildew,1,Downy Mildew,0.6165906783216981,1
+Downy_Mildew_882.jpg,3783,1,Downy Mildew,1,Downy Mildew,0.9998851023376731,1
+Downy_Mildew_89.jpg,3789,1,Downy Mildew,1,Downy Mildew,0.9941329046663081,1
+Downy_Mildew_897.jpg,3795,1,Downy Mildew,1,Downy Mildew,0.9120306809021036,1
+Downy_Mildew_916.jpg,3815,1,Downy Mildew,1,Downy Mildew,0.9967865911506546,1
+Downy_Mildew_930.jpg,3830,1,Downy Mildew,1,Downy Mildew,0.7097396394068592,1
+Downy_Mildew_940.jpg,3840,1,Downy Mildew,1,Downy Mildew,0.9449393548104792,1
+Downy_Mildew_952.jpg,3853,1,Downy Mildew,1,Downy Mildew,0.7059405821958135,1
+Downy_Mildew_96.jpg,3860,1,Downy Mildew,1,Downy Mildew,0.9980189231219289,1
+Downy_Mildew_968.jpg,3867,1,Downy Mildew,1,Downy Mildew,0.9914989546050545,1
+Downy_Mildew_983.jpg,3881,1,Downy Mildew,1,Downy Mildew,0.9993906139539879,1
+Downy_Mildew_985.jpg,3883,1,Downy Mildew,2,Fresh Leaf,0.730911642158808,0
+Downy_Mildew_989.jpg,3887,1,Downy Mildew,1,Downy Mildew,0.9995221907042872,1
+Downy_Mildew_991.jpg,3890,1,Downy Mildew,1,Downy Mildew,0.9674478703150392,1
+Downy_Mildew_993.jpg,3892,1,Downy Mildew,1,Downy Mildew,0.9998148013222649,1
+Downy_Mildew_999.jpg,3896,1,Downy Mildew,1,Downy Mildew,0.9565632117152439,1
+Fresh Leaf_1000.JPG,3900,2,Fresh Leaf,2,Fresh Leaf,0.9995830256805813,1
+Fresh Leaf_1009.JPG,3909,2,Fresh Leaf,2,Fresh Leaf,0.9998375539189643,1
+Fresh Leaf_101.jpg,3910,2,Fresh Leaf,2,Fresh Leaf,0.9996762357598248,1
+Fresh Leaf_1013.JPG,3914,2,Fresh Leaf,2,Fresh Leaf,0.9988098323983656,1
+Fresh Leaf_102.jpg,3921,2,Fresh Leaf,2,Fresh Leaf,0.99964762368893,1
+Fresh Leaf_1020.JPG,3922,2,Fresh Leaf,2,Fresh Leaf,0.9975796309679371,1
+Fresh Leaf_1024.JPG,3926,2,Fresh Leaf,2,Fresh Leaf,0.9950711188303438,1
+Fresh Leaf_1028.JPG,3930,2,Fresh Leaf,2,Fresh Leaf,0.9995659356528345,1
+Fresh Leaf_103.jpg,3932,2,Fresh Leaf,2,Fresh Leaf,0.9708676391874477,1
+Fresh Leaf_1030.JPG,3933,2,Fresh Leaf,2,Fresh Leaf,0.9988253820702433,1
+Fresh Leaf_1032.JPG,3935,2,Fresh Leaf,2,Fresh Leaf,0.999482360452192,1
+Fresh Leaf_1035.JPG,3938,2,Fresh Leaf,2,Fresh Leaf,0.9997780968392304,1
+Fresh Leaf_1037.jpg,3940,2,Fresh Leaf,2,Fresh Leaf,0.9992480130175556,1
+Fresh Leaf_104.jpg,3943,2,Fresh Leaf,2,Fresh Leaf,0.9983023014529817,1
+Fresh Leaf_1047.JPG,3951,2,Fresh Leaf,2,Fresh Leaf,0.9231937375444126,1
+Fresh Leaf_1049.JPG,3953,2,Fresh Leaf,2,Fresh Leaf,0.9906370411500632,1
+Fresh Leaf_105.jpg,3954,2,Fresh Leaf,2,Fresh Leaf,0.9973963375242102,1
+Fresh Leaf_1054.JPG,3959,2,Fresh Leaf,2,Fresh Leaf,0.9993658723719246,1
+Fresh Leaf_106.jpg,3965,2,Fresh Leaf,2,Fresh Leaf,0.9997719248385882,1
+Fresh Leaf_1062.JPG,3938,2,Fresh Leaf,2,Fresh Leaf,0.9995248108633522,1
+Fresh Leaf_1065.JPG,3970,2,Fresh Leaf,2,Fresh Leaf,0.999852477186843,1
+Fresh Leaf_1067.JPG,3972,2,Fresh Leaf,2,Fresh Leaf,0.9997256783927804,1
+Fresh Leaf_1083.JPG,3989,2,Fresh Leaf,2,Fresh Leaf,0.9998271565355512,1
+Fresh Leaf_1086.JPG,3992,2,Fresh Leaf,2,Fresh Leaf,0.9999472719101453,1
+Fresh Leaf_1098.JPG,4005,2,Fresh Leaf,2,Fresh Leaf,0.9998871217786246,1
+Fresh Leaf_1106.JPG,4014,2,Fresh Leaf,2,Fresh Leaf,0.9997327189657278,1
+Fresh Leaf_1107.JPG,4015,2,Fresh Leaf,2,Fresh Leaf,0.9996197794849482,1
+Fresh Leaf_111.jpg,4018,2,Fresh Leaf,2,Fresh Leaf,0.9990057252110075,1
+Fresh Leaf_1117.JPG,4026,2,Fresh Leaf,2,Fresh Leaf,0.9988621266325094,1
+Fresh Leaf_1126.jpg,4035,2,Fresh Leaf,2,Fresh Leaf,0.9998791598060872,1
+Fresh Leaf_1133.JPG,4043,2,Fresh Leaf,2,Fresh Leaf,0.9998066099942766,1
+Fresh Leaf_1146.JPG,4057,2,Fresh Leaf,2,Fresh Leaf,0.9979200997808381,1
+Fresh Leaf_1164.JPG,4075,2,Fresh Leaf,2,Fresh Leaf,0.9988098657136705,1
+Fresh Leaf_1165.JPG,4076,2,Fresh Leaf,2,Fresh Leaf,0.9999150649884958,1
+Fresh Leaf_117.jpg,4081,2,Fresh Leaf,2,Fresh Leaf,0.9997631528149684,1
+Fresh Leaf_1174.JPG,4086,2,Fresh Leaf,2,Fresh Leaf,0.9993103038253672,1
+Fresh Leaf_1179.JPG,4091,2,Fresh Leaf,2,Fresh Leaf,0.9998277213991225,1
+Fresh Leaf_1188.JPG,4101,2,Fresh Leaf,2,Fresh Leaf,0.9998181850339506,1
+Fresh Leaf_1200.JPG,4116,2,Fresh Leaf,2,Fresh Leaf,0.9995928038430285,1
+Fresh Leaf_1202.JPG,4118,2,Fresh Leaf,2,Fresh Leaf,0.997057101753363,1
+Fresh Leaf_1226.jpg,4144,2,Fresh Leaf,2,Fresh Leaf,0.9999660319031518,1
+Fresh Leaf_1230.JPG,4149,2,Fresh Leaf,2,Fresh Leaf,0.99989133364782,1
+Fresh Leaf_1233.JPG,4152,2,Fresh Leaf,2,Fresh Leaf,0.9885569869499284,1
+Fresh Leaf_1244.JPG,4164,2,Fresh Leaf,2,Fresh Leaf,0.99975073681068,1
+Fresh Leaf_1263.JPG,4185,2,Fresh Leaf,2,Fresh Leaf,0.9998897424560436,1
+Fresh Leaf_1267.JPG,4189,2,Fresh Leaf,2,Fresh Leaf,0.9999268360235691,1
+Fresh Leaf_1269.JPG,4191,2,Fresh Leaf,2,Fresh Leaf,0.9998183536611882,1
+Fresh Leaf_1270.jpg,4192,2,Fresh Leaf,2,Fresh Leaf,0.9999712773719752,1
+Fresh Leaf_1273.JPG,4195,2,Fresh Leaf,2,Fresh Leaf,0.9986166555873557,1
+Fresh Leaf_1289.JPG,4212,2,Fresh Leaf,2,Fresh Leaf,0.9995067609097477,1
+Fresh Leaf_1294.JPG,4218,2,Fresh Leaf,2,Fresh Leaf,0.998987075318962,1
+Fresh Leaf_1298.JPG,4222,2,Fresh Leaf,2,Fresh Leaf,0.9997915935410853,1
+Fresh Leaf_1300.JPG,4226,2,Fresh Leaf,2,Fresh Leaf,0.999894450125861,1
+Fresh Leaf_1302.JPG,4228,2,Fresh Leaf,2,Fresh Leaf,0.9988985717407498,1
+Fresh Leaf_1304.JPG,4230,2,Fresh Leaf,2,Fresh Leaf,0.9989611887103461,1
+Fresh Leaf_1305.JPG,4231,2,Fresh Leaf,2,Fresh Leaf,0.9999790834448637,1
+Fresh Leaf_1311.JPG,4237,2,Fresh Leaf,2,Fresh Leaf,0.9998935667773283,1
+Fresh Leaf_1315.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9998605261015672,1
+Fresh Leaf_1329.JPG,4255,2,Fresh Leaf,2,Fresh Leaf,0.999844865172227,1
+Fresh Leaf_1335.JPG,4262,2,Fresh Leaf,2,Fresh Leaf,0.999454385972574,1
+Fresh Leaf_1360.JPG,4288,2,Fresh Leaf,2,Fresh Leaf,0.9998999790514358,1
+Fresh Leaf_1375.JPG,4303,2,Fresh Leaf,2,Fresh Leaf,0.9990955641068927,1
+Fresh Leaf_1376.JPG,4304,2,Fresh Leaf,2,Fresh Leaf,0.9979570799518106,1
+Fresh Leaf_1382.JPG,4311,2,Fresh Leaf,2,Fresh Leaf,0.9994309149397915,1
+Fresh Leaf_1395.JPG,4324,2,Fresh Leaf,2,Fresh Leaf,0.9995906934588777,1
+Fresh Leaf_1403.jpg,4334,2,Fresh Leaf,2,Fresh Leaf,0.9997056916426869,1
+Fresh Leaf_1405.JPG,4336,2,Fresh Leaf,2,Fresh Leaf,0.9982083440688972,1
+Fresh Leaf_1409.JPG,4340,2,Fresh Leaf,2,Fresh Leaf,0.9998831050735141,1
+Fresh Leaf_1411.JPG,4343,2,Fresh Leaf,2,Fresh Leaf,0.9999753708624578,1
+Fresh Leaf_1420.JPG,4352,2,Fresh Leaf,2,Fresh Leaf,0.9965877397138694,1
+Fresh Leaf_1424.JPG,4355,2,Fresh Leaf,2,Fresh Leaf,0.999896053595514,1
+Fresh Leaf_1429.JPG,4360,2,Fresh Leaf,2,Fresh Leaf,0.9996653148632911,1
+Fresh Leaf_1431.JPG,4363,2,Fresh Leaf,2,Fresh Leaf,0.9982225173164629,1
+Fresh Leaf_1457.JPG,4390,2,Fresh Leaf,2,Fresh Leaf,0.9997521403656165,1
+Fresh Leaf_1458.JPG,4391,2,Fresh Leaf,2,Fresh Leaf,0.998123103232734,1
+Fresh Leaf_1459.jpg,4392,2,Fresh Leaf,2,Fresh Leaf,0.9998946329978478,1
+Fresh Leaf_1467.JPG,4399,2,Fresh Leaf,2,Fresh Leaf,0.9998476820287933,1
+Fresh Leaf_1493.JPG,4427,2,Fresh Leaf,2,Fresh Leaf,0.9999445760122558,1
+Fresh Leaf_1495.JPG,4427,2,Fresh Leaf,2,Fresh Leaf,0.9983474128537477,1
+Fresh Leaf_1497.JPG,4430,2,Fresh Leaf,2,Fresh Leaf,0.9998421982045441,1
+Fresh Leaf_1501.JPG,4436,2,Fresh Leaf,2,Fresh Leaf,0.9932921708316623,1
+Fresh Leaf_1503.jpg,4438,2,Fresh Leaf,2,Fresh Leaf,0.9957694988231054,1
+Fresh Leaf_1514.jpg,4450,2,Fresh Leaf,2,Fresh Leaf,0.999327947120658,1
+Fresh Leaf_1515.JPG,4451,2,Fresh Leaf,2,Fresh Leaf,0.9999258928684149,1
+Fresh Leaf_1516.JPG,4452,2,Fresh Leaf,2,Fresh Leaf,0.9995582599693412,1
+Fresh Leaf_1520.JPG,4457,2,Fresh Leaf,2,Fresh Leaf,0.9998976667347298,1
+Fresh Leaf_1534.JPG,4436,2,Fresh Leaf,2,Fresh Leaf,0.9999195351785467,1
+Fresh Leaf_1535.JPG,4472,2,Fresh Leaf,2,Fresh Leaf,0.9998704194999037,1
+Fresh Leaf_1540.JPG,4477,2,Fresh Leaf,2,Fresh Leaf,0.9969380427143467,1
+Fresh Leaf_1542.JPG,4479,2,Fresh Leaf,2,Fresh Leaf,0.9986874058771678,1
+Fresh Leaf_1547.JPG,4484,2,Fresh Leaf,2,Fresh Leaf,0.9999758295066743,1
+Fresh Leaf_1553.JPG,4491,2,Fresh Leaf,2,Fresh Leaf,0.9995235714990248,1
+Fresh Leaf_1555.JPG,4493,2,Fresh Leaf,2,Fresh Leaf,0.9014274176183746,1
+Fresh Leaf_1563.JPG,4427,2,Fresh Leaf,2,Fresh Leaf,0.9995579921697191,1
+Fresh Leaf_1564.JPG,4502,2,Fresh Leaf,2,Fresh Leaf,0.9985280482231277,1
+Fresh Leaf_1565.JPG,4503,2,Fresh Leaf,2,Fresh Leaf,0.9999202932664188,1
+Fresh Leaf_1567.JPG,4505,2,Fresh Leaf,2,Fresh Leaf,0.9996565663226289,1
+Fresh Leaf_1572.JPG,4511,2,Fresh Leaf,2,Fresh Leaf,0.9998997193908721,1
+Fresh Leaf_1579.JPG,4436,2,Fresh Leaf,2,Fresh Leaf,0.999893507070535,1
+Fresh Leaf_1599.JPG,4539,2,Fresh Leaf,2,Fresh Leaf,0.9998120871658813,1
+Fresh Leaf_1602.JPG,4544,2,Fresh Leaf,2,Fresh Leaf,0.9999591231472409,1
+Fresh Leaf_162.jpg,4563,2,Fresh Leaf,2,Fresh Leaf,0.9283552631557466,1
+Fresh Leaf_164.jpg,4583,2,Fresh Leaf,2,Fresh Leaf,0.998407269639427,1
+Fresh Leaf_1643.jpg,4587,2,Fresh Leaf,2,Fresh Leaf,0.9912091153177088,1
+Fresh Leaf_1670.jpg,4617,2,Fresh Leaf,2,Fresh Leaf,0.9991511286028024,1
+Fresh Leaf_1674.jpg,4621,2,Fresh Leaf,2,Fresh Leaf,0.9997782971450037,1
+Fresh Leaf_1676.jpg,4623,2,Fresh Leaf,2,Fresh Leaf,0.9999245171444056,1
+Fresh Leaf_1681.jpg,4628,2,Fresh Leaf,2,Fresh Leaf,0.9874566719152991,1
+Fresh Leaf_1685.jpg,4632,2,Fresh Leaf,2,Fresh Leaf,0.9997554466077485,1
+Fresh Leaf_1711.jpg,4661,2,Fresh Leaf,2,Fresh Leaf,0.9942725654230194,1
+Fresh Leaf_1723.jpg,4674,2,Fresh Leaf,2,Fresh Leaf,0.9998656478398521,1
+Fresh Leaf_1725.jpg,4676,2,Fresh Leaf,2,Fresh Leaf,0.9986774400155136,1
+Fresh Leaf_1739.jpg,4691,2,Fresh Leaf,2,Fresh Leaf,0.9994394358534223,1
+Fresh Leaf_1743.jpg,4696,2,Fresh Leaf,2,Fresh Leaf,0.9980804238934389,1
+Fresh Leaf_1744.jpg,4697,2,Fresh Leaf,2,Fresh Leaf,0.9998998674321737,1
+Fresh Leaf_1746.jpg,4699,2,Fresh Leaf,2,Fresh Leaf,0.9995330305718655,1
+Fresh Leaf_1759.jpg,4713,2,Fresh Leaf,2,Fresh Leaf,0.9997034062988607,1
+Fresh Leaf_1768.jpg,4723,2,Fresh Leaf,2,Fresh Leaf,0.9938795983803975,1
+Fresh Leaf_1770.jpg,4726,2,Fresh Leaf,2,Fresh Leaf,0.9969268458182474,1
+Fresh Leaf_1779.jpg,4735,2,Fresh Leaf,2,Fresh Leaf,0.9982339287210462,1
+Fresh Leaf_1788.jpg,4745,2,Fresh Leaf,2,Fresh Leaf,0.999395460880463,1
+Fresh Leaf_1790.jpg,4748,2,Fresh Leaf,2,Fresh Leaf,0.998322360390229,1
+Fresh Leaf_1795.jpg,4753,2,Fresh Leaf,2,Fresh Leaf,0.9985101915860759,1
+Fresh Leaf_1796.jpg,4754,2,Fresh Leaf,2,Fresh Leaf,0.9970437035275358,1
+Fresh Leaf_1808.jpg,4766,2,Fresh Leaf,2,Fresh Leaf,0.9989602305390437,1
+Fresh Leaf_1810.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9971473260713127,1
+Fresh Leaf_1812.jpg,4770,2,Fresh Leaf,2,Fresh Leaf,0.9956274415882389,1
+Fresh Leaf_1816.jpg,4774,2,Fresh Leaf,2,Fresh Leaf,0.9972948248764063,1
+Fresh Leaf_1825.jpg,4784,2,Fresh Leaf,2,Fresh Leaf,0.9993673865780229,1
+Fresh Leaf_1838.jpg,4798,2,Fresh Leaf,2,Fresh Leaf,0.9996406433629681,1
+Fresh Leaf_1839.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9998113876406935,1
+Fresh Leaf_1840.jpg,4799,2,Fresh Leaf,2,Fresh Leaf,0.9998063295194481,1
+Fresh Leaf_1854.jpg,3115,2,Fresh Leaf,2,Fresh Leaf,0.9996704166529176,1
+Fresh Leaf_1859.jpg,4818,2,Fresh Leaf,2,Fresh Leaf,0.9997909876000487,1
+Fresh Leaf_1865.jpg,4825,2,Fresh Leaf,2,Fresh Leaf,0.9988832095686901,1
+Fresh Leaf_1868.jpg,4828,2,Fresh Leaf,2,Fresh Leaf,0.9938800681128023,1
+Fresh Leaf_1876.jpg,4837,2,Fresh Leaf,2,Fresh Leaf,0.9999250769292551,1
+Fresh Leaf_1883.jpg,4845,2,Fresh Leaf,2,Fresh Leaf,0.9991725816291668,1
+Fresh Leaf_1889.jpg,4851,2,Fresh Leaf,2,Fresh Leaf,0.9996385686657516,1
+Fresh Leaf_189.jpg,4852,2,Fresh Leaf,2,Fresh Leaf,0.9979944865375167,1
+Fresh Leaf_1903.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9630992682626757,1
+Fresh Leaf_1915.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9991209433619952,1
+Fresh Leaf_1918.jpg,4882,2,Fresh Leaf,2,Fresh Leaf,0.9999122507304617,1
+Fresh Leaf_1927.jpg,4890,2,Fresh Leaf,2,Fresh Leaf,0.9715547383018232,1
+Fresh Leaf_1929.jpg,4892,2,Fresh Leaf,2,Fresh Leaf,0.9994586652325469,1
+Fresh Leaf_1946.jpg,3478,2,Fresh Leaf,2,Fresh Leaf,0.9993765773667809,1
+Fresh Leaf_1947.jpg,4911,2,Fresh Leaf,2,Fresh Leaf,0.9995140800671068,1
+Fresh Leaf_195.jpg,4914,2,Fresh Leaf,2,Fresh Leaf,0.973169785223696,1
+Fresh Leaf_1950.jpg,4915,2,Fresh Leaf,2,Fresh Leaf,0.9997771466752777,1
+Fresh Leaf_1959.jpg,4924,2,Fresh Leaf,2,Fresh Leaf,0.9999562183864102,1
+Fresh Leaf_1964.jpg,4930,2,Fresh Leaf,2,Fresh Leaf,0.9985113507458946,1
+Fresh Leaf_1966.jpg,4932,2,Fresh Leaf,2,Fresh Leaf,0.9996715876408934,1
+Fresh Leaf_1973.jpg,4940,2,Fresh Leaf,2,Fresh Leaf,0.9981221490435483,1
+Fresh Leaf_1974.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9973982375681325,1
+Fresh Leaf_1981.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9997723243393593,1
+Fresh Leaf_1985.jpg,4951,2,Fresh Leaf,2,Fresh Leaf,0.9992776979007958,1
+Fresh Leaf_1999.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9997429430849832,1
+Fresh Leaf_2004.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9987245401672525,1
+Fresh Leaf_2008.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9991748519882238,1
+Fresh Leaf_2009.jpg,4699,2,Fresh Leaf,2,Fresh Leaf,0.999936940807852,1
+Fresh Leaf_2012.jpg,4978,2,Fresh Leaf,2,Fresh Leaf,0.996634400980331,1
+Fresh Leaf_2023.jpg,3478,2,Fresh Leaf,2,Fresh Leaf,0.9996699724905114,1
+Fresh Leaf_2032.jpg,4998,2,Fresh Leaf,2,Fresh Leaf,0.9980591290091906,1
+Fresh Leaf_2035.jpg,5001,2,Fresh Leaf,2,Fresh Leaf,0.9997616933440068,1
+Fresh Leaf_2039.jpg,5005,2,Fresh Leaf,2,Fresh Leaf,0.9997412535168305,1
+Fresh Leaf_2047.jpg,5014,2,Fresh Leaf,2,Fresh Leaf,0.9996855857624564,1
+Fresh Leaf_2048.jpg,5015,2,Fresh Leaf,2,Fresh Leaf,0.9995467370855381,1
+Fresh Leaf_2049.jpg,5016,2,Fresh Leaf,2,Fresh Leaf,0.9613229567651035,1
+Fresh Leaf_2051.jpg,5019,2,Fresh Leaf,2,Fresh Leaf,0.9995361177351468,1
+Fresh Leaf_2054.jpg,5022,2,Fresh Leaf,2,Fresh Leaf,0.9995056007463481,1
+Fresh Leaf_2056.jpg,5024,2,Fresh Leaf,2,Fresh Leaf,0.9994817769540738,1
+Fresh Leaf_2057.jpg,5025,2,Fresh Leaf,2,Fresh Leaf,0.9999032875235186,1
+Fresh Leaf_2059.jpg,5027,2,Fresh Leaf,2,Fresh Leaf,0.9694481220289727,1
+Fresh Leaf_2062.jpg,5031,2,Fresh Leaf,2,Fresh Leaf,0.9877953884799636,1
+Fresh Leaf_208.jpg,5049,2,Fresh Leaf,2,Fresh Leaf,0.9955088593004314,1
+Fresh Leaf_2090.jpg,5061,2,Fresh Leaf,2,Fresh Leaf,0.9995414370621368,1
+Fresh Leaf_2103.jpg,5075,2,Fresh Leaf,2,Fresh Leaf,0.9999094961113263,1
+Fresh Leaf_2109.jpg,5081,2,Fresh Leaf,2,Fresh Leaf,0.9998557477842251,1
+Fresh Leaf_2115.jpg,5088,2,Fresh Leaf,2,Fresh Leaf,0.9981109632379698,1
+Fresh Leaf_2121.jpg,5095,2,Fresh Leaf,2,Fresh Leaf,0.9971733673312714,1
+Fresh Leaf_2125.jpg,5099,2,Fresh Leaf,2,Fresh Leaf,0.9973998446334018,1
+Fresh Leaf_2132.jpg,5107,2,Fresh Leaf,2,Fresh Leaf,0.9995676301161092,1
+Fresh Leaf_2136.jpg,5111,2,Fresh Leaf,2,Fresh Leaf,0.9924849446630992,1
+Fresh Leaf_2139.jpg,5114,2,Fresh Leaf,2,Fresh Leaf,0.9954697056086979,1
+Fresh Leaf_2140.jpg,5116,2,Fresh Leaf,2,Fresh Leaf,0.9999458803921744,1
+Fresh Leaf_2145.jpg,5120,2,Fresh Leaf,2,Fresh Leaf,0.9800273309201611,1
+Fresh Leaf_2151.jpg,5126,2,Fresh Leaf,2,Fresh Leaf,0.9999077550735667,1
+Fresh Leaf_2155.jpg,5130,2,Fresh Leaf,2,Fresh Leaf,0.9895125289359881,1
+Fresh Leaf_2156.jpg,5131,2,Fresh Leaf,2,Fresh Leaf,0.9992398485799373,1
+Fresh Leaf_2169.jpg,5145,2,Fresh Leaf,2,Fresh Leaf,0.9983193307862476,1
+Fresh Leaf_2172.jpg,5149,2,Fresh Leaf,2,Fresh Leaf,0.9983165920251215,1
+Fresh Leaf_2180.jpg,5155,2,Fresh Leaf,2,Fresh Leaf,0.9983259196388626,1
+Fresh Leaf_2182.jpg,5157,2,Fresh Leaf,2,Fresh Leaf,0.9988976032520493,1
+Fresh Leaf_2184.jpg,5159,2,Fresh Leaf,2,Fresh Leaf,0.9998284864426779,1
+Fresh Leaf_219.jpg,5165,2,Fresh Leaf,2,Fresh Leaf,0.9987835944998478,1
+Fresh Leaf_2193.jpg,5168,2,Fresh Leaf,2,Fresh Leaf,0.9996924206360508,1
+Fresh Leaf_2199.jpg,5174,2,Fresh Leaf,2,Fresh Leaf,0.9991362580588729,1
+Fresh Leaf_2211.jpg,5189,2,Fresh Leaf,2,Fresh Leaf,0.9998880649920464,1
+Fresh Leaf_2212.jpg,5190,2,Fresh Leaf,2,Fresh Leaf,0.9990532009892177,1
+Fresh Leaf_2216.jpg,5194,2,Fresh Leaf,2,Fresh Leaf,0.9997140380008616,1
+Fresh Leaf_2222.jpg,5200,2,Fresh Leaf,2,Fresh Leaf,0.9907172683566402,1
+Fresh Leaf_2227.jpg,5204,2,Fresh Leaf,2,Fresh Leaf,0.9996843207221814,1
+Fresh Leaf_223.jpg,5207,2,Fresh Leaf,2,Fresh Leaf,0.9997427660928312,1
+Fresh Leaf_2237.jpg,5214,2,Fresh Leaf,2,Fresh Leaf,0.9991170467228965,1
+Fresh Leaf_2238.jpg,5215,2,Fresh Leaf,2,Fresh Leaf,0.999822240197432,1
+Fresh Leaf_225.jpg,2625,2,Fresh Leaf,2,Fresh Leaf,0.9993121042297153,1
+Fresh Leaf_2252.jpg,5230,2,Fresh Leaf,2,Fresh Leaf,0.99784085299532,1
+Fresh Leaf_2253.jpg,5231,2,Fresh Leaf,2,Fresh Leaf,0.9967507300294187,1
+Fresh Leaf_2264.jpg,2838,2,Fresh Leaf,2,Fresh Leaf,0.9997925625219743,1
+Fresh Leaf_228.jpg,5259,2,Fresh Leaf,2,Fresh Leaf,0.9998393989049269,1
+Fresh Leaf_2280.jpg,5260,2,Fresh Leaf,2,Fresh Leaf,0.9985701712992516,1
+Fresh Leaf_2284.jpg,5264,2,Fresh Leaf,2,Fresh Leaf,0.9888712690022815,1
+Fresh Leaf_2292.jpg,5273,2,Fresh Leaf,2,Fresh Leaf,0.9987796686140494,1
+Fresh Leaf_2293.jpg,4241,2,Fresh Leaf,2,Fresh Leaf,0.9999131047642673,1
+Fresh Leaf_2299.jpg,5277,2,Fresh Leaf,2,Fresh Leaf,0.9998668091847214,1
+Fresh Leaf_2300.jpg,5279,2,Fresh Leaf,2,Fresh Leaf,0.9992672482954493,1
+Fresh Leaf_231.jpg,5288,2,Fresh Leaf,2,Fresh Leaf,0.995504506636016,1
+Fresh Leaf_2320.jpg,5300,2,Fresh Leaf,2,Fresh Leaf,0.9951051269422434,1
+Fresh Leaf_2325.jpg,5305,2,Fresh Leaf,2,Fresh Leaf,0.9880411297594338,1
+Fresh Leaf_2327.jpg,5307,2,Fresh Leaf,2,Fresh Leaf,0.999847025478563,1
+Fresh Leaf_2338.jpg,5319,2,Fresh Leaf,2,Fresh Leaf,0.9979574056127263,1
+Fresh Leaf_234.jpg,2625,2,Fresh Leaf,2,Fresh Leaf,0.9963258082904282,1
+Fresh Leaf_2341.jpg,5322,2,Fresh Leaf,2,Fresh Leaf,0.9998757566159082,1
+Fresh Leaf_2343.jpg,5324,2,Fresh Leaf,2,Fresh Leaf,0.9957401744104504,1
+Fresh Leaf_2345.jpg,5326,2,Fresh Leaf,2,Fresh Leaf,0.9994488522787319,1
+Fresh Leaf_2346.jpg,5327,2,Fresh Leaf,2,Fresh Leaf,0.9995096970891333,1
+Fresh Leaf_2348.jpg,5329,2,Fresh Leaf,2,Fresh Leaf,0.9992894129475939,1
+Fresh Leaf_235.jpg,5331,2,Fresh Leaf,2,Fresh Leaf,0.9988006730746499,1
+Fresh Leaf_2352.jpg,5334,2,Fresh Leaf,2,Fresh Leaf,0.9999107638113474,1
+Fresh Leaf_2363.jpg,5343,2,Fresh Leaf,2,Fresh Leaf,0.9945799480471768,1
+Fresh Leaf_2364.jpg,5344,2,Fresh Leaf,2,Fresh Leaf,0.9992324113542996,1
+Fresh Leaf_2365.jpg,5345,2,Fresh Leaf,2,Fresh Leaf,0.9571702251354092,1
+Fresh Leaf_2366.jpg,5346,2,Fresh Leaf,2,Fresh Leaf,0.9995587901079129,1
+Fresh Leaf_2379.JPG,5360,2,Fresh Leaf,2,Fresh Leaf,0.9974035209960558,1
+Fresh Leaf_2382.JPG,5364,2,Fresh Leaf,2,Fresh Leaf,0.9986067523137604,1
+Fresh Leaf_2383.JPG,5365,2,Fresh Leaf,2,Fresh Leaf,0.9956015690152142,1
+Fresh Leaf_240.jpg,5383,2,Fresh Leaf,2,Fresh Leaf,0.7026535891738185,1
+Fresh Leaf_2404.JPG,5388,2,Fresh Leaf,2,Fresh Leaf,0.9997597786518468,1
+Fresh Leaf_2415.JPG,5400,2,Fresh Leaf,2,Fresh Leaf,0.9995802025049456,1
+Fresh Leaf_2421.JPG,5406,2,Fresh Leaf,2,Fresh Leaf,0.9999735833501566,1
+Fresh Leaf_2429.JPG,5414,2,Fresh Leaf,2,Fresh Leaf,0.9969027477485402,1
+Fresh Leaf_2430.JPG,5416,2,Fresh Leaf,2,Fresh Leaf,0.9996569851607541,1
+Fresh Leaf_2433.jpg,5419,2,Fresh Leaf,2,Fresh Leaf,0.9834430415746177,1
+Fresh Leaf_2446.JPG,5433,2,Fresh Leaf,2,Fresh Leaf,0.9998043179998837,1
+Fresh Leaf_2452.JPG,5440,2,Fresh Leaf,2,Fresh Leaf,0.9998936040063154,1
+Fresh Leaf_2465.JPG,5454,2,Fresh Leaf,2,Fresh Leaf,0.9996638590023121,1
+Fresh Leaf_2467.jpg,5456,2,Fresh Leaf,2,Fresh Leaf,0.999362352999206,1
+Fresh Leaf_2471.JPG,5461,2,Fresh Leaf,2,Fresh Leaf,0.9999677071217529,1
+Fresh Leaf_2477.JPG,5467,2,Fresh Leaf,2,Fresh Leaf,0.9996340225797054,1
+Fresh Leaf_2478.jpg,5468,2,Fresh Leaf,2,Fresh Leaf,0.9988997461752035,1
+Fresh Leaf_248.jpg,5470,2,Fresh Leaf,2,Fresh Leaf,0.9816252353764992,1
+Fresh Leaf_2485.JPG,5476,2,Fresh Leaf,2,Fresh Leaf,0.999884570948928,1
+Fresh Leaf_2490.JPG,5482,2,Fresh Leaf,2,Fresh Leaf,0.9995680774423088,1
+Fresh Leaf_2510.JPG,5505,2,Fresh Leaf,2,Fresh Leaf,0.9994888627948366,1
+Fresh Leaf_2514.JPG,5509,2,Fresh Leaf,2,Fresh Leaf,0.9941831765641451,1
+Fresh Leaf_2515.JPG,5510,2,Fresh Leaf,2,Fresh Leaf,0.9923690788995945,1
+Fresh Leaf_2517.JPG,5512,2,Fresh Leaf,2,Fresh Leaf,0.9990148977261495,1
+Fresh Leaf_2520.JPG,5516,2,Fresh Leaf,2,Fresh Leaf,0.9999435069527056,1
+Fresh Leaf_2522.jpg,5518,2,Fresh Leaf,2,Fresh Leaf,0.999370182136358,1
+Fresh Leaf_2525.JPG,5521,2,Fresh Leaf,2,Fresh Leaf,0.9994100800451308,1
+Fresh Leaf_2551.JPG,5549,2,Fresh Leaf,2,Fresh Leaf,0.9999580629528301,1
+Fresh Leaf_2559.JPG,5557,2,Fresh Leaf,2,Fresh Leaf,0.954379133420781,1
+Fresh Leaf_2566.JPG,5564,2,Fresh Leaf,2,Fresh Leaf,0.9944494490851402,1
+Fresh Leaf_2569.JPG,5567,2,Fresh Leaf,2,Fresh Leaf,0.930714605154377,1
+Fresh Leaf_2570.JPG,332,2,Fresh Leaf,2,Fresh Leaf,0.9985175717446336,1
+Fresh Leaf_2580.JPG,5578,2,Fresh Leaf,2,Fresh Leaf,0.9282586536179867,1
+Fresh Leaf_2584.JPG,5582,2,Fresh Leaf,2,Fresh Leaf,0.9353075650315098,1
+Fresh Leaf_2592.JPG,5589,2,Fresh Leaf,2,Fresh Leaf,0.9941335393221782,1
+Fresh Leaf_2597.JPG,5593,2,Fresh Leaf,2,Fresh Leaf,0.9836996367545995,1
+Fresh Leaf_26.jpg,5595,2,Fresh Leaf,2,Fresh Leaf,0.9995532375417497,1
+Fresh Leaf_2602.JPG,5599,2,Fresh Leaf,2,Fresh Leaf,0.9703195843201965,1
+Fresh Leaf_2606.JPG,5603,2,Fresh Leaf,2,Fresh Leaf,0.999234932969234,1
+Fresh Leaf_2609.JPG,5606,2,Fresh Leaf,2,Fresh Leaf,0.9970891772194829,1
+Fresh Leaf_2612.JPG,5610,2,Fresh Leaf,2,Fresh Leaf,0.9262471069582866,1
+Fresh Leaf_2613.JPG,5611,2,Fresh Leaf,2,Fresh Leaf,0.9611861034511942,1
+Fresh Leaf_2622.JPG,5621,2,Fresh Leaf,2,Fresh Leaf,0.7899680339536983,1
+Fresh Leaf_2624.JPG,5623,2,Fresh Leaf,3,Insect Hole,0.673801385057638,0
+Fresh Leaf_263.jpg,5628,2,Fresh Leaf,2,Fresh Leaf,0.9995624160607506,1
+Fresh Leaf_2631.JPG,5630,2,Fresh Leaf,2,Fresh Leaf,0.997691826938609,1
+Fresh Leaf_2632.JPG,5631,2,Fresh Leaf,2,Fresh Leaf,0.9734505342784324,1
+Fresh Leaf_2633.JPG,5632,2,Fresh Leaf,2,Fresh Leaf,0.994192688668942,1
+Fresh Leaf_2634.JPG,5633,2,Fresh Leaf,3,Insect Hole,0.931232966404458,0
+Fresh Leaf_2636.JPG,5635,2,Fresh Leaf,2,Fresh Leaf,0.9868179521766981,1
+Fresh Leaf_2639.JPG,5638,2,Fresh Leaf,2,Fresh Leaf,0.9995485573138752,1
+Fresh Leaf_264.jpg,5639,2,Fresh Leaf,2,Fresh Leaf,0.9948337598147012,1
+Fresh Leaf_2640.JPG,5640,2,Fresh Leaf,2,Fresh Leaf,0.9994785846959372,1
+Fresh Leaf_2642.JPG,5642,2,Fresh Leaf,2,Fresh Leaf,0.9271596516676448,1
+Fresh Leaf_2643.JPG,5643,2,Fresh Leaf,2,Fresh Leaf,0.9181315350818756,1
+Fresh Leaf_2644.JPG,5644,2,Fresh Leaf,2,Fresh Leaf,0.9975111341848605,1
+Fresh Leaf_2650.JPG,5651,2,Fresh Leaf,2,Fresh Leaf,0.998296737906653,1
+Fresh Leaf_2651.JPG,5652,2,Fresh Leaf,2,Fresh Leaf,0.999024839349677,1
+Fresh Leaf_266.jpg,5661,2,Fresh Leaf,2,Fresh Leaf,0.9996535141750665,1
+Fresh Leaf_2661.JPG,5662,2,Fresh Leaf,2,Fresh Leaf,0.9962815256970694,1
+Fresh Leaf_2668.JPG,5668,2,Fresh Leaf,2,Fresh Leaf,0.9875682042775362,1
+Fresh Leaf_2670.JPG,5671,2,Fresh Leaf,2,Fresh Leaf,0.8642643170290878,1
+Fresh Leaf_2683.JPG,5684,2,Fresh Leaf,2,Fresh Leaf,0.9930220589674471,1
+Fresh Leaf_2686.JPG,5686,2,Fresh Leaf,2,Fresh Leaf,0.9893866492928571,1
+Fresh Leaf_2687.JPG,5687,2,Fresh Leaf,2,Fresh Leaf,0.9979753527162117,1
+Fresh Leaf_2699.JPG,5697,2,Fresh Leaf,2,Fresh Leaf,0.9979695403250567,1
+Fresh Leaf_2705.JPG,5704,2,Fresh Leaf,2,Fresh Leaf,0.9946303506161175,1
+Fresh Leaf_2708.JPG,5707,2,Fresh Leaf,2,Fresh Leaf,0.7887226991197607,1
+Fresh Leaf_2710.JPG,5710,2,Fresh Leaf,2,Fresh Leaf,0.9762733654761617,1
+Fresh Leaf_2712.JPG,5712,2,Fresh Leaf,2,Fresh Leaf,0.9614467329470161,1
+Fresh Leaf_2713.JPG,5713,2,Fresh Leaf,2,Fresh Leaf,0.981730172030997,1
+Fresh Leaf_2724.jpg,5725,2,Fresh Leaf,2,Fresh Leaf,0.9982810818361202,1
+Fresh Leaf_2726.jpg,5727,2,Fresh Leaf,2,Fresh Leaf,0.8938653954847104,1
+Fresh Leaf_2740.jpg,5743,2,Fresh Leaf,2,Fresh Leaf,0.9997457750681227,1
+Fresh Leaf_2742.jpg,5745,2,Fresh Leaf,2,Fresh Leaf,0.9963516350778743,1
+Fresh Leaf_2744.jpg,5747,2,Fresh Leaf,2,Fresh Leaf,0.9909181710489521,1
+Fresh Leaf_2767.jpg,5771,2,Fresh Leaf,2,Fresh Leaf,0.9951631571929614,1
+Fresh Leaf_277.jpg,1942,2,Fresh Leaf,2,Fresh Leaf,0.9999609269403187,1
+Fresh Leaf_2777.jpg,5781,2,Fresh Leaf,2,Fresh Leaf,0.9993076039536366,1
+Fresh Leaf_2796.jpg,5802,2,Fresh Leaf,2,Fresh Leaf,0.9924505789094574,1
+Fresh Leaf_2797.jpg,5803,2,Fresh Leaf,2,Fresh Leaf,0.9918844105325764,1
+Fresh Leaf_2806.jpg,5814,2,Fresh Leaf,2,Fresh Leaf,0.9975666087883125,1
+Fresh Leaf_2814.jpg,5822,2,Fresh Leaf,2,Fresh Leaf,0.9993292587403769,1
+Fresh Leaf_2816.jpg,5824,2,Fresh Leaf,2,Fresh Leaf,0.9969409233501194,1
+Fresh Leaf_2829.jpg,5837,2,Fresh Leaf,2,Fresh Leaf,0.9983530408257913,1
+Fresh Leaf_2830.jpg,5839,2,Fresh Leaf,2,Fresh Leaf,0.9976314815579135,1
+Fresh Leaf_2832.jpg,5841,2,Fresh Leaf,2,Fresh Leaf,0.9984394623411265,1
+Fresh Leaf_2833.jpg,5842,2,Fresh Leaf,2,Fresh Leaf,0.9997432660990703,1
+Fresh Leaf_284.jpg,5849,2,Fresh Leaf,2,Fresh Leaf,0.999888972318914,1
+Fresh Leaf_2846.jpg,5856,2,Fresh Leaf,2,Fresh Leaf,0.9935024652767118,1
+Fresh Leaf_2849.jpg,5859,2,Fresh Leaf,2,Fresh Leaf,0.9988353137179451,1
+Fresh Leaf_2851.jpg,5862,2,Fresh Leaf,2,Fresh Leaf,0.9976128138402652,1
+Fresh Leaf_2874.jpg,5887,2,Fresh Leaf,2,Fresh Leaf,0.9969159781198164,1
+Fresh Leaf_2875.jpg,5888,2,Fresh Leaf,2,Fresh Leaf,0.9973987126774299,1
+Fresh Leaf_2881.jpg,5893,2,Fresh Leaf,2,Fresh Leaf,0.9993520037136252,1
+Fresh Leaf_2882.jpg,5894,2,Fresh Leaf,2,Fresh Leaf,0.9995360186710095,1
+Fresh Leaf_2885.jpg,5897,2,Fresh Leaf,2,Fresh Leaf,0.9995343665147897,1
+Fresh Leaf_2893.jpg,5906,2,Fresh Leaf,2,Fresh Leaf,0.9026490114253346,1
+Fresh Leaf_2895.jpg,5908,2,Fresh Leaf,2,Fresh Leaf,0.9652376401188277,1
+Fresh Leaf_2900.jpg,5915,2,Fresh Leaf,2,Fresh Leaf,0.9501407817387937,1
+Fresh Leaf_2902.jpg,5917,2,Fresh Leaf,2,Fresh Leaf,0.9980618163046955,1
+Fresh Leaf_2907.jpg,5922,2,Fresh Leaf,2,Fresh Leaf,0.9995296614557817,1
+Fresh Leaf_2916.JPG,5932,2,Fresh Leaf,2,Fresh Leaf,0.5591152654496846,1
+Fresh Leaf_292.jpg,5936,2,Fresh Leaf,2,Fresh Leaf,0.9996669244002382,1
+Fresh Leaf_2922.JPG,5331,2,Fresh Leaf,2,Fresh Leaf,0.9983718106918351,1
+Fresh Leaf_2926.JPG,5942,2,Fresh Leaf,2,Fresh Leaf,0.9994857057231222,1
+Fresh Leaf_293.jpg,5946,2,Fresh Leaf,2,Fresh Leaf,0.9997229610100967,1
+Fresh Leaf_2931.JPG,5948,2,Fresh Leaf,2,Fresh Leaf,0.973675055573278,1
+Fresh Leaf_2952.JPG,5967,2,Fresh Leaf,2,Fresh Leaf,0.9739621537461822,1
+Fresh Leaf_2972.JPG,5984,2,Fresh Leaf,2,Fresh Leaf,0.80432379530048,1
+Fresh Leaf_2974.JPG,5986,2,Fresh Leaf,2,Fresh Leaf,0.9965401835313665,1
+Fresh Leaf_2975.JPG,5987,2,Fresh Leaf,2,Fresh Leaf,0.9672562688042868,1
+Fresh Leaf_2978.JPG,5990,2,Fresh Leaf,2,Fresh Leaf,0.9382815981769848,1
+Fresh Leaf_2998.JPG,6007,2,Fresh Leaf,2,Fresh Leaf,0.998131572034489,1
+Fresh Leaf_3000.JPG,6012,2,Fresh Leaf,2,Fresh Leaf,0.9996132248120033,1
+Fresh Leaf_3008.JPG,6018,2,Fresh Leaf,2,Fresh Leaf,0.9916779025885407,1
+Fresh Leaf_3025.JPG,6036,2,Fresh Leaf,2,Fresh Leaf,0.9933604817796122,1
+Fresh Leaf_3029.JPG,6040,2,Fresh Leaf,2,Fresh Leaf,0.7700486875228837,1
+Fresh Leaf_3040.JPG,6052,2,Fresh Leaf,2,Fresh Leaf,0.936508227230823,1
+Fresh Leaf_3044.JPG,5644,2,Fresh Leaf,2,Fresh Leaf,0.9910312731225931,1
+Fresh Leaf_3053.JPG,5967,2,Fresh Leaf,2,Fresh Leaf,0.9562988285335431,1
+Fresh Leaf_3054.JPG,6062,2,Fresh Leaf,2,Fresh Leaf,0.8446927276189053,1
+Fresh Leaf_306.jpg,6067,2,Fresh Leaf,2,Fresh Leaf,0.9998550668347252,1
+Fresh Leaf_3066.JPG,6073,2,Fresh Leaf,2,Fresh Leaf,0.9871781918698387,1
+Fresh Leaf_3071.JPG,6078,2,Fresh Leaf,2,Fresh Leaf,0.9945950809645704,1
+Fresh Leaf_309.jpg,6094,2,Fresh Leaf,2,Fresh Leaf,0.9997301873632718,1
+Fresh Leaf_3097.JPG,6102,2,Fresh Leaf,2,Fresh Leaf,0.9993653392700306,1
+Fresh Leaf_3098.JPG,323,2,Fresh Leaf,2,Fresh Leaf,0.9809517934790554,1
+Fresh Leaf_3100.JPG,6106,2,Fresh Leaf,2,Fresh Leaf,0.9987083134500421,1
+Fresh Leaf_3115.JPG,6121,2,Fresh Leaf,2,Fresh Leaf,0.9991561757165278,1
+Fresh Leaf_3116.JPG,6122,2,Fresh Leaf,2,Fresh Leaf,0.925363891777686,1
+Fresh Leaf_3121.JPG,6126,2,Fresh Leaf,2,Fresh Leaf,0.9996492775077462,1
+Fresh Leaf_313.jpg,6135,2,Fresh Leaf,2,Fresh Leaf,0.999341126770162,1
+Fresh Leaf_3131.JPG,6137,2,Fresh Leaf,2,Fresh Leaf,0.9874717048623148,1
+Fresh Leaf_3136.JPG,905,2,Fresh Leaf,2,Fresh Leaf,0.9949337810869793,1
+Fresh Leaf_3155.JPG,6158,2,Fresh Leaf,3,Insect Hole,0.736700125925278,0
+Fresh Leaf_3156.JPG,6159,2,Fresh Leaf,2,Fresh Leaf,0.9984459181364341,1
+Fresh Leaf_3158.JPG,6161,2,Fresh Leaf,2,Fresh Leaf,0.961330105967499,1
+Fresh Leaf_3162.JPG,6164,2,Fresh Leaf,2,Fresh Leaf,0.9958327318794642,1
+Fresh Leaf_3163.JPG,6165,2,Fresh Leaf,0,Black Spot,0.9348907000787637,0
+Fresh Leaf_3170.JPG,6172,2,Fresh Leaf,2,Fresh Leaf,0.9944395225644013,1
+Fresh Leaf_3180.JPG,6183,2,Fresh Leaf,2,Fresh Leaf,0.998807557621813,1
+Fresh Leaf_3184.JPG,6187,2,Fresh Leaf,2,Fresh Leaf,0.9741943570892543,1
+Fresh Leaf_3192.JPG,6195,2,Fresh Leaf,2,Fresh Leaf,0.9816650963687311,1
+Fresh Leaf_3196.JPG,6199,2,Fresh Leaf,2,Fresh Leaf,0.9984724232680601,1
+Fresh Leaf_3199.JPG,5406,2,Fresh Leaf,2,Fresh Leaf,0.9972854865061289,1
+Fresh Leaf_320.jpg,6203,2,Fresh Leaf,2,Fresh Leaf,0.9999442618586791,1
+Fresh Leaf_3200.JPG,6204,2,Fresh Leaf,2,Fresh Leaf,0.9223588041446507,1
+Fresh Leaf_3204.JPG,6208,2,Fresh Leaf,2,Fresh Leaf,0.9958516615075595,1
+Fresh Leaf_3210.jpg,6215,2,Fresh Leaf,2,Fresh Leaf,0.9898011154353873,1
+Fresh Leaf_3217.JPG,6221,2,Fresh Leaf,2,Fresh Leaf,0.993817010132532,1
+Fresh Leaf_3222.JPG,6226,2,Fresh Leaf,2,Fresh Leaf,0.9990208817715713,1
+Fresh Leaf_3223.JPG,6227,2,Fresh Leaf,2,Fresh Leaf,0.9983754773816899,1
+Fresh Leaf_3231.JPG,6235,2,Fresh Leaf,2,Fresh Leaf,0.9973454701830939,1
+Fresh Leaf_3249.JPG,6253,2,Fresh Leaf,0,Black Spot,0.7102042277871463,0
+Fresh Leaf_325.jpg,6254,2,Fresh Leaf,2,Fresh Leaf,0.9997852121904186,1
+Fresh Leaf_3265.JPG,6270,2,Fresh Leaf,2,Fresh Leaf,0.9950457049956261,1
+Fresh Leaf_3269.JPG,6274,2,Fresh Leaf,3,Insect Hole,0.5687834461152613,0
+Fresh Leaf_3280.JPG,6285,2,Fresh Leaf,2,Fresh Leaf,0.9938247682215064,1
+Fresh Leaf_3282.jpg,6287,2,Fresh Leaf,2,Fresh Leaf,0.9919118921982116,1
+Fresh Leaf_3296.JPG,6301,2,Fresh Leaf,2,Fresh Leaf,0.9970326213414282,1
+Fresh Leaf_3320.jpg,6328,2,Fresh Leaf,2,Fresh Leaf,0.9985045325122707,1
+Fresh Leaf_3325.jpg,6333,2,Fresh Leaf,2,Fresh Leaf,0.9957239706200066,1
+Fresh Leaf_3328.jpg,6336,2,Fresh Leaf,2,Fresh Leaf,0.957287023252058,1
+Fresh Leaf_3333.jpg,6342,2,Fresh Leaf,2,Fresh Leaf,0.9970459122963788,1
+Fresh Leaf_3341.jpg,6351,2,Fresh Leaf,2,Fresh Leaf,0.9937512929673593,1
+Fresh Leaf_335.jpg,6360,2,Fresh Leaf,2,Fresh Leaf,0.9995947645411078,1
+Fresh Leaf_3361.jpg,6373,2,Fresh Leaf,2,Fresh Leaf,0.9943668590826654,1
+Fresh Leaf_3367.jpg,6379,2,Fresh Leaf,2,Fresh Leaf,0.9992309354652962,1
+Fresh Leaf_3371.jpg,6384,2,Fresh Leaf,2,Fresh Leaf,0.9476765744900788,1
+Fresh Leaf_338.jpg,6393,2,Fresh Leaf,2,Fresh Leaf,0.9965311556656484,1
+Fresh Leaf_3387.jpg,6401,2,Fresh Leaf,2,Fresh Leaf,0.9908678114584241,1
+Fresh Leaf_3396.jpg,6411,2,Fresh Leaf,2,Fresh Leaf,0.998096493511305,1
+Fresh Leaf_34.JPG,6414,2,Fresh Leaf,2,Fresh Leaf,0.8184687640088077,1
+Fresh Leaf_3411.jpg,6428,2,Fresh Leaf,2,Fresh Leaf,0.9971962286862619,1
+Fresh Leaf_3427.jpg,6444,2,Fresh Leaf,2,Fresh Leaf,0.9943853634954918,1
+Fresh Leaf_3430.jpg,6448,2,Fresh Leaf,2,Fresh Leaf,0.7431668822790853,1
+Fresh Leaf_3437.jpg,6453,2,Fresh Leaf,2,Fresh Leaf,0.9943264173765756,1
+Fresh Leaf_344.jpg,6456,2,Fresh Leaf,2,Fresh Leaf,0.9980827167324647,1
+Fresh Leaf_345.jpg,6467,2,Fresh Leaf,2,Fresh Leaf,0.999663288556523,1
+Fresh Leaf_3468.jpg,6487,2,Fresh Leaf,2,Fresh Leaf,0.9983437350350285,1
+Fresh Leaf_3477.jpg,6497,2,Fresh Leaf,2,Fresh Leaf,0.9997393589574275,1
+Fresh Leaf_3480.jpg,6500,2,Fresh Leaf,2,Fresh Leaf,0.99486068023239,1
+Fresh Leaf_3487.jpg,6507,2,Fresh Leaf,2,Fresh Leaf,0.975408922863084,1
+Fresh Leaf_349.jpg,6510,2,Fresh Leaf,2,Fresh Leaf,0.9971803936298932,1
+Fresh Leaf_3497.jpg,6517,2,Fresh Leaf,2,Fresh Leaf,0.9820795259535365,1
+Fresh Leaf_3510.jpg,6531,2,Fresh Leaf,2,Fresh Leaf,0.9942157853726451,1
+Fresh Leaf_3516.jpg,6537,2,Fresh Leaf,2,Fresh Leaf,0.9976416324454729,1
+Fresh Leaf_3520.jpg,6542,2,Fresh Leaf,2,Fresh Leaf,0.9824325307272102,1
+Fresh Leaf_3521.jpg,6543,2,Fresh Leaf,2,Fresh Leaf,0.9997741509007863,1
+Fresh Leaf_3534.jpg,6556,2,Fresh Leaf,2,Fresh Leaf,0.8873636029601093,1
+Fresh Leaf_3542.jpg,6565,2,Fresh Leaf,2,Fresh Leaf,0.8517754456365146,1
+Fresh Leaf_3544.jpg,6566,2,Fresh Leaf,2,Fresh Leaf,0.98875555698139,1
+Fresh Leaf_3547.jpg,6569,2,Fresh Leaf,2,Fresh Leaf,0.9778217171656578,1
+Fresh Leaf_3565.jpg,6588,2,Fresh Leaf,2,Fresh Leaf,0.9999594608782126,1
+Fresh Leaf_3567.jpg,6590,2,Fresh Leaf,2,Fresh Leaf,0.9819751758600793,1
+Fresh Leaf_3568.jpg,6591,2,Fresh Leaf,2,Fresh Leaf,0.9836139672670959,1
+Fresh Leaf_3570.jpg,6594,2,Fresh Leaf,2,Fresh Leaf,0.9977942248054567,1
+Fresh Leaf_3571.jpg,6595,2,Fresh Leaf,2,Fresh Leaf,0.9731107044942952,1
+Fresh Leaf_3573.jpg,6597,2,Fresh Leaf,2,Fresh Leaf,0.9997766261616587,1
+Fresh Leaf_3575.jpg,6599,2,Fresh Leaf,2,Fresh Leaf,0.8634736752022539,1
+Fresh Leaf_3585.jpg,6610,2,Fresh Leaf,2,Fresh Leaf,0.9997131952894095,1
+Fresh Leaf_3593.jpg,6618,2,Fresh Leaf,2,Fresh Leaf,0.9963084831339442,1
+Fresh Leaf_3598.jpg,6623,2,Fresh Leaf,2,Fresh Leaf,0.7964467389315918,1
+Fresh Leaf_3599.jpg,6624,2,Fresh Leaf,2,Fresh Leaf,0.9941085891010178,1
+Fresh Leaf_3602.jpg,6629,2,Fresh Leaf,2,Fresh Leaf,0.9991454709547314,1
+Fresh Leaf_3611.jpg,6638,2,Fresh Leaf,2,Fresh Leaf,0.8772147763692704,1
+Fresh Leaf_362.jpg,6647,2,Fresh Leaf,2,Fresh Leaf,0.9986868583650147,1
+Fresh Leaf_3628.jpg,6655,2,Fresh Leaf,2,Fresh Leaf,0.9955783614227661,1
+Fresh Leaf_3632.jpg,6660,2,Fresh Leaf,2,Fresh Leaf,0.6755830279222214,1
+Fresh Leaf_364.jpg,6668,2,Fresh Leaf,2,Fresh Leaf,0.9991054008949216,1
+Fresh Leaf_3643.jpg,6672,2,Fresh Leaf,2,Fresh Leaf,0.9720250972728532,1
+Fresh Leaf_3650.jpg,6678,2,Fresh Leaf,2,Fresh Leaf,0.9945858525643606,1
+Fresh Leaf_3652.jpg,6680,2,Fresh Leaf,2,Fresh Leaf,0.9409550721839476,1
+Fresh Leaf_3663.jpg,6689,2,Fresh Leaf,2,Fresh Leaf,0.9992653243585768,1
+Fresh Leaf_3670.jpg,6697,2,Fresh Leaf,2,Fresh Leaf,0.9865292141724039,1
+Fresh Leaf_3675.jpg,6701,2,Fresh Leaf,2,Fresh Leaf,0.9908331394796714,1
+Fresh Leaf_3677.jpg,6703,2,Fresh Leaf,2,Fresh Leaf,0.9999303945261625,1
+Fresh Leaf_3678.jpg,6704,2,Fresh Leaf,2,Fresh Leaf,0.9704813406862536,1
+Fresh Leaf_3679.jpg,6705,2,Fresh Leaf,2,Fresh Leaf,0.9881440776620638,1
+Fresh Leaf_368.jpg,6706,2,Fresh Leaf,2,Fresh Leaf,0.9998735544392339,1
+Fresh Leaf_3689.jpg,6715,2,Fresh Leaf,2,Fresh Leaf,0.9888609738002241,1
+Fresh Leaf_3690.jpg,6716,2,Fresh Leaf,2,Fresh Leaf,0.9912791070115988,1
+Fresh Leaf_3707.jpg,6732,2,Fresh Leaf,2,Fresh Leaf,0.9988281238611543,1
+Fresh Leaf_3710.jpg,6736,2,Fresh Leaf,2,Fresh Leaf,0.9973915138512208,1
+Fresh Leaf_373.jpg,6753,2,Fresh Leaf,2,Fresh Leaf,0.9873368423086712,1
+Fresh Leaf_3733.jpg,6756,2,Fresh Leaf,2,Fresh Leaf,0.9327109027462255,1
+Fresh Leaf_3735.jpg,6758,2,Fresh Leaf,2,Fresh Leaf,0.9979574749514689,1
+Fresh Leaf_3736.jpg,6759,2,Fresh Leaf,2,Fresh Leaf,0.9995238416211422,1
+Fresh Leaf_3744.jpg,6768,2,Fresh Leaf,2,Fresh Leaf,0.9997967859369072,1
+Fresh Leaf_3757.jpg,6782,2,Fresh Leaf,2,Fresh Leaf,0.9409689133072406,1
+Fresh Leaf_3758.jpg,6783,2,Fresh Leaf,2,Fresh Leaf,0.9919395544416021,1
+Fresh Leaf_376.jpg,6785,2,Fresh Leaf,2,Fresh Leaf,0.999656174104529,1
+Fresh Leaf_3761.jpg,6786,2,Fresh Leaf,2,Fresh Leaf,0.9937947375357884,1
+Fresh Leaf_3777.jpg,6802,2,Fresh Leaf,2,Fresh Leaf,0.9952125636897455,1
+Fresh Leaf_3782.jpg,6808,2,Fresh Leaf,2,Fresh Leaf,0.9871674625171053,1
+Fresh Leaf_3807.jpg,6830,2,Fresh Leaf,2,Fresh Leaf,0.9995004348898827,1
+Fresh Leaf_382.jpg,6843,2,Fresh Leaf,2,Fresh Leaf,0.9996816521275328,1
+Fresh Leaf_3827.jpg,6850,2,Fresh Leaf,2,Fresh Leaf,0.995834255817241,1
+Fresh Leaf_3833.jpg,6857,2,Fresh Leaf,2,Fresh Leaf,0.9817622829195082,1
+Fresh Leaf_3834.jpg,6858,2,Fresh Leaf,2,Fresh Leaf,0.5791281355396873,1
+Fresh Leaf_3839.jpg,6862,2,Fresh Leaf,2,Fresh Leaf,0.9970592122838019,1
+Fresh Leaf_3844.jpg,6868,2,Fresh Leaf,2,Fresh Leaf,0.9959329234797454,1
+Fresh Leaf_390.jpg,6874,2,Fresh Leaf,2,Fresh Leaf,0.997272073877952,1
+Fresh Leaf_394.jpg,6878,2,Fresh Leaf,2,Fresh Leaf,0.9996404260970279,1
+Fresh Leaf_396.jpg,6880,2,Fresh Leaf,2,Fresh Leaf,0.9956535355020035,1
+Fresh Leaf_4.JPG,6883,2,Fresh Leaf,2,Fresh Leaf,0.7846068433591035,1
+Fresh Leaf_405.jpg,6889,2,Fresh Leaf,2,Fresh Leaf,0.9992677747975389,1
+Fresh Leaf_413.jpg,6898,2,Fresh Leaf,2,Fresh Leaf,0.9865666354069832,1
+Fresh Leaf_414.jpg,6889,2,Fresh Leaf,2,Fresh Leaf,0.9997228962799719,1
+Fresh Leaf_417.jpg,6900,2,Fresh Leaf,2,Fresh Leaf,0.9990905058900237,1
+Fresh Leaf_420.jpg,6904,2,Fresh Leaf,2,Fresh Leaf,0.9999653914057575,1
+Fresh Leaf_421.jpg,6905,2,Fresh Leaf,2,Fresh Leaf,0.9994672533505394,1
+Fresh Leaf_425.jpg,6909,2,Fresh Leaf,2,Fresh Leaf,0.9996208422037196,1
+Fresh Leaf_426.jpg,6910,2,Fresh Leaf,2,Fresh Leaf,0.9969194742349035,1
+Fresh Leaf_444.jpg,6926,2,Fresh Leaf,2,Fresh Leaf,0.9985877974860138,1
+Fresh Leaf_450.jpg,6931,2,Fresh Leaf,2,Fresh Leaf,0.9998859872363444,1
+Fresh Leaf_462.jpg,6940,2,Fresh Leaf,2,Fresh Leaf,0.8783775417695575,1
+Fresh Leaf_465.jpg,6943,2,Fresh Leaf,2,Fresh Leaf,0.9998850640256848,1
+Fresh Leaf_474.jpg,6951,2,Fresh Leaf,2,Fresh Leaf,0.9998656580282808,1
+Fresh Leaf_480.jpg,6956,2,Fresh Leaf,2,Fresh Leaf,0.9998560527731061,1
+Fresh Leaf_489.jpg,2625,2,Fresh Leaf,2,Fresh Leaf,0.9997606207509315,1
+Fresh Leaf_490.jpg,6965,2,Fresh Leaf,2,Fresh Leaf,0.9990090759002235,1
+Fresh Leaf_491.jpg,6966,2,Fresh Leaf,2,Fresh Leaf,0.9993276478801493,1
+Fresh Leaf_493.jpg,6968,2,Fresh Leaf,2,Fresh Leaf,0.9988574851904622,1
+Fresh Leaf_498.jpg,6966,2,Fresh Leaf,2,Fresh Leaf,0.998330263414537,1
+Fresh Leaf_505.jpg,6978,2,Fresh Leaf,2,Fresh Leaf,0.9998089324507696,1
+Fresh Leaf_514.jpg,6978,2,Fresh Leaf,2,Fresh Leaf,0.999471063771122,1
+Fresh Leaf_516.jpg,6989,2,Fresh Leaf,2,Fresh Leaf,0.9985339092707055,1
+Fresh Leaf_524.jpg,6996,2,Fresh Leaf,2,Fresh Leaf,0.9972451424566887,1
+Fresh Leaf_534.jpg,1942,2,Fresh Leaf,2,Fresh Leaf,0.9959937500763794,1
+Fresh Leaf_535.jpg,1037,2,Fresh Leaf,2,Fresh Leaf,0.9982056468687494,1
+Fresh Leaf_541.jpg,7011,2,Fresh Leaf,2,Fresh Leaf,0.9946099191308934,1
+Fresh Leaf_546.jpg,7016,2,Fresh Leaf,2,Fresh Leaf,0.9991653078019311,1
+Fresh Leaf_548.jpg,7018,2,Fresh Leaf,2,Fresh Leaf,0.9984809835249829,1
+Fresh Leaf_550.jpg,7021,2,Fresh Leaf,2,Fresh Leaf,0.9829581856952645,1
+Fresh Leaf_555.jpg,7025,2,Fresh Leaf,2,Fresh Leaf,0.9987804501690566,1
+Fresh Leaf_565.jpg,7036,2,Fresh Leaf,2,Fresh Leaf,0.999788879559573,1
+Fresh Leaf_567.jpg,7038,2,Fresh Leaf,2,Fresh Leaf,0.9936517710295631,1
+Fresh Leaf_577.jpg,7049,2,Fresh Leaf,2,Fresh Leaf,0.994398392217587,1
+Fresh Leaf_58.jpg,7052,2,Fresh Leaf,2,Fresh Leaf,0.9978128223956187,1
+Fresh Leaf_583.jpg,7056,2,Fresh Leaf,2,Fresh Leaf,0.9963593423448482,1
+Fresh Leaf_588.jpg,7061,2,Fresh Leaf,2,Fresh Leaf,0.9984120308808968,1
+Fresh Leaf_598.jpg,7071,2,Fresh Leaf,2,Fresh Leaf,0.9996800267454616,1
+Fresh Leaf_599.jpg,7072,2,Fresh Leaf,2,Fresh Leaf,0.999265293139986,1
+Fresh Leaf_605.jpg,1037,2,Fresh Leaf,2,Fresh Leaf,0.9993350363213849,1
+Fresh Leaf_609.jpg,7082,2,Fresh Leaf,2,Fresh Leaf,0.9993250826281221,1
+Fresh Leaf_618.jpg,7091,2,Fresh Leaf,2,Fresh Leaf,0.999714602871909,1
+Fresh Leaf_628.jpg,7097,2,Fresh Leaf,2,Fresh Leaf,0.9997829950116247,1
+Fresh Leaf_629.jpg,7098,2,Fresh Leaf,2,Fresh Leaf,0.9958249562188006,1
+Fresh Leaf_631.jpg,7101,2,Fresh Leaf,2,Fresh Leaf,0.999578958420357,1
+Fresh Leaf_633.jpg,7102,2,Fresh Leaf,2,Fresh Leaf,0.9985630125671333,1
+Fresh Leaf_645.jpg,7114,2,Fresh Leaf,2,Fresh Leaf,0.9988256053962611,1
+Fresh Leaf_657.jpg,7124,2,Fresh Leaf,2,Fresh Leaf,0.9998406904414096,1
+Fresh Leaf_674.jpg,7138,2,Fresh Leaf,2,Fresh Leaf,0.9985307575848215,1
+Fresh Leaf_682.jpg,7145,2,Fresh Leaf,2,Fresh Leaf,0.9995092755930907,1
+Fresh Leaf_688.jpg,7149,2,Fresh Leaf,2,Fresh Leaf,0.9999089557803598,1
+Fresh Leaf_689.jpg,7150,2,Fresh Leaf,2,Fresh Leaf,0.9999164025742254,1
+Fresh Leaf_711.jpg,7173,2,Fresh Leaf,2,Fresh Leaf,0.9985074440906875,1
+Fresh Leaf_712.jpg,7174,2,Fresh Leaf,2,Fresh Leaf,0.9679175613256741,1
+Fresh Leaf_725.jpg,2625,2,Fresh Leaf,2,Fresh Leaf,0.999244648650476,1
+Fresh Leaf_730.jpg,7191,2,Fresh Leaf,2,Fresh Leaf,0.9985577704737713,1
+Fresh Leaf_74.jpg,7200,2,Fresh Leaf,2,Fresh Leaf,0.997440865734802,1
+Fresh Leaf_744.jpg,7205,2,Fresh Leaf,2,Fresh Leaf,0.9969472615703674,1
+Fresh Leaf_75.jpg,7211,2,Fresh Leaf,2,Fresh Leaf,0.9995770149738553,1
+Fresh Leaf_756.jpg,7217,2,Fresh Leaf,2,Fresh Leaf,0.999797366716671,1
+Fresh Leaf_760.jpg,7222,2,Fresh Leaf,2,Fresh Leaf,0.9998977526954116,1
+Fresh Leaf_764.jpg,7226,2,Fresh Leaf,2,Fresh Leaf,0.9997268608113247,1
+Fresh Leaf_766.jpg,7228,2,Fresh Leaf,2,Fresh Leaf,0.9991051677155347,1
+Fresh Leaf_778.jpg,7239,2,Fresh Leaf,2,Fresh Leaf,0.9996151325088438,1
+Fresh Leaf_78.jpg,7240,2,Fresh Leaf,2,Fresh Leaf,0.9983265199876086,1
+Fresh Leaf_794.jpg,7254,2,Fresh Leaf,2,Fresh Leaf,0.9991324481635462,1
+Fresh Leaf_80.jpg,7260,2,Fresh Leaf,2,Fresh Leaf,0.990311170544225,1
+Fresh Leaf_808.jpg,7266,2,Fresh Leaf,2,Fresh Leaf,0.9998821728722064,1
+Fresh Leaf_811.jpg,7269,2,Fresh Leaf,2,Fresh Leaf,0.9989812587244454,1
+Fresh Leaf_814.jpg,7271,2,Fresh Leaf,2,Fresh Leaf,0.9928051081556816,1
+Fresh Leaf_823.jpg,7280,2,Fresh Leaf,2,Fresh Leaf,0.9869283720381307,1
+Fresh Leaf_825.jpg,7282,2,Fresh Leaf,2,Fresh Leaf,0.9997004752892384,1
+Fresh Leaf_826.jpg,7283,2,Fresh Leaf,2,Fresh Leaf,0.9998824372988959,1
+Fresh Leaf_832.jpg,7290,2,Fresh Leaf,2,Fresh Leaf,0.9996954259711793,1
+Fresh Leaf_84.jpg,7295,2,Fresh Leaf,2,Fresh Leaf,0.9968706876598858,1
+Fresh Leaf_841.jpg,7296,2,Fresh Leaf,2,Fresh Leaf,0.9999098978236932,1
+Fresh Leaf_845.jpg,7298,2,Fresh Leaf,2,Fresh Leaf,0.9997002357319241,1
+Fresh Leaf_855.jpg,7306,2,Fresh Leaf,2,Fresh Leaf,0.9983030960555451,1
+Fresh Leaf_863.jpg,7306,2,Fresh Leaf,2,Fresh Leaf,0.999541995465184,1
+Fresh Leaf_874.JPG,7325,2,Fresh Leaf,2,Fresh Leaf,0.9993857470683389,1
+Fresh Leaf_876.JPG,7327,2,Fresh Leaf,2,Fresh Leaf,0.9995977547883316,1
+Fresh Leaf_905.JPG,7360,2,Fresh Leaf,2,Fresh Leaf,0.9906750222369433,1
+Fresh Leaf_915.jpg,7371,2,Fresh Leaf,2,Fresh Leaf,0.999972633279553,1
+Fresh Leaf_916.JPG,7372,2,Fresh Leaf,2,Fresh Leaf,0.9982323455467488,1
+Fresh Leaf_923.JPG,7380,2,Fresh Leaf,2,Fresh Leaf,0.9994939609110646,1
+Fresh Leaf_940.JPG,7399,2,Fresh Leaf,2,Fresh Leaf,0.999320159656589,1
+Fresh Leaf_941.JPG,7400,2,Fresh Leaf,2,Fresh Leaf,0.9995014423849865,1
+Fresh Leaf_947.JPG,7406,2,Fresh Leaf,2,Fresh Leaf,0.9988576616394798,1
+Fresh Leaf_951.JPG,7411,2,Fresh Leaf,2,Fresh Leaf,0.9999142717201018,1
+Fresh Leaf_952.JPG,7412,2,Fresh Leaf,2,Fresh Leaf,0.9984645470927279,1
+Fresh Leaf_955.JPG,7415,2,Fresh Leaf,2,Fresh Leaf,0.995722574212009,1
+Fresh Leaf_968.JPG,7429,2,Fresh Leaf,2,Fresh Leaf,0.9934815030047112,1
+Fresh Leaf_981.jpg,7444,2,Fresh Leaf,2,Fresh Leaf,0.994626697854076,1
+Insects_1.JPG,7464,3,Insect Hole,3,Insect Hole,0.9522947886860763,1
+Insects_10.jpg,7465,3,Insect Hole,3,Insect Hole,0.5570151164867853,1
+Insects_1000.JPG,7467,3,Insect Hole,3,Insect Hole,0.9995537960794822,1
+Insects_1023.JPG,7491,3,Insect Hole,3,Insect Hole,0.9870115093115539,1
+Insects_1030.JPG,7498,3,Insect Hole,3,Insect Hole,0.8267353035025213,1
+Insects_1034.JPG,7502,3,Insect Hole,3,Insect Hole,0.9990781741249771,1
+Insects_1038.JPG,7506,3,Insect Hole,3,Insect Hole,0.6139125597503788,1
+Insects_1049.JPG,7518,3,Insect Hole,3,Insect Hole,0.9996809858561038,1
+Insects_1050.JPG,7520,3,Insect Hole,3,Insect Hole,0.9972974594197996,1
+Insects_1059.JPG,7529,3,Insect Hole,3,Insect Hole,0.9505449415172421,1
+Insects_1062.JPG,7533,3,Insect Hole,0,Black Spot,0.7755513623276454,0
+Insects_1072.JPG,7544,3,Insect Hole,3,Insect Hole,0.9965688671124319,1
+Insects_1078.jpg,7550,3,Insect Hole,3,Insect Hole,0.9998860807263138,1
+Insects_1082.JPG,7555,3,Insect Hole,0,Black Spot,0.5461774123778447,0
+Insects_109.jpg,7563,3,Insect Hole,3,Insect Hole,0.9815044235817875,1
+Insects_1090.jpg,7564,3,Insect Hole,0,Black Spot,0.8874094661183629,0
+Insects_1091.JPG,7565,3,Insect Hole,3,Insect Hole,0.9898072968094729,1
+Insects_1096.JPG,7570,3,Insect Hole,3,Insect Hole,0.9990912230325788,1
+Insects_1102.JPG,7578,3,Insect Hole,3,Insect Hole,0.9959495647733474,1
+Insects_1119.JPG,7595,3,Insect Hole,3,Insect Hole,0.9969463540750321,1
+Insects_1121.jpg,7598,3,Insect Hole,3,Insect Hole,0.9853053091010819,1
+Insects_1150.JPG,7630,3,Insect Hole,3,Insect Hole,0.9818321213772392,1
+Insects_1154.JPG,7634,3,Insect Hole,3,Insect Hole,0.9862839744699067,1
+Insects_1166.jpg,7647,3,Insect Hole,0,Black Spot,0.878319872424137,0
+Insects_1168.JPG,7649,3,Insect Hole,3,Insect Hole,0.9998250429612455,1
+Insects_1175.JPG,7657,3,Insect Hole,3,Insect Hole,0.9980445906514901,1
+Insects_1177.jpg,7659,3,Insect Hole,0,Black Spot,0.8750686407797775,0
+Insects_1182.JPG,7664,3,Insect Hole,3,Insect Hole,0.9948765990581115,1
+Insects_1183.JPG,7665,3,Insect Hole,3,Insect Hole,0.9955621289628929,1
+Insects_1186.JPG,7668,3,Insect Hole,3,Insect Hole,0.9646876651577345,1
+Insects_1187.JPG,7669,3,Insect Hole,2,Fresh Leaf,0.47069385060238816,0
+Insects_119.jpg,7672,3,Insect Hole,3,Insect Hole,0.9785125783410121,1
+Insects_1191.JPG,7674,3,Insect Hole,3,Insect Hole,0.9749032439259474,1
+Insects_1192.JPG,7675,3,Insect Hole,3,Insect Hole,0.9956612388805215,1
+Insects_1202.JPG,7687,3,Insect Hole,2,Fresh Leaf,0.9981672029586829,0
+Insects_1214.JPG,7700,3,Insect Hole,3,Insect Hole,0.9995657618573307,1
+Insects_1223.JPG,7710,3,Insect Hole,3,Insect Hole,0.999239477298035,1
+Insects_1230.jpg,7718,3,Insect Hole,3,Insect Hole,0.9966659283731767,1
+Insects_1242.JPG,7731,3,Insect Hole,3,Insect Hole,0.9888787822107152,1
+Insects_1251.JPG,7741,3,Insect Hole,3,Insect Hole,0.9928072756711169,1
+Insects_1252.JPG,7742,3,Insect Hole,3,Insect Hole,0.9883691452379713,1
+Insects_1255.JPG,7745,3,Insect Hole,2,Fresh Leaf,0.5595859896422585,0
+Insects_1268.JPG,7757,3,Insect Hole,3,Insect Hole,0.9968834206755676,1
+Insects_1270.JPG,7760,3,Insect Hole,3,Insect Hole,0.99976057036757,1
+Insects_129.jpg,7775,3,Insect Hole,3,Insect Hole,0.9999188047842003,1
+Insects_1292.JPG,7778,3,Insect Hole,3,Insect Hole,0.9941060581376374,1
+Insects_1297.JPG,7782,3,Insect Hole,3,Insect Hole,0.9998322462963866,1
+Insects_1302.JPG,7788,3,Insect Hole,3,Insect Hole,0.8134919294937252,1
+Insects_1308.JPG,7794,3,Insect Hole,0,Black Spot,0.555561458780732,0
+Insects_1313.jpg,7800,3,Insect Hole,3,Insect Hole,0.9955769233575315,1
+Insects_1318.JPG,7805,3,Insect Hole,3,Insect Hole,0.9996408952263461,1
+Insects_1326.JPG,7813,3,Insect Hole,3,Insect Hole,0.9996760353663462,1
+Insects_1337.JPG,7824,3,Insect Hole,2,Fresh Leaf,0.8678392275778561,0
+Insects_1339.JPG,7826,3,Insect Hole,3,Insect Hole,0.9999719157721745,1
+Insects_1342.JPG,7830,3,Insect Hole,3,Insect Hole,0.9968701432145433,1
+Insects_1343.JPG,7831,3,Insect Hole,3,Insect Hole,0.9854336602954293,1
+Insects_1346.JPG,7834,3,Insect Hole,3,Insect Hole,0.9540812399376225,1
+Insects_1349.JPG,7837,3,Insect Hole,3,Insect Hole,0.9991150016418167,1
+Insects_1352.JPG,7841,3,Insect Hole,3,Insect Hole,0.9933916241485085,1
+Insects_1353.JPG,7842,3,Insect Hole,3,Insect Hole,0.9997342755823838,1
+Insects_136.jpg,7848,3,Insect Hole,3,Insect Hole,0.9953046119405154,1
+Insects_1365.JPG,7854,3,Insect Hole,3,Insect Hole,0.9927492584450488,1
+Insects_1366.JPG,7855,3,Insect Hole,3,Insect Hole,0.9971302033577665,1
+Insects_1369.JPG,7858,3,Insect Hole,3,Insect Hole,0.999943704990198,1
+Insects_1375.JPG,7865,3,Insect Hole,3,Insect Hole,0.976659968526297,1
+Insects_1384.JPG,7875,3,Insect Hole,3,Insect Hole,0.9995154186932569,1
+Insects_1389.JPG,7880,3,Insect Hole,2,Fresh Leaf,0.5921860089476426,0
+Insects_1392.JPG,7884,3,Insect Hole,3,Insect Hole,0.9024248993244228,1
+Insects_1396.JPG,7888,3,Insect Hole,3,Insect Hole,0.9985020690741072,1
+Insects_1402.JPG,7894,3,Insect Hole,3,Insect Hole,0.9893504824078806,1
+Insects_1403.JPG,7895,3,Insect Hole,3,Insect Hole,0.9919830569433377,1
+Insects_1408.JPG,7900,3,Insect Hole,3,Insect Hole,0.9989030559734481,1
+Insects_1409.JPG,7901,3,Insect Hole,3,Insect Hole,0.6482889656828358,1
+Insects_141.jpg,7902,3,Insect Hole,3,Insect Hole,0.9998765354964649,1
+Insects_1456.JPG,7951,3,Insect Hole,3,Insect Hole,0.9958196988648549,1
+Insects_1461.JPG,7957,3,Insect Hole,3,Insect Hole,0.9996384657050778,1
+Insects_1463.JPG,7959,3,Insect Hole,3,Insect Hole,0.9999757720084999,1
+Insects_1464.JPG,7960,3,Insect Hole,3,Insect Hole,0.9966367164351256,1
+Insects_1480.JPG,7978,3,Insect Hole,3,Insect Hole,0.9999024978911162,1
+Insects_1487.JPG,7985,3,Insect Hole,0,Black Spot,0.6281789271188364,0
+Insects_1488.JPG,7986,3,Insect Hole,3,Insect Hole,0.9977168283072766,1
+Insects_1493.JPG,7992,3,Insect Hole,3,Insect Hole,0.9997766696862717,1
+Insects_1504.JPG,8004,3,Insect Hole,3,Insect Hole,0.9124182866027638,1
+Insects_1505.jpg,8005,3,Insect Hole,3,Insect Hole,0.9989368043679407,1
+Insects_1506.jpg,8006,3,Insect Hole,3,Insect Hole,0.9982174020231528,1
+Insects_1510.JPG,8011,3,Insect Hole,3,Insect Hole,0.9996263470035021,1
+Insects_1516.jpg,8017,3,Insect Hole,3,Insect Hole,0.9987567064248849,1
+Insects_1517.jpg,8018,3,Insect Hole,3,Insect Hole,0.9996456267720676,1
+Insects_1532.JPG,8034,3,Insect Hole,3,Insect Hole,0.9971992381608644,1
+Insects_155.jpg,8037,3,Insect Hole,3,Insect Hole,0.9912951154851141,1
+Insects_157.jpg,8041,3,Insect Hole,3,Insect Hole,0.9990736651084606,1
+Insects_1578.JPG,8045,3,Insect Hole,3,Insect Hole,0.9987267634395899,1
+Insects_158.jpg,8047,3,Insect Hole,3,Insect Hole,0.9803219496276302,1
+Insects_1590.JPG,8058,3,Insect Hole,3,Insect Hole,0.9986255521812275,1
+Insects_1595.JPG,8063,3,Insect Hole,3,Insect Hole,0.9994372314278963,1
+Insects_1596.JPG,8064,3,Insect Hole,3,Insect Hole,0.9999137470042999,1
+Insects_1603.JPG,8070,3,Insect Hole,3,Insect Hole,0.9927017661740243,1
+Insects_162.jpg,8086,3,Insect Hole,3,Insect Hole,0.9991997591956251,1
+Insects_1621.jpg,8088,3,Insect Hole,3,Insect Hole,0.9798663757560707,1
+Insects_1625.jpg,8092,3,Insect Hole,3,Insect Hole,0.9984827140498225,1
+Insects_1628.jpg,8094,3,Insect Hole,3,Insect Hole,0.9988761579882497,1
+Insects_1631.jpg,8098,3,Insect Hole,3,Insect Hole,0.9989792021034706,1
+Insects_1635.jpg,8102,3,Insect Hole,3,Insect Hole,0.9995876986598773,1
+Insects_1636.jpg,8103,3,Insect Hole,3,Insect Hole,0.9980353142830954,1
+Insects_1639.jpg,8106,3,Insect Hole,3,Insect Hole,0.9911466467445431,1
+Insects_1643.jpg,8110,3,Insect Hole,3,Insect Hole,0.9873267055595484,1
+Insects_1655.jpg,8123,3,Insect Hole,3,Insect Hole,0.9921637996405585,1
+Insects_1676.jpg,8145,3,Insect Hole,3,Insect Hole,0.9977679456113093,1
+Insects_1679.jpg,8148,3,Insect Hole,3,Insect Hole,0.9976856291841807,1
+Insects_168.jpg,8149,3,Insect Hole,3,Insect Hole,0.999507154539606,1
+Insects_1700.jpg,8166,3,Insect Hole,3,Insect Hole,0.9961346202815928,1
+Insects_1723.jpg,8189,3,Insect Hole,3,Insect Hole,0.9993339775309429,1
+Insects_1724.jpg,8190,3,Insect Hole,3,Insect Hole,0.996985784193572,1
+Insects_1730.jpg,8197,3,Insect Hole,3,Insect Hole,0.9929633718469114,1
+Insects_1739.jpg,8206,3,Insect Hole,3,Insect Hole,0.9988331302388058,1
+Insects_1742.jpg,8210,3,Insect Hole,3,Insect Hole,0.9992616415340857,1
+Insects_1749.jpg,8215,3,Insect Hole,3,Insect Hole,0.9954688322248563,1
+Insects_175.jpg,8216,3,Insect Hole,3,Insect Hole,0.9997484680877623,1
+Insects_1764.jpg,8231,3,Insect Hole,3,Insect Hole,0.9068272047007564,1
+Insects_1768.jpg,8235,3,Insect Hole,3,Insect Hole,0.9661919059297501,1
+Insects_1786.jpg,8254,3,Insect Hole,3,Insect Hole,0.8773540034098003,1
+Insects_1788.jpg,8255,3,Insect Hole,3,Insect Hole,0.9991478985304545,1
+Insects_1794.jpg,8262,3,Insect Hole,3,Insect Hole,0.9949622324475074,1
+Insects_1802.jpg,8270,3,Insect Hole,3,Insect Hole,0.9978689431080172,1
+Insects_1813.jpg,8282,3,Insect Hole,3,Insect Hole,0.9721498477764338,1
+Insects_1815.jpg,8284,3,Insect Hole,3,Insect Hole,0.9900326326448734,1
+Insects_1822.jpg,8292,3,Insect Hole,3,Insect Hole,0.9846302429694079,1
+Insects_1827.jpg,8296,3,Insect Hole,3,Insect Hole,0.9905534550037836,1
+Insects_1828.jpg,8297,3,Insect Hole,3,Insect Hole,0.8163486429165446,1
+Insects_1829.jpg,8298,3,Insect Hole,3,Insect Hole,0.9420772257145534,1
+Insects_183.jpg,8299,3,Insect Hole,3,Insect Hole,0.8934354682688382,1
+Insects_1835.jpg,2689,3,Insect Hole,3,Insect Hole,0.9852862561579118,1
+Insects_1838.jpg,8307,3,Insect Hole,3,Insect Hole,0.9935656609495086,1
+Insects_184.jpg,8309,3,Insect Hole,3,Insect Hole,0.9957974154715317,1
+Insects_1847.jpg,8315,3,Insect Hole,3,Insect Hole,0.7946557980641525,1
+Insects_1851.jpg,8319,3,Insect Hole,3,Insect Hole,0.883480028535003,1
+Insects_1861.jpg,8330,3,Insect Hole,3,Insect Hole,0.9982407419969426,1
+Insects_1871.jpg,8341,3,Insect Hole,3,Insect Hole,0.9648707782931819,1
+Insects_188.jpg,8350,3,Insect Hole,3,Insect Hole,0.7150956717750021,1
+Insects_1880.jpg,8351,3,Insect Hole,3,Insect Hole,0.999261789885404,1
+Insects_1884.jpg,8355,3,Insect Hole,3,Insect Hole,0.9982207039842441,1
+Insects_1898.jpg,8370,3,Insect Hole,3,Insect Hole,0.9957776157485615,1
+Insects_1904.jpg,8376,3,Insect Hole,3,Insect Hole,0.9992418184883527,1
+Insects_1916.jpg,8388,3,Insect Hole,3,Insect Hole,0.9833632072916799,1
+Insects_192.jpg,8392,3,Insect Hole,3,Insect Hole,0.9898230290330364,1
+Insects_193.jpg,8403,3,Insect Hole,3,Insect Hole,0.9996112782311395,1
+Insects_1936.jpg,8410,3,Insect Hole,3,Insect Hole,0.992480543442633,1
+Insects_1937.jpg,8411,3,Insect Hole,3,Insect Hole,0.9961028146749694,1
+Insects_1938.jpg,8103,3,Insect Hole,3,Insect Hole,0.9992946599787079,1
+Insects_1940.jpg,6889,3,Insect Hole,3,Insect Hole,0.9956122719326967,1
+Insects_1941.jpg,8413,3,Insect Hole,3,Insect Hole,0.9920446805999231,1
+Insects_1944.jpg,8416,3,Insect Hole,3,Insect Hole,0.9782970961974764,1
+Insects_1947.jpg,8419,3,Insect Hole,3,Insect Hole,0.993514911601942,1
+Insects_1951.jpg,8424,3,Insect Hole,3,Insect Hole,0.9941619793855613,1
+Insects_1952.jpg,8425,3,Insect Hole,3,Insect Hole,0.9990315221448502,1
+Insects_1960.jpg,8434,3,Insect Hole,3,Insect Hole,0.9986078581827488,1
+Insects_1961.jpg,8435,3,Insect Hole,3,Insect Hole,0.988591035397259,1
+Insects_1964.jpg,8438,3,Insect Hole,3,Insect Hole,0.9598114168060444,1
+Insects_1967.jpg,8441,3,Insect Hole,3,Insect Hole,0.9770441064240507,1
+Insects_1970.jpg,8445,3,Insect Hole,3,Insect Hole,0.9930138522269457,1
+Insects_1972.jpg,8447,3,Insect Hole,3,Insect Hole,0.9758268463045513,1
+Insects_1975.jpg,8450,3,Insect Hole,3,Insect Hole,0.9895795995608441,1
+Insects_198.jpg,8455,3,Insect Hole,3,Insect Hole,0.7125553721329857,1
+Insects_1982.jpg,8458,3,Insect Hole,3,Insect Hole,0.9923083570009296,1
+Insects_2009.jpg,8484,3,Insect Hole,3,Insect Hole,0.9975311200079117,1
+Insects_201.jpg,8485,3,Insect Hole,3,Insect Hole,0.8274231822374742,1
+Insects_202.jpg,8495,3,Insect Hole,3,Insect Hole,0.9757566987091315,1
+Insects_2025.jpg,31,3,Insect Hole,3,Insect Hole,0.9970017292405751,1
+Insects_2042.jpg,8514,3,Insect Hole,3,Insect Hole,0.9918153852451438,1
+Insects_2048.jpg,8520,3,Insect Hole,3,Insect Hole,0.9997469392722188,1
+Insects_2050.jpg,8523,3,Insect Hole,3,Insect Hole,0.9805534815563692,1
+Insects_2052.jpg,8525,3,Insect Hole,3,Insect Hole,0.9996871008880348,1
+Insects_2054.jpg,8527,3,Insect Hole,3,Insect Hole,0.9998462252878711,1
+Insects_2084.jpg,6931,3,Insect Hole,3,Insect Hole,0.9965842445178948,1
+Insects_2086.jpg,8558,3,Insect Hole,3,Insect Hole,0.9958744911500041,1
+Insects_2093.jpg,8235,3,Insect Hole,3,Insect Hole,0.999323541363274,1
+Insects_2094.jpg,8564,3,Insect Hole,3,Insect Hole,0.9889784927273416,1
+Insects_2098.jpg,8567,3,Insect Hole,3,Insect Hole,0.9992529072177259,1
+Insects_2103.jpg,8573,3,Insect Hole,3,Insect Hole,0.9982099742309181,1
+Insects_2110.jpg,8581,3,Insect Hole,3,Insect Hole,0.9610663117512569,1
+Insects_2165.jpg,8632,3,Insect Hole,3,Insect Hole,0.9883568452631792,1
+Insects_2170.jpg,8638,3,Insect Hole,3,Insect Hole,0.9533617662758536,1
+Insects_2181.jpg,8650,3,Insect Hole,3,Insect Hole,0.99943076476801,1
+Insects_2183.jpg,8652,3,Insect Hole,3,Insect Hole,0.9979682301279895,1
+Insects_2189.jpg,8658,3,Insect Hole,3,Insect Hole,0.9958617097975189,1
+Insects_2203.jpg,8674,3,Insect Hole,3,Insect Hole,0.9932053892893088,1
+Insects_2205.jpg,8676,3,Insect Hole,3,Insect Hole,0.981644593030441,1
+Insects_2206.jpg,8677,3,Insect Hole,3,Insect Hole,0.8722272990391533,1
+Insects_2210.jpg,8682,3,Insect Hole,3,Insect Hole,0.9852204692391979,1
+Insects_2218.jpg,8687,3,Insect Hole,0,Black Spot,0.7942727220871181,0
+Insects_2224.jpg,8694,3,Insect Hole,3,Insect Hole,0.9320330130726608,1
+Insects_2225.jpg,8695,3,Insect Hole,3,Insect Hole,0.9478292586824406,1
+Insects_2226.jpg,8696,3,Insect Hole,0,Black Spot,0.7966462744720884,0
+Insects_2230.jpg,8701,3,Insect Hole,3,Insect Hole,0.9990745452491361,1
+Insects_2248.jpg,8718,3,Insect Hole,3,Insect Hole,0.9486691454526647,1
+Insects_2268.jpg,8739,3,Insect Hole,3,Insect Hole,0.7112047756584413,1
+Insects_2270.jpg,8742,3,Insect Hole,3,Insect Hole,0.9896626571313747,1
+Insects_2279.jpg,8751,3,Insect Hole,0,Black Spot,0.9897728323987843,0
+Insects_2280.jpg,8753,3,Insect Hole,0,Black Spot,0.7816678850295457,0
+Insects_2283.jpg,8756,3,Insect Hole,3,Insect Hole,0.939960485932843,1
+Insects_2287.jpg,8760,3,Insect Hole,3,Insect Hole,0.8971548971681369,1
+Insects_2292.jpg,8766,3,Insect Hole,3,Insect Hole,0.6968508922647706,1
+Insects_2307.jpg,8773,3,Insect Hole,3,Insect Hole,0.9917032331889051,1
+Insects_2308.jpg,8773,3,Insect Hole,3,Insect Hole,0.9947546071859714,1
+Insects_2309.jpg,8773,3,Insect Hole,3,Insect Hole,0.9946880308997604,1
+Insects_2310.jpg,8773,3,Insect Hole,3,Insect Hole,0.9862627538114142,1
+Insects_2311.jpg,8773,3,Insect Hole,3,Insect Hole,0.9377426622575141,1
+Insects_2312.jpg,8775,3,Insect Hole,3,Insect Hole,0.9993752492082213,1
+Insects_2324.jpg,8783,3,Insect Hole,3,Insect Hole,0.9986239135099256,1
+Insects_2325.jpg,8783,3,Insect Hole,3,Insect Hole,0.9978197569435214,1
+Insects_2326.jpg,8783,3,Insect Hole,3,Insect Hole,0.9976116291799346,1
+Insects_2327.jpg,8783,3,Insect Hole,3,Insect Hole,0.9976702769935465,1
+Insects_2335.jpg,8789,3,Insect Hole,3,Insect Hole,0.9998141865451103,1
+Insects_2336.jpg,8789,3,Insect Hole,3,Insect Hole,0.9998005087377224,1
+Insects_2337.jpg,8789,3,Insect Hole,3,Insect Hole,0.9997268058517894,1
+Insects_2345.jpg,8795,3,Insect Hole,3,Insect Hole,0.9991093454177679,1
+Insects_2354.jpg,8800,3,Insect Hole,3,Insect Hole,0.9999390587804187,1
+Insects_2357.jpg,8773,3,Insect Hole,3,Insect Hole,0.9884174408660917,1
+Insects_2358.jpg,8775,3,Insect Hole,3,Insect Hole,0.9990491952232033,1
+Insects_237.jpg,8802,3,Insect Hole,3,Insect Hole,0.9923644115203163,1
+Insects_240.jpg,8805,3,Insect Hole,3,Insect Hole,0.9985858520665062,1
+Insects_256.jpg,8821,3,Insect Hole,3,Insect Hole,0.9864486093356204,1
+Insects_260.jpg,8825,3,Insect Hole,3,Insect Hole,0.9932496458776252,1
+Insects_270.jpg,8835,3,Insect Hole,3,Insect Hole,0.9602838871203289,1
+Insects_275.jpg,8840,3,Insect Hole,3,Insect Hole,0.9990981834232756,1
+Insects_285.jpg,8850,3,Insect Hole,3,Insect Hole,0.9859714840369781,1
+Insects_288.jpg,8853,3,Insect Hole,3,Insect Hole,0.9982502636143885,1
+Insects_295.jpg,8860,3,Insect Hole,3,Insect Hole,0.9776117020527284,1
+Insects_321.jpg,8890,3,Insect Hole,3,Insect Hole,0.9990641369563991,1
+Insects_328.jpg,8897,3,Insect Hole,3,Insect Hole,0.9964788758896987,1
+Insects_330.jpg,8900,3,Insect Hole,3,Insect Hole,0.9877715939881736,1
+Insects_333.jpg,8903,3,Insect Hole,3,Insect Hole,0.9979866599012025,1
+Insects_352.jpg,8924,3,Insect Hole,3,Insect Hole,0.659950932431027,1
+Insects_358.jpg,8930,3,Insect Hole,3,Insect Hole,0.7967813827817853,1
+Insects_362.jpg,8935,3,Insect Hole,3,Insect Hole,0.825505503113159,1
+Insects_37.jpg,8942,3,Insect Hole,3,Insect Hole,0.9885580034538838,1
+Insects_377.jpg,8950,3,Insect Hole,3,Insect Hole,0.9992899360626717,1
+Insects_378.jpg,8951,3,Insect Hole,3,Insect Hole,0.999395982186076,1
+Insects_381.jpg,8955,3,Insect Hole,3,Insect Hole,0.9694851299226572,1
+Insects_383.jpg,8957,3,Insect Hole,3,Insect Hole,0.9999350153908172,1
+Insects_385.jpg,8959,3,Insect Hole,3,Insect Hole,0.9985771444007443,1
+Insects_386.jpg,8960,3,Insect Hole,3,Insect Hole,0.9872848704677734,1
+Insects_39.jpg,8964,3,Insect Hole,3,Insect Hole,0.9986614503121942,1
+Insects_402.JPG,8978,3,Insect Hole,3,Insect Hole,0.9999676621757544,1
+Insects_442.jpg,9022,3,Insect Hole,3,Insect Hole,0.8651988349296037,1
+Insects_443.jpg,9023,3,Insect Hole,3,Insect Hole,0.998972125765401,1
+Insects_445.jpg,9025,3,Insect Hole,3,Insect Hole,0.9991763605619144,1
+Insects_450.jpg,9031,3,Insect Hole,3,Insect Hole,0.9984017035038892,1
+Insects_451.jpg,9032,3,Insect Hole,3,Insect Hole,0.9994791986021644,1
+Insects_453.jpg,9034,3,Insect Hole,3,Insect Hole,0.9936988713004397,1
+Insects_459.jpg,9040,3,Insect Hole,3,Insect Hole,0.9053206102996967,1
+Insects_46.jpg,9041,3,Insect Hole,3,Insect Hole,0.999948858529488,1
+Insects_461.jpg,9043,3,Insect Hole,3,Insect Hole,0.9911602107112352,1
+Insects_466.jpg,9048,3,Insect Hole,3,Insect Hole,0.9997074008627479,1
+Insects_47.jpg,9052,3,Insect Hole,3,Insect Hole,0.8522985891763446,1
+Insects_473.jpg,9056,3,Insect Hole,3,Insect Hole,0.9968251167425873,1
+Insects_474.jpg,9057,3,Insect Hole,3,Insect Hole,0.999995152158444,1
+Insects_52.jpg,9072,3,Insect Hole,3,Insect Hole,0.9973588127409619,1
+Insects_53.jpg,9073,3,Insect Hole,3,Insect Hole,0.9995943683114901,1
+Insects_56.jpg,9076,3,Insect Hole,3,Insect Hole,0.9998808238007294,1
+Insects_59.jpg,9079,3,Insect Hole,3,Insect Hole,0.9958674467297166,1
+Insects_73.jpg,9093,3,Insect Hole,3,Insect Hole,0.99920363142576,1
+Insects_83.jpg,9103,3,Insect Hole,3,Insect Hole,0.9996774856319632,1
+Insects_89.jpg,9109,3,Insect Hole,1,Downy Mildew,0.6558942711436173,0
+Insects_93.jpg,9113,3,Insect Hole,3,Insect Hole,0.9763032077493065,1
+Insects_98.jpg,9119,3,Insect Hole,3,Insect Hole,0.9959161879433731,1
+POWDERY_MILDEW_10.jpg,9123,4,Powdery Mildew,4,Powdery Mildew,0.9887221870545823,1
+POWDERY_MILDEW_102.jpg,9126,4,Powdery Mildew,4,Powdery Mildew,0.9987091752432622,1
+POWDERY_MILDEW_112.jpg,9123,4,Powdery Mildew,4,Powdery Mildew,0.9852057955265662,1
+POWDERY_MILDEW_117.jpg,9141,4,Powdery Mildew,4,Powdery Mildew,0.9927556690032926,1
+POWDERY_MILDEW_120.jpg,9144,4,Powdery Mildew,4,Powdery Mildew,0.999289124052908,1
+POWDERY_MILDEW_13.jpg,9154,4,Powdery Mildew,4,Powdery Mildew,0.9990578252936952,1
+POWDERY_MILDEW_14.jpg,9164,4,Powdery Mildew,4,Powdery Mildew,0.9988632937173704,1
+POWDERY_MILDEW_141.jpg,9123,4,Powdery Mildew,4,Powdery Mildew,0.9931196865359715,1
+POWDERY_MILDEW_142.jpg,9165,4,Powdery Mildew,4,Powdery Mildew,0.4236478373978429,1
+POWDERY_MILDEW_17.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.9987026508951646,1
+POWDERY_MILDEW_35.jpg,9193,4,Powdery Mildew,4,Powdery Mildew,0.9982016519484677,1
+POWDERY_MILDEW_42.jpg,9213,4,Powdery Mildew,4,Powdery Mildew,0.9995041716210152,1
+POWDERY_MILDEW_59.jpg,9213,4,Powdery Mildew,4,Powdery Mildew,0.9992041441711946,1
+POWDERY_MILDEW_6.jpg,9214,4,Powdery Mildew,4,Powdery Mildew,0.9930661714425223,1
+POWDERY_MILDEW_62.jpg,9217,4,Powdery Mildew,4,Powdery Mildew,0.9978189693246211,1
+POWDERY_MILDEW_69.jpg,9224,4,Powdery Mildew,4,Powdery Mildew,0.9652253717422654,1
+POWDERY_MILDEW_79.jpg,9232,4,Powdery Mildew,4,Powdery Mildew,0.9993594226817395,1
+POWDERY_MILDEW_81.jpg,9234,4,Powdery Mildew,4,Powdery Mildew,0.9972624128035726,1
+r_101.jpg,9256,4,Powdery Mildew,4,Powdery Mildew,0.9959320175711602,1
+r_103.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.9995859968146439,1
+r_126.jpg,9278,4,Powdery Mildew,4,Powdery Mildew,0.9847590050373141,1
+r_127.jpg,9279,4,Powdery Mildew,4,Powdery Mildew,0.999905009378091,1
+r_137.jpg,9378,4,Powdery Mildew,4,Powdery Mildew,0.9958813675975009,1
+r_140.jpg,9291,4,Powdery Mildew,4,Powdery Mildew,0.9984063561538978,1
+r_145.jpg,9296,4,Powdery Mildew,4,Powdery Mildew,0.999192885708554,1
+r_146.jpg,9297,4,Powdery Mildew,4,Powdery Mildew,0.997083795259747,1
+r_151.jpg,9303,4,Powdery Mildew,4,Powdery Mildew,0.9967833947985034,1
+r_154.jpg,9213,4,Powdery Mildew,4,Powdery Mildew,0.9997749593477335,1
+r_166.jpg,9315,4,Powdery Mildew,4,Powdery Mildew,0.9963513316003207,1
+r_172.jpg,9320,4,Powdery Mildew,4,Powdery Mildew,0.9990852613497441,1
+r_182.jpg,9330,4,Powdery Mildew,4,Powdery Mildew,0.9957668139495464,1
+r_19.jpg,9213,4,Powdery Mildew,4,Powdery Mildew,0.9996838111514113,1
+r_198.jpg,9350,4,Powdery Mildew,4,Powdery Mildew,0.9989833253617567,1
+r_20.jpg,9347,4,Powdery Mildew,4,Powdery Mildew,0.9992860764303413,1
+r_202.jpg,9350,4,Powdery Mildew,4,Powdery Mildew,0.9992909063396522,1
+r_23.jpg,9377,4,Powdery Mildew,4,Powdery Mildew,0.9999315539514031,1
+r_231.jpg,9378,4,Powdery Mildew,4,Powdery Mildew,0.9929275610509466,1
+r_239.jpg,9384,4,Powdery Mildew,4,Powdery Mildew,0.9991254875878335,1
+r_248.jpg,9391,4,Powdery Mildew,4,Powdery Mildew,0.9953398052890071,1
+r_254.jpg,9398,4,Powdery Mildew,4,Powdery Mildew,0.9995572540520262,1
+r_263.jpg,9123,4,Powdery Mildew,4,Powdery Mildew,0.987653346774953,1
+r_264.jpg,9402,4,Powdery Mildew,4,Powdery Mildew,0.9854260574918451,1
+r_27.jpg,9406,4,Powdery Mildew,4,Powdery Mildew,0.9994463615593788,1
+r_276.jpg,9412,4,Powdery Mildew,4,Powdery Mildew,0.9995709983404102,1
+r_278.jpg,9413,4,Powdery Mildew,4,Powdery Mildew,0.9998758453102355,1
+r_284.jpg,9350,4,Powdery Mildew,4,Powdery Mildew,0.9976152922943415,1
+r_297.jpg,9427,4,Powdery Mildew,4,Powdery Mildew,0.9999023009180332,1
+r_299.jpg,9429,4,Powdery Mildew,4,Powdery Mildew,0.9984438740400082,1
+r_30.jpg,9431,4,Powdery Mildew,4,Powdery Mildew,0.9951175652862573,1
+r_302.jpg,9434,4,Powdery Mildew,4,Powdery Mildew,0.998941017043336,1
+r_31.jpg,9440,4,Powdery Mildew,4,Powdery Mildew,0.9990902080666585,1
+r_314.jpg,9444,4,Powdery Mildew,4,Powdery Mildew,0.9996408498592426,1
+r_319.jpg,9449,4,Powdery Mildew,4,Powdery Mildew,0.9998652953034117,1
+r_332.jpg,9461,4,Powdery Mildew,4,Powdery Mildew,0.9997809029369431,1
+r_336.jpg,9465,4,Powdery Mildew,4,Powdery Mildew,0.9992712396822103,1
+r_34.jpg,9468,4,Powdery Mildew,4,Powdery Mildew,0.9956574120765607,1
+r_342.jpg,9471,4,Powdery Mildew,4,Powdery Mildew,0.999851778721954,1
+r_353.jpg,9481,4,Powdery Mildew,4,Powdery Mildew,0.9993254890924325,1
+r_362.jpg,9491,4,Powdery Mildew,4,Powdery Mildew,0.9897538133590109,1
+r_363.jpg,9492,4,Powdery Mildew,4,Powdery Mildew,0.998671873122336,1
+r_373.jpg,9350,4,Powdery Mildew,4,Powdery Mildew,0.9985942984845111,1
+r_385.jpg,9511,4,Powdery Mildew,4,Powdery Mildew,0.99924930222456,1
+r_388.jpg,9514,4,Powdery Mildew,4,Powdery Mildew,0.9998806897434998,1
+r_389.jpg,9213,4,Powdery Mildew,4,Powdery Mildew,0.9994575227581863,1
+r_394.jpg,9515,4,Powdery Mildew,4,Powdery Mildew,0.9910937078110558,1
+r_396.jpg,9516,4,Powdery Mildew,4,Powdery Mildew,0.997442966561934,1
+r_40.jpg,9520,4,Powdery Mildew,4,Powdery Mildew,0.9976979217918719,1
+r_404.jpg,9524,4,Powdery Mildew,4,Powdery Mildew,0.9953456460750647,1
+r_41.jpg,9530,4,Powdery Mildew,4,Powdery Mildew,0.9993768696127677,1
+r_416.jpg,9537,4,Powdery Mildew,4,Powdery Mildew,0.9707781290826624,1
+r_450.jpg,9562,4,Powdery Mildew,4,Powdery Mildew,0.9989998882916622,1
+r_453.jpg,9564,4,Powdery Mildew,4,Powdery Mildew,0.9971359559374013,1
+r_454.jpg,9565,4,Powdery Mildew,4,Powdery Mildew,0.9912926110357069,1
+r_463.jpg,9572,4,Powdery Mildew,4,Powdery Mildew,0.9997872440005748,1
+r_471.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.9989567589840407,1
+r_478.jpg,9580,4,Powdery Mildew,4,Powdery Mildew,0.9989416959550149,1
+r_481.jpg,9583,4,Powdery Mildew,4,Powdery Mildew,0.9979119909646237,1
+r_487.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.998662686827178,1
+r_503.jpg,9600,4,Powdery Mildew,4,Powdery Mildew,0.9990809384256978,1
+r_510.jpg,9608,4,Powdery Mildew,4,Powdery Mildew,0.9995614329437431,1
+r_513.jpg,9611,4,Powdery Mildew,4,Powdery Mildew,0.9998127280596268,1
+r_516.jpg,9614,4,Powdery Mildew,4,Powdery Mildew,0.9992356546552856,1
+r_519.jpg,9615,4,Powdery Mildew,4,Powdery Mildew,0.9996175238804336,1
+r_525.jpg,9213,4,Powdery Mildew,4,Powdery Mildew,0.9997256087814548,1
+r_528.jpg,9622,4,Powdery Mildew,4,Powdery Mildew,0.9968055029384815,1
+r_529.jpg,9623,4,Powdery Mildew,4,Powdery Mildew,0.9984324980893907,1
+r_53.jpg,9624,4,Powdery Mildew,4,Powdery Mildew,0.998801227156172,1
+r_530.jpg,9625,4,Powdery Mildew,4,Powdery Mildew,0.9968463232709408,1
+r_543.jpg,9637,4,Powdery Mildew,4,Powdery Mildew,0.9952600662119375,1
+r_546.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.9969146312686435,1
+r_548.jpg,9640,4,Powdery Mildew,4,Powdery Mildew,0.9839688920164251,1
+r_549.jpg,9641,4,Powdery Mildew,4,Powdery Mildew,0.9995356606431589,1
+r_554.jpg,9646,4,Powdery Mildew,4,Powdery Mildew,0.9987777991484137,1
+r_556.jpg,9648,4,Powdery Mildew,4,Powdery Mildew,0.9996638631657141,1
+r_565.jpg,9657,4,Powdery Mildew,4,Powdery Mildew,0.9996960851510445,1
+r_573.jpg,9664,4,Powdery Mildew,4,Powdery Mildew,0.9999705918967838,1
+r_575.jpg,9665,4,Powdery Mildew,4,Powdery Mildew,0.9907956612197621,1
+r_58.jpg,9669,4,Powdery Mildew,4,Powdery Mildew,0.9973853236694968,1
+r_583.jpg,9673,4,Powdery Mildew,4,Powdery Mildew,0.9999189632842206,1
+r_586.jpg,9675,4,Powdery Mildew,4,Powdery Mildew,0.9995140080566213,1
+r_590.jpg,9679,4,Powdery Mildew,4,Powdery Mildew,0.9996113230295264,1
+r_60.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.9990035332147681,1
+r_619.jpg,9702,4,Powdery Mildew,4,Powdery Mildew,0.9999673483132053,1
+r_62.jpg,9703,4,Powdery Mildew,4,Powdery Mildew,0.9976714746777675,1
+r_623.jpg,9705,4,Powdery Mildew,4,Powdery Mildew,0.9994400413093703,1
+r_634.jpg,9716,4,Powdery Mildew,4,Powdery Mildew,0.9987244129946878,1
+r_660.jpg,9737,4,Powdery Mildew,4,Powdery Mildew,0.9976780446090773,1
+r_661.jpg,9583,4,Powdery Mildew,4,Powdery Mildew,0.9977738977042047,1
+r_671.jpg,9572,4,Powdery Mildew,4,Powdery Mildew,0.9998415213321928,1
+r_678.jpg,9746,4,Powdery Mildew,4,Powdery Mildew,0.998501079152917,1
+r_679.jpg,9747,4,Powdery Mildew,4,Powdery Mildew,0.996772937084708,1
+r_689.jpg,9754,4,Powdery Mildew,4,Powdery Mildew,0.999884365367723,1
+r_692.jpg,9757,4,Powdery Mildew,4,Powdery Mildew,0.999480321512789,1
+r_79.jpg,9213,4,Powdery Mildew,4,Powdery Mildew,0.9994442990270778,1
+r_80.jpg,9773,4,Powdery Mildew,4,Powdery Mildew,0.9994250682300669,1
+r_84.jpg,9776,4,Powdery Mildew,4,Powdery Mildew,0.9996488887866509,1
+r_97.jpg,9787,4,Powdery Mildew,4,Powdery Mildew,0.9999238844214171,1
+rr_103.jpg,9791,4,Powdery Mildew,4,Powdery Mildew,0.9975936982920203,1
+rr_114.jpg,9797,4,Powdery Mildew,4,Powdery Mildew,0.9993094738735847,1
+rr_118.jpg,9330,4,Powdery Mildew,4,Powdery Mildew,0.997823333157752,1
+rr_120.jpg,9801,4,Powdery Mildew,4,Powdery Mildew,0.9996008598135999,1
+rr_125.jpg,9431,4,Powdery Mildew,4,Powdery Mildew,0.9977232665624134,1
+rr_137.jpg,9812,4,Powdery Mildew,4,Powdery Mildew,0.9975881643555856,1
+rr_143.jpg,9817,4,Powdery Mildew,4,Powdery Mildew,0.9974033469470152,1
+rr_15.jpg,9123,4,Powdery Mildew,4,Powdery Mildew,0.989471405146701,1
+rr_28.jpg,9825,4,Powdery Mildew,4,Powdery Mildew,0.9982560002826929,1
+rr_3.jpg,9827,4,Powdery Mildew,4,Powdery Mildew,0.9993441706500649,1
+rr_30.jpg,9828,4,Powdery Mildew,4,Powdery Mildew,0.9908970027221882,1
+rr_32.jpg,9829,4,Powdery Mildew,4,Powdery Mildew,0.99594651864903,1
+rr_35.jpg,9378,4,Powdery Mildew,4,Powdery Mildew,0.9945394052590238,1
+rr_37.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.999631933393895,1
+rr_39.jpg,9833,4,Powdery Mildew,4,Powdery Mildew,0.9993281563297215,1
+rr_42.jpg,9837,4,Powdery Mildew,4,Powdery Mildew,0.9988451676146467,1
+rr_47.jpg,9841,4,Powdery Mildew,4,Powdery Mildew,0.9954989500582164,1
+rr_48.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.9978597314728748,1
+rr_57.jpg,9845,4,Powdery Mildew,4,Powdery Mildew,0.9987876205767311,1
+rr_63.jpg,9852,4,Powdery Mildew,4,Powdery Mildew,0.9987674767898777,1
+rr_65.jpg,9853,4,Powdery Mildew,4,Powdery Mildew,0.9996297971734821,1
+rr_67.jpg,9854,4,Powdery Mildew,4,Powdery Mildew,0.998444069842378,1
+rr_69.jpg,9175,4,Powdery Mildew,4,Powdery Mildew,0.9995559714167712,1
+rr_85.jpg,9144,4,Powdery Mildew,4,Powdery Mildew,0.9978773801461741,1
+ROSE_MOSAIC_1000.jpg,9883,5,Rose Mosaic,5,Rose Mosaic,0.9996452599429194,1
+ROSE_MOSAIC_111.jpg,9895,5,Rose Mosaic,5,Rose Mosaic,0.9954037137828495,1
+ROSE_MOSAIC_113.jpg,9897,5,Rose Mosaic,5,Rose Mosaic,0.998935022534691,1
+ROSE_MOSAIC_121.jpg,9906,5,Rose Mosaic,5,Rose Mosaic,0.9999790551939797,1
+ROSE_MOSAIC_123.jpg,9908,5,Rose Mosaic,5,Rose Mosaic,0.9999091039259533,1
+ROSE_MOSAIC_125.jpg,9910,5,Rose Mosaic,5,Rose Mosaic,0.9997164722016039,1
+ROSE_MOSAIC_126.jpg,9911,5,Rose Mosaic,5,Rose Mosaic,0.9996886162490294,1
+ROSE_MOSAIC_131.jpg,9910,5,Rose Mosaic,5,Rose Mosaic,0.9983297980089134,1
+ROSE_MOSAIC_152.jpg,9937,5,Rose Mosaic,5,Rose Mosaic,0.9998625132027669,1
+ROSE_MOSAIC_162.jpg,9947,5,Rose Mosaic,5,Rose Mosaic,0.9999612496529334,1
+ROSE_MOSAIC_169.jpg,9954,5,Rose Mosaic,5,Rose Mosaic,0.9998126095382278,1
+ROSE_MOSAIC_177.jpg,9963,5,Rose Mosaic,5,Rose Mosaic,0.9990509101444606,1
+ROSE_MOSAIC_199.jpg,9985,5,Rose Mosaic,5,Rose Mosaic,0.999587624101079,1
+ROSE_MOSAIC_2.jpg,9986,5,Rose Mosaic,5,Rose Mosaic,0.9813203587562132,1
+ROSE_MOSAIC_237.jpg,10026,5,Rose Mosaic,5,Rose Mosaic,0.9978271117346633,1
+ROSE_MOSAIC_239.jpg,10115,5,Rose Mosaic,5,Rose Mosaic,0.9999756411633736,1
+ROSE_MOSAIC_243.jpg,10031,5,Rose Mosaic,5,Rose Mosaic,0.9999754889720927,1
+ROSE_MOSAIC_247.jpg,10034,5,Rose Mosaic,5,Rose Mosaic,0.9994183747315445,1
+ROSE_MOSAIC_249.jpg,10036,5,Rose Mosaic,5,Rose Mosaic,0.9990159215602962,1
+ROSE_MOSAIC_255.jpg,10042,5,Rose Mosaic,5,Rose Mosaic,0.9934465298488117,1
+ROSE_MOSAIC_261.jpg,10049,5,Rose Mosaic,5,Rose Mosaic,0.9991120028377931,1
+ROSE_MOSAIC_266.jpg,10054,5,Rose Mosaic,5,Rose Mosaic,0.9989279841096267,1
+ROSE_MOSAIC_297.jpg,10087,5,Rose Mosaic,5,Rose Mosaic,0.9993486844940728,1
+ROSE_MOSAIC_300.jpg,10092,5,Rose Mosaic,5,Rose Mosaic,0.9971868492299827,1
+ROSE_MOSAIC_301.jpg,10093,5,Rose Mosaic,5,Rose Mosaic,0.9955365931393482,1
+ROSE_MOSAIC_314.jpg,10105,5,Rose Mosaic,5,Rose Mosaic,0.9998775564300609,1
+ROSE_MOSAIC_324.jpg,10115,5,Rose Mosaic,5,Rose Mosaic,0.9999817864297211,1
+ROSE_MOSAIC_327.jpg,10117,5,Rose Mosaic,5,Rose Mosaic,0.999956993564062,1
+ROSE_MOSAIC_329.jpg,10119,5,Rose Mosaic,5,Rose Mosaic,0.9994916389322904,1
+ROSE_MOSAIC_334.jpg,10125,5,Rose Mosaic,5,Rose Mosaic,0.999934006868916,1
+ROSE_MOSAIC_339.jpg,10129,5,Rose Mosaic,5,Rose Mosaic,0.9974223772721728,1
+ROSE_MOSAIC_34.jpg,10130,5,Rose Mosaic,5,Rose Mosaic,0.9998202148789469,1
+ROSE_MOSAIC_342.jpg,10132,5,Rose Mosaic,5,Rose Mosaic,0.9999452192747966,1
+ROSE_MOSAIC_347.jpg,10137,5,Rose Mosaic,5,Rose Mosaic,0.9996273446482459,1
+ROSE_MOSAIC_350.jpg,10141,5,Rose Mosaic,5,Rose Mosaic,0.9828628211028355,1
+ROSE_MOSAIC_354.jpg,10145,5,Rose Mosaic,5,Rose Mosaic,0.998075260814184,1
+ROSE_MOSAIC_362.jpg,10152,5,Rose Mosaic,5,Rose Mosaic,0.999319350840695,1
+ROSE_MOSAIC_366.jpg,10156,5,Rose Mosaic,5,Rose Mosaic,0.9975426427820704,1
+ROSE_MOSAIC_37.jpg,10159,5,Rose Mosaic,5,Rose Mosaic,0.9998616178299147,1
+ROSE_MOSAIC_394.jpg,10186,5,Rose Mosaic,5,Rose Mosaic,0.9997470412077504,1
+ROSE_MOSAIC_397.jpg,10189,5,Rose Mosaic,5,Rose Mosaic,0.9855902249244828,1
+ROSE_MOSAIC_40.jpg,10193,5,Rose Mosaic,5,Rose Mosaic,0.9906610840214503,1
+ROSE_MOSAIC_405.jpg,9985,5,Rose Mosaic,5,Rose Mosaic,0.9982420471782368,1
+ROSE_MOSAIC_41.jpg,10054,5,Rose Mosaic,5,Rose Mosaic,0.9998692650424814,1
+ROSE_MOSAIC_413.jpg,10203,5,Rose Mosaic,5,Rose Mosaic,0.9981582046845303,1
+ROSE_MOSAIC_422.jpg,10227,5,Rose Mosaic,5,Rose Mosaic,0.9974303056679088,1
+ROSE_MOSAIC_43.jpg,10219,5,Rose Mosaic,5,Rose Mosaic,0.991373002413974,1
+ROSE_MOSAIC_432.jpg,10221,5,Rose Mosaic,5,Rose Mosaic,0.9967810040161681,1
+ROSE_MOSAIC_434.jpg,10223,5,Rose Mosaic,5,Rose Mosaic,0.9997504154681358,1
+ROSE_MOSAIC_436.jpg,10225,5,Rose Mosaic,5,Rose Mosaic,0.9999863996855888,1
+ROSE_MOSAIC_438.jpg,10227,5,Rose Mosaic,5,Rose Mosaic,0.9986545054837016,1
+ROSE_MOSAIC_449.jpg,10239,5,Rose Mosaic,5,Rose Mosaic,0.9999380682338417,1
+ROSE_MOSAIC_453.jpg,10242,5,Rose Mosaic,5,Rose Mosaic,0.9971883243964124,1
+ROSE_MOSAIC_46.jpg,9985,5,Rose Mosaic,5,Rose Mosaic,0.999453251950079,1
+ROSE_MOSAIC_460.jpg,10248,5,Rose Mosaic,5,Rose Mosaic,0.9998530123229079,1
+ROSE_MOSAIC_466.jpg,10254,5,Rose Mosaic,5,Rose Mosaic,0.9999457639621161,1
+ROSE_MOSAIC_467.jpg,10255,5,Rose Mosaic,5,Rose Mosaic,0.9998593519520059,1
+ROSE_MOSAIC_473.jpg,10261,5,Rose Mosaic,5,Rose Mosaic,0.9956271293339852,1
+ROSE_MOSAIC_476.jpg,10264,5,Rose Mosaic,5,Rose Mosaic,0.999273097609812,1
+ROSE_MOSAIC_492.jpg,10280,5,Rose Mosaic,5,Rose Mosaic,0.9999538191850366,1
+ROSE_MOSAIC_496.jpg,10282,5,Rose Mosaic,5,Rose Mosaic,0.9911240669658027,1
+ROSE_MOSAIC_498.jpg,10284,5,Rose Mosaic,5,Rose Mosaic,0.9999037816732981,1
+ROSE_MOSAIC_500.jpg,10288,5,Rose Mosaic,5,Rose Mosaic,0.9985743496278627,1
+ROSE_MOSAIC_502.jpg,10289,5,Rose Mosaic,5,Rose Mosaic,0.9996558800970751,1
+ROSE_MOSAIC_503.jpg,10290,5,Rose Mosaic,5,Rose Mosaic,0.9999756238292807,1
+ROSE_MOSAIC_504.jpg,10291,5,Rose Mosaic,5,Rose Mosaic,0.999152706960885,1
+ROSE_MOSAIC_506.jpg,10293,5,Rose Mosaic,5,Rose Mosaic,0.99996616473336,1
+ROSE_MOSAIC_51.jpg,10193,5,Rose Mosaic,5,Rose Mosaic,0.9953619717476284,1
+ROSE_MOSAIC_524.jpg,10309,5,Rose Mosaic,5,Rose Mosaic,0.9997362242530407,1
+ROSE_MOSAIC_538.jpg,10322,5,Rose Mosaic,5,Rose Mosaic,0.9999885155693284,1
+ROSE_MOSAIC_54.jpg,10324,5,Rose Mosaic,5,Rose Mosaic,0.9793428671820774,1
+ROSE_MOSAIC_548.jpg,10332,5,Rose Mosaic,5,Rose Mosaic,0.9966498338112656,1
+ROSE_MOSAIC_561.jpg,10242,5,Rose Mosaic,5,Rose Mosaic,0.9952351074428546,1
+ROSE_MOSAIC_571.jpg,10352,5,Rose Mosaic,5,Rose Mosaic,0.9994636800223614,1
+ROSE_MOSAIC_574.jpg,10354,5,Rose Mosaic,5,Rose Mosaic,0.9998916253671558,1
+ROSE_MOSAIC_578.jpg,10358,5,Rose Mosaic,5,Rose Mosaic,0.9996818910475198,1
+ROSE_MOSAIC_579.jpg,10359,5,Rose Mosaic,5,Rose Mosaic,0.9999350104153383,1
+ROSE_MOSAIC_58.jpg,10360,5,Rose Mosaic,5,Rose Mosaic,0.9999694182876336,1
+ROSE_MOSAIC_59.jpg,10370,5,Rose Mosaic,5,Rose Mosaic,0.9999857683546831,1
+ROSE_MOSAIC_591.jpg,10372,5,Rose Mosaic,5,Rose Mosaic,0.9999224285462377,1
+ROSE_MOSAIC_595.jpg,9985,5,Rose Mosaic,5,Rose Mosaic,0.9963582294852639,1
+ROSE_MOSAIC_60.jpg,10379,5,Rose Mosaic,5,Rose Mosaic,0.9964196496334259,1
+ROSE_MOSAIC_605.jpg,10384,5,Rose Mosaic,5,Rose Mosaic,0.9998835683344404,1
+ROSE_MOSAIC_607.jpg,10282,5,Rose Mosaic,5,Rose Mosaic,0.990709925261657,1
+ROSE_MOSAIC_608.jpg,10386,5,Rose Mosaic,5,Rose Mosaic,0.9998839871173671,1
+ROSE_MOSAIC_612.jpg,10054,5,Rose Mosaic,5,Rose Mosaic,0.9999675339375699,1
+ROSE_MOSAIC_613.jpg,10391,5,Rose Mosaic,5,Rose Mosaic,0.9999806236558907,1
+ROSE_MOSAIC_623.jpg,10282,5,Rose Mosaic,5,Rose Mosaic,0.9915402145780327,1
+ROSE_MOSAIC_625.jpg,10399,5,Rose Mosaic,5,Rose Mosaic,0.9995503068811011,1
+ROSE_MOSAIC_635.jpg,10408,5,Rose Mosaic,5,Rose Mosaic,0.9971609258015879,1
+ROSE_MOSAIC_636.jpg,10409,5,Rose Mosaic,5,Rose Mosaic,0.9967970929110951,1
+ROSE_MOSAIC_644.jpg,10415,5,Rose Mosaic,5,Rose Mosaic,0.9995414956542567,1
+ROSE_MOSAIC_654.jpg,10424,5,Rose Mosaic,5,Rose Mosaic,0.9990276598985705,1
+ROSE_MOSAIC_664.jpg,10431,5,Rose Mosaic,5,Rose Mosaic,0.9998688593571666,1
+ROSE_MOSAIC_67.jpg,10436,5,Rose Mosaic,5,Rose Mosaic,0.9998489041128045,1
+ROSE_MOSAIC_674.jpg,10440,5,Rose Mosaic,5,Rose Mosaic,0.9983511943606218,1
+ROSE_MOSAIC_678.jpg,10443,5,Rose Mosaic,5,Rose Mosaic,0.9984161972616824,1
+ROSE_MOSAIC_680.jpg,10445,5,Rose Mosaic,5,Rose Mosaic,0.9998642914610985,1
+ROSE_MOSAIC_685.jpg,10449,5,Rose Mosaic,5,Rose Mosaic,0.9974846774484099,1
+ROSE_MOSAIC_69.jpg,10454,5,Rose Mosaic,5,Rose Mosaic,0.9992671811885758,1
+ROSE_MOSAIC_692.jpg,9910,5,Rose Mosaic,5,Rose Mosaic,0.9993584735785185,1
+ROSE_MOSAIC_693.jpg,10457,5,Rose Mosaic,5,Rose Mosaic,0.9990475354952252,1
+ROSE_MOSAIC_695.jpg,10459,5,Rose Mosaic,5,Rose Mosaic,0.9999358856601245,1
+ROSE_MOSAIC_705.jpg,10467,5,Rose Mosaic,5,Rose Mosaic,0.9999762343480604,1
+ROSE_MOSAIC_723.jpg,10483,5,Rose Mosaic,5,Rose Mosaic,0.9976160360023646,1
+ROSE_MOSAIC_729.jpg,10242,5,Rose Mosaic,5,Rose Mosaic,0.9975919890980891,1
+ROSE_MOSAIC_740.jpg,10467,5,Rose Mosaic,5,Rose Mosaic,0.999974774135244,1
+ROSE_MOSAIC_743.jpg,10496,5,Rose Mosaic,5,Rose Mosaic,0.9997963572730162,1
+ROSE_MOSAIC_748.jpg,10501,5,Rose Mosaic,5,Rose Mosaic,0.9984137400135126,1
+ROSE_MOSAIC_759.jpg,9910,5,Rose Mosaic,5,Rose Mosaic,0.999635202749368,1
+ROSE_MOSAIC_777.jpg,10525,5,Rose Mosaic,5,Rose Mosaic,0.9996181764816736,1
+ROSE_MOSAIC_78.jpg,10528,5,Rose Mosaic,5,Rose Mosaic,0.9858797788444401,1
+ROSE_MOSAIC_784.jpg,10533,5,Rose Mosaic,5,Rose Mosaic,0.9995474689674386,1
+ROSE_MOSAIC_790.jpg,10539,5,Rose Mosaic,5,Rose Mosaic,0.9999261620663477,1
+ROSE_MOSAIC_800.jpg,10551,5,Rose Mosaic,5,Rose Mosaic,0.999729656559856,1
+ROSE_MOSAIC_802.jpg,9910,5,Rose Mosaic,5,Rose Mosaic,0.9991210696517214,1
+ROSE_MOSAIC_807.jpg,10557,5,Rose Mosaic,5,Rose Mosaic,0.994527746600504,1
+ROSE_MOSAIC_809.jpg,10559,5,Rose Mosaic,5,Rose Mosaic,0.9993888395302268,1
+ROSE_MOSAIC_812.jpg,10561,5,Rose Mosaic,5,Rose Mosaic,0.9994972798770524,1
+ROSE_MOSAIC_813.jpg,10562,5,Rose Mosaic,5,Rose Mosaic,0.9971864968498204,1
+ROSE_MOSAIC_827.jpg,10242,5,Rose Mosaic,5,Rose Mosaic,0.994408703975059,1
+ROSE_MOSAIC_829.jpg,10575,5,Rose Mosaic,5,Rose Mosaic,0.99974713727761,1
+ROSE_MOSAIC_831.jpg,10578,5,Rose Mosaic,5,Rose Mosaic,0.9965317891566421,1
+ROSE_MOSAIC_839.jpg,10583,5,Rose Mosaic,5,Rose Mosaic,0.9996159393190718,1
+ROSE_MOSAIC_844.jpg,10586,5,Rose Mosaic,5,Rose Mosaic,0.9990471453821734,1
+ROSE_MOSAIC_860.jpg,10604,5,Rose Mosaic,5,Rose Mosaic,0.9992932722003567,1
+ROSE_MOSAIC_865.jpg,10608,5,Rose Mosaic,5,Rose Mosaic,0.9995932599736891,1
+ROSE_MOSAIC_868.jpg,10610,5,Rose Mosaic,5,Rose Mosaic,0.9989128561706614,1
+ROSE_MOSAIC_870.jpg,10611,5,Rose Mosaic,5,Rose Mosaic,0.9981610667199233,1
+ROSE_MOSAIC_88.jpg,10618,5,Rose Mosaic,5,Rose Mosaic,0.9995659853249348,1
+ROSE_MOSAIC_888.jpg,10627,5,Rose Mosaic,5,Rose Mosaic,0.9998294808177455,1
+ROSE_MOSAIC_892.jpg,10611,5,Rose Mosaic,5,Rose Mosaic,0.9995566425990254,1
+ROSE_MOSAIC_895.jpg,10634,5,Rose Mosaic,5,Rose Mosaic,0.9956931417648043,1
+ROSE_MOSAIC_898.jpg,10637,5,Rose Mosaic,5,Rose Mosaic,0.9999184208037215,1
+ROSE_MOSAIC_906.jpg,10644,5,Rose Mosaic,5,Rose Mosaic,0.9953373517416702,1
+ROSE_MOSAIC_914.jpg,10650,5,Rose Mosaic,5,Rose Mosaic,0.9989157400021323,1
+ROSE_MOSAIC_923.jpg,10656,5,Rose Mosaic,5,Rose Mosaic,0.9999487002164229,1
+ROSE_MOSAIC_925.jpg,10657,5,Rose Mosaic,5,Rose Mosaic,0.9980204133801803,1
+ROSE_MOSAIC_938.jpg,10669,5,Rose Mosaic,5,Rose Mosaic,0.9998882202844716,1
+ROSE_MOSAIC_939.jpg,10670,5,Rose Mosaic,5,Rose Mosaic,0.9992902691258128,1
+ROSE_MOSAIC_946.jpg,10675,5,Rose Mosaic,5,Rose Mosaic,0.9864954085414293,1
+ROSE_MOSAIC_953.jpg,10682,5,Rose Mosaic,5,Rose Mosaic,0.998704863568802,1
+ROSE_MOSAIC_969.jpg,10697,5,Rose Mosaic,5,Rose Mosaic,0.9997322847362954,1
+ROSE_MOSAIC_970.jpg,10699,5,Rose Mosaic,5,Rose Mosaic,0.9997140715782309,1
+ROSE_MOSAIC_998.jpg,10723,5,Rose Mosaic,5,Rose Mosaic,0.9984816056036142,1
+img_101.jpg,10729,6,Rose Rust,6,Rose Rust,0.998014625678469,1
+img_109.jpg,10737,6,Rose Rust,6,Rose Rust,0.9982077906775609,1
+img_110.jpg,10739,6,Rose Rust,6,Rose Rust,0.9842516882606722,1
+img_112.jpg,10729,6,Rose Rust,6,Rose Rust,0.9997403441436722,1
+img_113.jpg,10741,6,Rose Rust,6,Rose Rust,0.9961713803381045,1
+img_115.jpg,10743,6,Rose Rust,6,Rose Rust,0.9792759015625754,1
+img_119.jpg,10747,6,Rose Rust,6,Rose Rust,0.9998331138222599,1
+img_122.jpg,10751,6,Rose Rust,6,Rose Rust,0.9957498459139531,1
+img_130.jpg,10760,6,Rose Rust,6,Rose Rust,0.9984949601942416,1
+img_138.jpg,10765,6,Rose Rust,6,Rose Rust,0.9960754485851989,1
+img_141.jpg,10768,6,Rose Rust,6,Rose Rust,0.9324773112852262,1
+img_159.jpg,10729,6,Rose Rust,6,Rose Rust,0.9974624382365226,1
+img_16.jpg,10786,6,Rose Rust,6,Rose Rust,0.9947927089632389,1
+img_164.jpg,10791,6,Rose Rust,6,Rose Rust,0.9999908664230498,1
+img_172.jpg,10799,6,Rose Rust,6,Rose Rust,0.9999103044213453,1
+img_19.jpg,10817,6,Rose Rust,6,Rose Rust,0.9961209728813383,1
+img_2.jpg,10826,6,Rose Rust,6,Rose Rust,0.9996798433607054,1
+img_205.jpg,10832,6,Rose Rust,6,Rose Rust,0.9990075870883307,1
+img_208.jpg,10835,6,Rose Rust,6,Rose Rust,0.9978560208192025,1
+img_210.jpg,10837,6,Rose Rust,6,Rose Rust,0.9993845922655672,1
+img_212.jpg,10839,6,Rose Rust,6,Rose Rust,0.9980852458698354,1
+img_213.jpg,10840,6,Rose Rust,6,Rose Rust,0.9999685244538669,1
+img_216.jpg,10842,6,Rose Rust,6,Rose Rust,0.9986818086530577,1
+img_219.jpg,10845,6,Rose Rust,6,Rose Rust,0.9993056481711251,1
+img_243.jpg,10866,6,Rose Rust,6,Rose Rust,0.9989974913547773,1
+img_248.jpg,10765,6,Rose Rust,6,Rose Rust,0.9931342570172114,1
+img_249.jpg,10866,6,Rose Rust,6,Rose Rust,0.9997377500976118,1
+img_251.jpg,10873,6,Rose Rust,6,Rose Rust,0.9975339842871738,1
+img_252.jpg,10874,6,Rose Rust,6,Rose Rust,0.9998609999093316,1
+img_260.jpg,10883,6,Rose Rust,6,Rose Rust,0.999785498987782,1
+img_269.jpg,10765,6,Rose Rust,6,Rose Rust,0.9969737687153882,1
+img_272.jpg,10894,6,Rose Rust,6,Rose Rust,0.9999628764422529,1
+img_273.jpg,10895,6,Rose Rust,6,Rose Rust,0.9998483030365891,1
+img_275.jpg,10897,6,Rose Rust,6,Rose Rust,0.9998126341370775,1
+img_281.jpg,10903,6,Rose Rust,6,Rose Rust,0.9992847609895669,1
+img_283.jpg,10905,6,Rose Rust,6,Rose Rust,0.9985802926761939,1
+img_301.jpg,10923,6,Rose Rust,6,Rose Rust,0.9672172801601845,1
+img_303.jpg,10925,6,Rose Rust,6,Rose Rust,0.9992967206146018,1
+img_311.jpg,10930,6,Rose Rust,6,Rose Rust,0.9998729812141697,1
+img_313.jpg,10932,6,Rose Rust,6,Rose Rust,0.9997422949642831,1
+img_324.jpg,10942,6,Rose Rust,6,Rose Rust,0.9998740934344045,1
+img_331.jpg,10948,6,Rose Rust,6,Rose Rust,0.9986092512689291,1
+img_334.jpg,10923,6,Rose Rust,6,Rose Rust,0.9925318568173737,1
+img_35.jpg,10965,6,Rose Rust,6,Rose Rust,0.9993639939590857,1
+img_354.jpg,10970,6,Rose Rust,6,Rose Rust,0.999836022743528,1
+img_355.jpg,10971,6,Rose Rust,6,Rose Rust,0.9999214671409781,1
+img_368.jpg,10983,6,Rose Rust,6,Rose Rust,0.9907996631715914,1
+img_371.jpg,10987,6,Rose Rust,6,Rose Rust,0.9994723627303045,1
+img_384.jpg,10997,6,Rose Rust,6,Rose Rust,0.9994629457870302,1
+img_386.jpg,10999,6,Rose Rust,6,Rose Rust,0.9997904245209857,1
+img_390.jpg,11003,6,Rose Rust,6,Rose Rust,0.9996321466655007,1
+img_391.jpg,11004,6,Rose Rust,6,Rose Rust,0.9980576226960058,1
+img_401.jpg,11014,6,Rose Rust,6,Rose Rust,0.9996540829124397,1
+img_408.jpg,11021,6,Rose Rust,6,Rose Rust,0.999500269231421,1
+img_414.jpg,10729,6,Rose Rust,6,Rose Rust,0.9997334876431001,1
+img_415.jpg,11026,6,Rose Rust,6,Rose Rust,0.9996140770612963,1
+img_418.jpg,11027,6,Rose Rust,6,Rose Rust,0.99919833560001,1
+img_427.jpg,11036,6,Rose Rust,6,Rose Rust,0.9992013304768256,1
+img_431.jpg,11040,6,Rose Rust,6,Rose Rust,0.9998298336018853,1
+img_434.jpg,10729,6,Rose Rust,6,Rose Rust,0.9987680670895872,1
+img_441.jpg,11048,6,Rose Rust,6,Rose Rust,0.9982578737933856,1
+img_448.jpg,11054,6,Rose Rust,6,Rose Rust,0.9987679553152179,1
+img_453.jpg,11058,6,Rose Rust,6,Rose Rust,0.9990633404495677,1
+img_459.jpg,11063,6,Rose Rust,6,Rose Rust,0.9926321080153806,1
+img_461.jpg,11066,6,Rose Rust,6,Rose Rust,0.9977981010592216,1
+img_466.jpg,10729,6,Rose Rust,6,Rose Rust,0.9979961383589799,1
+img_483.jpg,11083,6,Rose Rust,6,Rose Rust,0.9996453844759214,1
+img_489.jpg,11089,6,Rose Rust,6,Rose Rust,0.9999351019473249,1
+img_501.jpg,11098,6,Rose Rust,6,Rose Rust,0.6889335788246043,1
+img_508.jpg,11105,6,Rose Rust,6,Rose Rust,0.8633540515967538,1
+img_519.jpg,10983,6,Rose Rust,6,Rose Rust,0.9934815694055146,1
+img_526.jpg,11120,6,Rose Rust,6,Rose Rust,0.9355368589978341,1
+img_534.jpg,11129,6,Rose Rust,6,Rose Rust,0.999565932598945,1
+img_544.jpg,11137,6,Rose Rust,6,Rose Rust,0.9985580488754018,1
+img_547.jpg,11139,6,Rose Rust,6,Rose Rust,0.9997805389385747,1
+img_573.jpg,11157,6,Rose Rust,6,Rose Rust,0.9613954783623484,1
+img_575.jpg,11158,6,Rose Rust,6,Rose Rust,0.9992601111975444,1
+img_577.jpg,11160,6,Rose Rust,6,Rose Rust,0.9983387884529705,1
+img_582.jpg,11165,6,Rose Rust,6,Rose Rust,0.9995531146546137,1
+img_594.jpg,10729,6,Rose Rust,6,Rose Rust,0.9997545897053234,1
+img_6.jpg,11137,6,Rose Rust,6,Rose Rust,0.998534997286589,1
+img_61.jpg,11187,6,Rose Rust,6,Rose Rust,0.9987406714480492,1
+img_615.jpg,10839,6,Rose Rust,6,Rose Rust,0.9957758154291256,1
+img_628.jpg,11203,6,Rose Rust,6,Rose Rust,0.9999352472684864,1
+img_630.jpg,11205,6,Rose Rust,6,Rose Rust,0.9994200770374342,1
+img_639.jpg,11213,6,Rose Rust,6,Rose Rust,0.9997567063494236,1
+img_640.jpg,10923,6,Rose Rust,6,Rose Rust,0.9918245261162238,1
+img_65.jpg,11222,6,Rose Rust,6,Rose Rust,0.9998113000068853,1
+img_669.jpg,11237,6,Rose Rust,6,Rose Rust,0.9965307890006421,1
+img_670.jpg,11239,6,Rose Rust,6,Rose Rust,0.9990359745884586,1
+img_675.jpg,10839,6,Rose Rust,6,Rose Rust,0.9984653956455528,1
+img_677.jpg,11244,6,Rose Rust,6,Rose Rust,0.9987315817733146,1
+img_678.jpg,11245,6,Rose Rust,6,Rose Rust,0.9998784522945291,1
+img_68.jpg,11246,6,Rose Rust,6,Rose Rust,0.9993511617778683,1
+img_681.jpg,11248,6,Rose Rust,6,Rose Rust,0.999261722499902,1
+img_684.jpg,11250,6,Rose Rust,6,Rose Rust,0.9976163600650758,1
+img_693.jpg,11258,6,Rose Rust,6,Rose Rust,0.9923705467050769,1
+img_7.jpg,10923,6,Rose Rust,6,Rose Rust,0.9872788737147535,1
+img_852.jpg,10983,6,Rose Rust,6,Rose Rust,0.9919076562703443,1
+img_862.jpg,11026,6,Rose Rust,6,Rose Rust,0.9999234964770869,1
+img_878.jpg,11298,6,Rose Rust,6,Rose Rust,0.9998476271177894,1
+img_88.jpg,10942,6,Rose Rust,6,Rose Rust,0.9998916368228743,1
+img_889.jpg,11306,6,Rose Rust,6,Rose Rust,0.999011251579524,1
+img_890.jpg,11308,6,Rose Rust,6,Rose Rust,0.9747595882576655,1
+img_898.jpg,11315,6,Rose Rust,6,Rose Rust,0.9996880652590988,1
+img_905.jpg,11317,6,Rose Rust,6,Rose Rust,0.999836813569015,1
+img_906.jpg,11318,6,Rose Rust,6,Rose Rust,0.9982731122870555,1
+img_907.jpg,11319,6,Rose Rust,6,Rose Rust,0.9998441465052709,1
+img_909.jpg,11321,6,Rose Rust,6,Rose Rust,0.9993529430380688,1
+img_919.jpg,11330,6,Rose Rust,6,Rose Rust,0.9882805721882296,1
+img_92.jpg,10751,6,Rose Rust,6,Rose Rust,0.9962618223171664,1
+img_922.jpg,11332,6,Rose Rust,6,Rose Rust,0.999541299577058,1
+img_929.jpg,10765,6,Rose Rust,6,Rose Rust,0.9957211439239937,1
+img_93.jpg,11339,6,Rose Rust,6,Rose Rust,0.9973878366510702,1
+img_952.jpg,11357,6,Rose Rust,6,Rose Rust,0.999613099729355,1
+img_957.jpg,10923,6,Rose Rust,6,Rose Rust,0.9865404300354138,1
+img_960.jpg,11363,6,Rose Rust,6,Rose Rust,0.9999524898095835,1
+img_962.jpg,11364,6,Rose Rust,6,Rose Rust,0.9998079628956082,1
+img_977.jpg,11137,6,Rose Rust,6,Rose Rust,0.998717856360653,1
+img_978.jpg,11375,6,Rose Rust,6,Rose Rust,0.9974630610288604,1
+img_986.jpg,11383,6,Rose Rust,6,Rose Rust,0.998531186953201,1
+img_989.jpg,11385,6,Rose Rust,6,Rose Rust,0.9996466832104209,1
+img_990.jpg,11387,6,Rose Rust,6,Rose Rust,0.9980749412080879,1

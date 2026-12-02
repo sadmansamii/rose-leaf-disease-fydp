@@ -1,0 +1,73 @@
+{
+  "timestamp_utc": "2026-11-26T13:34:34Z",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "cpu_physical_cores": 1,
+  "cpu_logical_cores": 2,
+  "ram_total_gb": 12.67,
+  "torch_num_threads_default": 1,
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130",
+  "onnxruntime_version": "1.32.0",
+  "cuda_available": true,
+  "cuda_version": "13.0",
+  "gpu_name": "Tesla T4",
+  "gpu_vram_gb": 14.56,
+  "amp_dtype": "torch.float16",
+  "config": {
+    "CLASS_NAMES": [
+      "Black Spot",
+      "Downy Mildew",
+      "Fresh Leaf",
+      "Insect Hole",
+      "Powdery Mildew",
+      "Rose Mosaic",
+      "Rose Rust"
+    ],
+    "BACKBONES": [
+      "efficientnet_b3",
+      "resnet50",
+      "densenet121",
+      "mobilenet_v3_large",
+      "convnext_tiny",
+      "swin_t",
+      "vit_b_16"
+    ],
+    "SEEDS": [
+      42,
+      102,
+      202
+    ],
+    "RUN_ZERO_PAD_ABLATION_3SEEDS": true,
+    "PHASH_THRESHOLD": 2,
+    "FAST_CACHE_MAX_SIDE": 384,
+    "IMG_SIZE": 224,
+    "BATCH_SIZE": 32,
+    "EVAL_BATCH_SIZE": 64,
+    "NUM_WORKERS": 2,
+    "STAGE1_EPOCHS": 3,
+    "STAGE1_LR": 0.0003,
+    "STAGE2_MAX_EPOCHS": 12,
+    "STAGE2_LR": 5e-05,
+    "WEIGHT_DECAY": 0.0001,
+    "EARLY_STOP_PATIENCE": 3,
+    "SCHED_FACTOR": 0.5,
+    "SCHED_PATIENCE": 2,
+    "SCHED_MIN_LR": 1e-06,
+    "ECE_BINS": 15,
+    "ABSTENTION_THRESHOLDS": [
+      0.0,
+      0.6,
+      0.7,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      0.98
+    ],
+    "LATENCY_WARMUP": 50,
+    "LATENCY_RUNS": 150,
+    "QUICK_SMOKE_TEST": false
+  }
+}

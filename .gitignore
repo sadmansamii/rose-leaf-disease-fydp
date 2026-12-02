@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large model weights & datasets (keep Git lightweight)
+*.pth
+*.pt
+*.onnx
+*.zip
+*.tar.gz
+*.7z
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

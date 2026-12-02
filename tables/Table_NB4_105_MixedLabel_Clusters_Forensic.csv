@@ -1,0 +1,106 @@
+cluster_id,split,size,classes,n_unique_labels,max_cross_label_cos,mean_cross_label_cos,likely_true_dup_conflict_cos_ge_090,filenames
+5,valid,2,Black Spot | Fresh Leaf,2,0.7057,0.7057,0,Black Spot_1002.jpg; Fresh Leaf_621.jpg
+31,test,2,Black Spot | Insect Hole,2,0.6245,0.6245,0,Black Spot_1027.jpg; Insects_2025.jpg
+36,train,5,Black Spot | Fresh Leaf | Insect Hole,3,0.7652,0.534,0,Black Spot_1031.jpg; Black Spot_1044.jpg; Fresh Leaf_389.jpg; Insects_2006.jpg; Insects_2079.jpg
+154,train,2,Black Spot | Fresh Leaf,2,0.4456,0.4456,0,Black Spot_1141.jpg; Fresh Leaf_536.jpg
+322,train,2,Black Spot | Fresh Leaf,2,0.8392,0.8392,0,Black Spot_1303.JPG; Fresh Leaf_3042.JPG
+323,test,2,Black Spot | Fresh Leaf,2,0.6322,0.6322,0,Black Spot_1304.JPG; Fresh Leaf_3098.JPG
+332,test,2,Black Spot | Fresh Leaf,2,0.5115,0.5115,0,Black Spot_1312.JPG; Fresh Leaf_2570.JPG
+522,train,3,Black Spot | Fresh Leaf,2,0.3686,0.3288,0,Black Spot_1487.JPG; Fresh Leaf_3102.JPG; Fresh Leaf_3188.JPG
+524,train,3,Black Spot | Fresh Leaf,2,0.4839,0.4377,0,Black Spot_1489.JPG; Black Spot_464.jpg; Fresh Leaf_60.jpg
+567,train,2,Black Spot | Downy Mildew,2,0.6935,0.6935,0,Black Spot_1527.JPG; Downy_Mildew_877.jpg
+753,train,2,Black Spot | Fresh Leaf,2,0.6279,0.6279,0,Black Spot_1695.JPG; Fresh Leaf_2384.JPG
+905,test,2,Black Spot | Fresh Leaf,2,0.7224,0.7224,0,Black Spot_1838.JPG; Fresh Leaf_3136.JPG
+991,train,2,Black Spot | Fresh Leaf,2,0.7417,0.7417,0,Black Spot_192.jpg; Fresh Leaf_365.jpg
+1037,test,3,Black Spot | Fresh Leaf,2,0.1933,0.1753,0,Black Spot_1963.JPG; Fresh Leaf_535.jpg; Fresh Leaf_605.jpg
+1049,train,2,Black Spot | Fresh Leaf,2,0.6254,0.6254,0,Black Spot_1975.JPG; Fresh Leaf_3152.JPG
+1082,train,2,Black Spot | Fresh Leaf,2,0.6252,0.6252,0,Black Spot_2006.jpg; Fresh Leaf_3275.JPG
+1110,train,9,Black Spot | Fresh Leaf | Insect Hole,3,0.7234,0.4948,0,Black Spot_2031.JPG; Black Spot_2109.jpg; Black Spot_2206.jpg; Black Spot_263.jpg; Black Spot_909.jpg; Fresh Leaf_458.jpg; Fresh Leaf_624.jpg; Fresh Leaf_686.jpg; Insects_2152.jpg
+1140,train,3,Black Spot | Fresh Leaf,2,0.4778,0.4227,0,Black Spot_2065.jpg; Fresh Leaf_168.jpg; Fresh Leaf_192.jpg
+1142,train,3,Black Spot | Fresh Leaf,2,0.3483,0.3218,0,Black Spot_2067.jpg; Fresh Leaf_754.jpg; Fresh Leaf_767.jpg
+1149,train,2,Black Spot | Fresh Leaf,2,0.65,0.65,0,Black Spot_2073.JPG; Fresh Leaf_2593.JPG
+1150,train,2,Black Spot | Insect Hole,2,0.3275,0.3275,0,Black Spot_2074.JPG; Insects_1712.jpg
+1171,train,3,Black Spot | Fresh Leaf,2,0.4203,0.398,0,Black Spot_2096.jpg; Black Spot_2422.jpg; Fresh Leaf_669.jpg
+1195,valid,6,Black Spot | Insect Hole,2,0.4645,0.4039,0,Black Spot_2118.jpg; Black Spot_2209.jpg; Black Spot_2272.jpg; Black Spot_2346.jpg; Insects_1985.jpg; Insects_2116.jpg
+1205,train,2,Black Spot | Fresh Leaf,2,0.8745,0.8745,0,Black Spot_2127.jpg; Fresh Leaf_3159.JPG
+1219,train,11,Black Spot | Fresh Leaf | Insect Hole,3,0.7427,0.5545,0,Black Spot_2141.jpg; Black Spot_2291.jpg; Black Spot_264.jpg; Fresh Leaf_527.jpg; Fresh Leaf_616.jpg; Fresh Leaf_775.jpg; Fresh Leaf_779.jpg; Fresh Leaf_840.jpg; Insects_1939.jpg; Insects_2149.jpg; Insects_2157.jpg
+1224,train,2,Black Spot | Fresh Leaf,2,0.8804,0.8804,0,Black Spot_2146.jpg; Fresh Leaf_3264.JPG
+1236,train,2,Black Spot | Fresh Leaf,2,0.4478,0.4478,0,Black Spot_2157.jpg; Fresh Leaf_1080.JPG
+1251,train,2,Black Spot | Insect Hole,2,0.7857,0.7857,0,Black Spot_2173.jpg; Insects_1008.JPG
+1252,train,3,Black Spot | Fresh Leaf,2,0.5409,0.5022,0,Black Spot_2174.jpg; Black Spot_2341.jpg; Fresh Leaf_522.jpg
+1263,train,2,Black Spot | Fresh Leaf,2,0.8689,0.8689,0,Black Spot_2184.jpg; Fresh Leaf_43.JPG
+1317,train,2,Black Spot | Fresh Leaf,2,0.3498,0.3498,0,Black Spot_2239.jpg; Fresh Leaf_1100.JPG
+1332,train,2,Black Spot | Fresh Leaf,2,0.8047,0.8047,0,Black Spot_2254.jpg; Fresh Leaf_3299.JPG
+1353,valid,2,Black Spot | Fresh Leaf,2,0.4666,0.4666,0,Black Spot_2275.jpg; Fresh Leaf_720.jpg
+1490,valid,2,Black Spot | Fresh Leaf,2,0.7945,0.7945,0,Black Spot_2423.jpg; Fresh Leaf_2994.JPG
+1523,train,5,Black Spot | Fresh Leaf,2,0.4951,0.426,0,Black Spot_2460.jpg; Fresh Leaf_127.jpg; Fresh Leaf_132.jpg; Fresh Leaf_416.jpg; Fresh Leaf_430.jpg
+1535,train,2,Black Spot | Fresh Leaf,2,0.5691,0.5691,0,Black Spot_2472.jpg; Fresh Leaf_2625.JPG
+1728,train,3,Black Spot | Fresh Leaf | Insect Hole,3,0.7541,0.7464,0,Black Spot_266.jpg; Fresh Leaf_459.jpg; Insects_2090.jpg
+1942,test,5,Black Spot | Fresh Leaf,2,0.7706,0.6278,0,Black Spot_286.jpg; Black Spot_939.jpg; Black Spot_999.jpg; Fresh Leaf_277.jpg; Fresh Leaf_534.jpg
+2086,train,3,Black Spot | Fresh Leaf,2,0.78,0.7408,0,Black Spot_3001.jpg; Fresh Leaf_2024.jpg; Fresh Leaf_2073.jpg
+2167,train,2,Black Spot | Fresh Leaf,2,0.4723,0.4723,0,Black Spot_371.jpg; Fresh Leaf_230.jpg
+2180,train,2,Black Spot | Insect Hole,2,0.5004,0.5004,0,Black Spot_384.jpg; Insects_1795.jpg
+2407,train,4,Black Spot | Fresh Leaf,2,0.6764,0.5459,0,Black Spot_593.jpg; Black Spot_883.jpg; Fresh Leaf_594.jpg; Fresh Leaf_683.jpg
+2412,train,7,Black Spot | Fresh Leaf | Insect Hole,3,0.7656,0.6374,0,Black Spot_293.jpg; Black Spot_598.jpg; Fresh Leaf_115.jpg; Fresh Leaf_254.jpg; Fresh Leaf_632.jpg; Fresh Leaf_649.jpg; Insects_1760.jpg
+2419,valid,2,Black Spot | Fresh Leaf,2,0.4335,0.4335,0,Black Spot_604.jpg; Fresh Leaf_800.jpg
+2463,train,4,Black Spot | Insect Hole,2,0.5047,0.495,0,Black Spot_644.jpg; Black Spot_649.jpg; Black Spot_658.jpg; Insects_2115.jpg
+2539,train,4,Black Spot | Fresh Leaf,2,0.5161,0.4626,0,Black Spot_714.jpg; Black Spot_918.jpg; Fresh Leaf_149.jpg; Fresh Leaf_487.jpg
+2540,train,3,Black Spot | Fresh Leaf | Insect Hole,3,0.5561,0.5145,0,Black Spot_715.jpg; Fresh Leaf_171.jpg; Insects_2120.jpg
+2571,train,4,Black Spot | Fresh Leaf | Insect Hole,3,0.7185,0.6559,0,Black Spot_744.jpg; Fresh Leaf_833.jpg; Fresh Leaf_837.jpg; Insects_2129.jpg
+2608,train,4,Black Spot | Fresh Leaf | Insect Hole,3,0.8291,0.6112,0,Black Spot_462.jpg; Black Spot_778.jpg; Fresh Leaf_242.jpg; Insects_1787.jpg
+2625,test,6,Black Spot | Fresh Leaf,2,0.495,0.4451,0,Black Spot_793.jpg; Black Spot_920.jpg; Fresh Leaf_225.jpg; Fresh Leaf_234.jpg; Fresh Leaf_489.jpg; Fresh Leaf_725.jpg
+2656,train,3,Black Spot | Fresh Leaf | Insect Hole,3,0.6779,0.5239,0,Black Spot_824.jpg; Fresh Leaf_281.jpg; Insects_1694.jpg
+2689,test,2,Black Spot | Insect Hole,2,0.5291,0.5291,0,Black Spot_855.jpg; Insects_1835.jpg
+2711,train,13,Black Spot | Fresh Leaf | Insect Hole,3,0.7939,0.5663,0,Black Spot_599.jpg; Black Spot_829.jpg; Black Spot_876.jpg; Black Spot_987.jpg; Black Spot_992.jpg; Fresh Leaf_259.jpg; Fresh Leaf_268.jpg; Fresh Leaf_804.jpg; Fresh Leaf_81.jpg; Fresh Leaf_813.jpg; Insects_1698.jpg; Insects_1748.jpg; Insects_1994.jpg
+2718,train,8,Black Spot | Fresh Leaf | Insect Hole,3,0.7903,0.6505,0,Black Spot_884.jpg; Fresh Leaf_258.jpg; Fresh Leaf_369.jpg; Fresh Leaf_658.jpg; Fresh Leaf_799.jpg; Fresh Leaf_816.jpg; Insects_1747.jpg; Insects_2217.jpg
+2721,train,6,Black Spot | Fresh Leaf,2,0.6876,0.62,0,Black Spot_887.jpg; Fresh Leaf_276.jpg; Fresh Leaf_403.jpg; Fresh Leaf_469.jpg; Fresh Leaf_666.jpg; Fresh Leaf_692.jpg
+2723,train,2,Black Spot | Insect Hole,2,0.5627,0.5627,0,Black Spot_889.jpg; Insects_2070.jpg
+2730,train,2,Black Spot | Fresh Leaf,2,0.6451,0.6451,0,Black Spot_895.jpg; Fresh Leaf_497.jpg
+2777,train,2,Black Spot | Insect Hole,2,0.5318,0.5318,0,Black Spot_942.jpg; Insects_1908.jpg
+2826,train,9,Black Spot | Fresh Leaf | Insect Hole,3,0.7311,0.5074,0,Black Spot_822.jpg; Black Spot_985.jpg; Black Spot_994.jpg; Fresh Leaf_452.jpg; Fresh Leaf_626.jpg; Fresh Leaf_834.jpg; Insects_1627.jpg; Insects_1849.jpg; Insects_2031.jpg
+2838,test,2,Downy Mildew | Fresh Leaf,2,0.5604,0.5604,0,Downy_Mildew_1004.jpg; Fresh Leaf_2264.jpg
+3115,test,2,Downy Mildew | Fresh Leaf,2,0.6239,0.6239,0,Downy_Mildew_266.jpg; Fresh Leaf_1854.jpg
+3338,train,2,Downy Mildew | Fresh Leaf,2,0.6585,0.6585,0,Downy_Mildew_47.jpg; Fresh Leaf_2295.jpg
+3478,test,4,Downy Mildew | Fresh Leaf,2,0.5446,0.506,0,Downy_Mildew_596.jpg; Downy_Mildew_652.jpg; Fresh Leaf_1946.jpg; Fresh Leaf_2023.jpg
+3600,train,5,Downy Mildew | Fresh Leaf,2,0.5525,0.514,0,Downy_Mildew_708.jpg; Fresh Leaf_1919.jpg; Fresh Leaf_1992.jpg; Fresh Leaf_2236.jpg; Fresh Leaf_2306.jpg
+4437,train,3,Fresh Leaf | Insect Hole,2,0.8567,0.7196,0,Fresh Leaf_1502.JPG; Fresh Leaf_3165.JPG; Insects_1179.JPG
+4552,train,7,Fresh Leaf | Insect Hole,2,0.8879,0.7277,0,Fresh Leaf_161.jpg; Fresh Leaf_2940.JPG; Fresh Leaf_2989.JPG; Fresh Leaf_3068.JPG; Fresh Leaf_3213.JPG; Insects_1267.JPG; Insects_1320.JPG
+4669,train,5,Downy Mildew | Fresh Leaf,2,0.7465,0.6862,0,Downy_Mildew_127.jpg; Fresh Leaf_1719.jpg; Fresh Leaf_2173.jpg; Fresh Leaf_2176.jpg; Fresh Leaf_2217.jpg
+4836,train,2,Fresh Leaf | Insect Hole,2,0.7423,0.7423,0,Fresh Leaf_1875.jpg; Insects_366.jpg
+5585,train,6,Fresh Leaf | Insect Hole,2,0.9075,0.8291,1,Fresh Leaf_2587.JPG; Fresh Leaf_2663.JPG; Fresh Leaf_3117.JPG; Fresh Leaf_5.JPG; Insects_1029.JPG; Insects_1453.JPG
+5694,train,4,Fresh Leaf | Insect Hole,2,0.9034,0.8633,1,Fresh Leaf_2696.JPG; Fresh Leaf_2995.JPG; Fresh Leaf_3271.JPG; Insects_1600.JPG
+5784,train,7,Black Spot | Fresh Leaf | Insect Hole,3,0.8194,0.6045,0,Black Spot_881.jpg; Fresh Leaf_278.jpg; Fresh Leaf_282.jpg; Fresh Leaf_397.jpg; Fresh Leaf_637.jpg; Fresh Leaf_655.jpg; Insects_2074.jpg
+5925,train,8,Fresh Leaf | Insect Hole,2,0.7413,0.6611,0,Fresh Leaf_116.jpg; Fresh Leaf_291.jpg; Fresh Leaf_553.jpg; Fresh Leaf_672.jpg; Fresh Leaf_681.jpg; Insects_2015.jpg; Insects_2092.jpg; Insects_2250.jpg
+5958,train,3,Fresh Leaf | Insect Hole,2,0.8903,0.8629,0,Fresh Leaf_2941.JPG; Fresh Leaf_2949.JPG; Insects_1619.JPG
+5960,valid,12,Fresh Leaf | Insect Hole,2,0.9412,0.8354,1,Fresh Leaf_2691.JPG; Fresh Leaf_2943.JPG; Fresh Leaf_2944.JPG; Fresh Leaf_2954.JPG; Fresh Leaf_2959.JPG; Fresh Leaf_2960.JPG; Fresh Leaf_3051.JPG; Fresh Leaf_3078.JPG; Fresh Leaf_3151.JPG; Fresh Leaf_3295.JPG; Insects_1108.JPG; Insects_1333.JPG
+6615,train,2,Fresh Leaf | Insect Hole,2,0.5249,0.5249,0,Fresh Leaf_359.jpg; Insects_2247.jpg
+6875,train,2,Fresh Leaf | Insect Hole,2,0.5026,0.5026,0,Fresh Leaf_391.jpg; Insects_2036.jpg
+6886,train,3,Fresh Leaf | Insect Hole,2,0.7074,0.6649,0,Fresh Leaf_401.jpg; Fresh Leaf_690.jpg; Insects_1846.jpg
+6889,test,3,Fresh Leaf | Insect Hole,2,0.5623,0.5589,0,Fresh Leaf_405.jpg; Fresh Leaf_414.jpg; Insects_1940.jpg
+6919,train,2,Fresh Leaf | Insect Hole,2,0.3957,0.3957,0,Fresh Leaf_437.jpg; Insects_1265.JPG
+6931,test,2,Fresh Leaf | Insect Hole,2,0.7217,0.7217,0,Fresh Leaf_450.jpg; Insects_2084.jpg
+6936,train,2,Fresh Leaf | Insect Hole,2,0.6494,0.6494,0,Fresh Leaf_456.jpg; Insects_2095.jpg
+7051,valid,6,Fresh Leaf | Insect Hole,2,0.6959,0.6418,0,Fresh Leaf_112.jpg; Fresh Leaf_457.jpg; Fresh Leaf_579.jpg; Fresh Leaf_668.jpg; Fresh Leaf_739.jpg; Insects_1672.jpg
+7076,train,3,Fresh Leaf | Insect Hole,2,0.6655,0.6571,0,Fresh Leaf_602.jpg; Fresh Leaf_625.jpg; Insects_1692.jpg
+7090,train,3,Fresh Leaf | Insect Hole,2,0.7482,0.7271,0,Fresh Leaf_617.jpg; Insects_1697.jpg; Insects_2212.jpg
+7119,valid,2,Fresh Leaf | Insect Hole,2,0.85,0.85,0,Fresh Leaf_650.jpg; Insects_1770.jpg
+7195,train,2,Fresh Leaf | Insect Hole,2,0.6245,0.6245,0,Fresh Leaf_734.jpg; Insects_1824.jpg
+7199,train,3,Fresh Leaf | Insect Hole,2,0.6795,0.6157,0,Fresh Leaf_738.jpg; Fresh Leaf_803.jpg; Insects_2241.jpg
+7231,train,2,Fresh Leaf | Insect Hole,2,0.5999,0.5999,0,Fresh Leaf_77.jpg; Insects_1841.jpg
+7305,train,5,Fresh Leaf | Insect Hole,2,0.7396,0.5998,0,Fresh Leaf_852.jpg; Fresh Leaf_854.jpg; Fresh Leaf_857.jpg; Insects_1689.jpg; Insects_2158.jpg
+7312,train,2,Fresh Leaf | Insect Hole,2,0.7018,0.7018,0,Fresh Leaf_861.jpg; Insects_1696.jpg
+7488,train,2,Fresh Leaf | Insect Hole,2,0.777,0.777,0,Fresh Leaf_2660.JPG; Insects_1020.JPG
+7560,train,2,Black Spot | Insect Hole,2,0.4785,0.4785,0,Black Spot_1717.jpg; Insects_1087.JPG
+7567,train,2,Black Spot | Insect Hole,2,0.865,0.865,0,Black Spot_2497.jpg; Insects_1093.JPG
+7597,valid,2,Fresh Leaf | Insect Hole,2,0.8505,0.8505,0,Fresh Leaf_39.JPG; Insects_1120.JPG
+7633,train,3,Black Spot | Insect Hole,2,0.7015,0.6504,0,Black Spot_2244.jpg; Insects_1153.JPG; Insects_1423.JPG
+7641,train,2,Fresh Leaf | Insect Hole,2,0.8669,0.8669,0,Fresh Leaf_3037.JPG; Insects_1160.JPG
+7693,valid,2,Fresh Leaf | Insect Hole,2,0.9098,0.9098,1,Fresh Leaf_2599.JPG; Insects_1208.JPG
+7773,train,2,Fresh Leaf | Insect Hole,2,0.8144,0.8144,0,Fresh Leaf_3118.JPG; Insects_1287.JPG
+7797,train,2,Black Spot | Insect Hole,2,0.6036,0.6036,0,Black Spot_1891.JPG; Insects_1310.JPG
+7804,train,2,Fresh Leaf | Insect Hole,2,0.5308,0.5308,0,Fresh Leaf_652.jpg; Insects_1317.JPG
+7816,train,2,Fresh Leaf | Insect Hole,2,0.8769,0.8769,0,Fresh Leaf_2563.JPG; Insects_1329.JPG
+7843,valid,2,Fresh Leaf | Insect Hole,2,0.4674,0.4674,0,Fresh Leaf_323.jpg; Insects_1354.JPG
+7852,train,2,Black Spot | Insect Hole,2,0.8828,0.8828,0,Black Spot_2413.jpg; Insects_1363.JPG
+7897,train,2,Black Spot | Insect Hole,2,0.739,0.739,0,Black Spot_2297.jpg; Insects_1405.JPG
+8061,train,2,Fresh Leaf | Insect Hole,2,0.8957,0.8957,0,Fresh Leaf_18.JPG; Insects_1593.JPG

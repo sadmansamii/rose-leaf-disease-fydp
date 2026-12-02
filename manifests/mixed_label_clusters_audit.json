@@ -1,0 +1,1539 @@
+{
+  "summary": {
+    "canonical_mixed_label_clusters": 105,
+    "canonical_mixed_label_images": 352,
+    "pct_of_canonical_images": 2.85,
+    "clusters_by_split": {
+      "valid": 11,
+      "test": 13,
+      "train": 81
+    },
+    "images_by_split": {
+      "valid": 40,
+      "test": 37,
+      "train": 275
+    }
+  },
+  "clusters": [
+    {
+      "cluster_id": 5,
+      "split": "valid",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1002.jpg",
+        "Fresh Leaf_621.jpg"
+      ]
+    },
+    {
+      "cluster_id": 31,
+      "split": "test",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_1027.jpg",
+        "Insects_2025.jpg"
+      ]
+    },
+    {
+      "cluster_id": 36,
+      "split": "train",
+      "size": 5,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 1,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Black Spot_1031.jpg",
+        "Black Spot_1044.jpg",
+        "Fresh Leaf_389.jpg",
+        "Insects_2006.jpg",
+        "Insects_2079.jpg"
+      ]
+    },
+    {
+      "cluster_id": 154,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1141.jpg",
+        "Fresh Leaf_536.jpg"
+      ]
+    },
+    {
+      "cluster_id": 322,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1303.JPG",
+        "Fresh Leaf_3042.JPG"
+      ]
+    },
+    {
+      "cluster_id": 323,
+      "split": "test",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1304.JPG",
+        "Fresh Leaf_3098.JPG"
+      ]
+    },
+    {
+      "cluster_id": 332,
+      "split": "test",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1312.JPG",
+        "Fresh Leaf_2570.JPG"
+      ]
+    },
+    {
+      "cluster_id": 522,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Black Spot_1487.JPG",
+        "Fresh Leaf_3102.JPG",
+        "Fresh Leaf_3188.JPG"
+      ]
+    },
+    {
+      "cluster_id": 524,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1489.JPG",
+        "Black Spot_464.jpg",
+        "Fresh Leaf_60.jpg"
+      ]
+    },
+    {
+      "cluster_id": 567,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Downy Mildew": 1
+      },
+      "filenames": [
+        "Black Spot_1527.JPG",
+        "Downy_Mildew_877.jpg"
+      ]
+    },
+    {
+      "cluster_id": 753,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1695.JPG",
+        "Fresh Leaf_2384.JPG"
+      ]
+    },
+    {
+      "cluster_id": 905,
+      "split": "test",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1838.JPG",
+        "Fresh Leaf_3136.JPG"
+      ]
+    },
+    {
+      "cluster_id": 991,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_192.jpg",
+        "Fresh Leaf_365.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1037,
+      "split": "test",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Black Spot_1963.JPG",
+        "Fresh Leaf_535.jpg",
+        "Fresh Leaf_605.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1049,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_1975.JPG",
+        "Fresh Leaf_3152.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1082,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2006.jpg",
+        "Fresh Leaf_3275.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1110,
+      "split": "train",
+      "size": 9,
+      "label_counts": {
+        "Black Spot": 5,
+        "Fresh Leaf": 3,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_2031.JPG",
+        "Black Spot_2109.jpg",
+        "Black Spot_2206.jpg",
+        "Black Spot_263.jpg",
+        "Black Spot_909.jpg",
+        "Fresh Leaf_458.jpg",
+        "Fresh Leaf_624.jpg",
+        "Fresh Leaf_686.jpg",
+        "Insects_2152.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1140,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Black Spot_2065.jpg",
+        "Fresh Leaf_168.jpg",
+        "Fresh Leaf_192.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1142,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Black Spot_2067.jpg",
+        "Fresh Leaf_754.jpg",
+        "Fresh Leaf_767.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1149,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2073.JPG",
+        "Fresh Leaf_2593.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1150,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_2074.JPG",
+        "Insects_1712.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1171,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2096.jpg",
+        "Black Spot_2422.jpg",
+        "Fresh Leaf_669.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1195,
+      "split": "valid",
+      "size": 6,
+      "label_counts": {
+        "Black Spot": 4,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Black Spot_2118.jpg",
+        "Black Spot_2209.jpg",
+        "Black Spot_2272.jpg",
+        "Black Spot_2346.jpg",
+        "Insects_1985.jpg",
+        "Insects_2116.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1205,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2127.jpg",
+        "Fresh Leaf_3159.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1219,
+      "split": "train",
+      "size": 11,
+      "label_counts": {
+        "Black Spot": 3,
+        "Fresh Leaf": 5,
+        "Insect Hole": 3
+      },
+      "filenames": [
+        "Black Spot_2141.jpg",
+        "Black Spot_2291.jpg",
+        "Black Spot_264.jpg",
+        "Fresh Leaf_527.jpg",
+        "Fresh Leaf_616.jpg",
+        "Fresh Leaf_775.jpg",
+        "Fresh Leaf_779.jpg",
+        "Fresh Leaf_840.jpg",
+        "Insects_1939.jpg",
+        "Insects_2149.jpg",
+        "Insects_2157.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1224,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2146.jpg",
+        "Fresh Leaf_3264.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1236,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2157.jpg",
+        "Fresh Leaf_1080.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1251,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_2173.jpg",
+        "Insects_1008.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1252,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2174.jpg",
+        "Black Spot_2341.jpg",
+        "Fresh Leaf_522.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1263,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2184.jpg",
+        "Fresh Leaf_43.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1317,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2239.jpg",
+        "Fresh Leaf_1100.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1332,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2254.jpg",
+        "Fresh Leaf_3299.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1353,
+      "split": "valid",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2275.jpg",
+        "Fresh Leaf_720.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1490,
+      "split": "valid",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2423.jpg",
+        "Fresh Leaf_2994.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1523,
+      "split": "train",
+      "size": 5,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 4
+      },
+      "filenames": [
+        "Black Spot_2460.jpg",
+        "Fresh Leaf_127.jpg",
+        "Fresh Leaf_132.jpg",
+        "Fresh Leaf_416.jpg",
+        "Fresh Leaf_430.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1535,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_2472.jpg",
+        "Fresh Leaf_2625.JPG"
+      ]
+    },
+    {
+      "cluster_id": 1728,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_266.jpg",
+        "Fresh Leaf_459.jpg",
+        "Insects_2090.jpg"
+      ]
+    },
+    {
+      "cluster_id": 1942,
+      "split": "test",
+      "size": 5,
+      "label_counts": {
+        "Black Spot": 3,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Black Spot_286.jpg",
+        "Black Spot_939.jpg",
+        "Black Spot_999.jpg",
+        "Fresh Leaf_277.jpg",
+        "Fresh Leaf_534.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2086,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Black Spot_3001.jpg",
+        "Fresh Leaf_2024.jpg",
+        "Fresh Leaf_2073.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2167,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_371.jpg",
+        "Fresh Leaf_230.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2180,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_384.jpg",
+        "Insects_1795.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2407,
+      "split": "train",
+      "size": 4,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Black Spot_593.jpg",
+        "Black Spot_883.jpg",
+        "Fresh Leaf_594.jpg",
+        "Fresh Leaf_683.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2412,
+      "split": "train",
+      "size": 7,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 4,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_293.jpg",
+        "Black Spot_598.jpg",
+        "Fresh Leaf_115.jpg",
+        "Fresh Leaf_254.jpg",
+        "Fresh Leaf_632.jpg",
+        "Fresh Leaf_649.jpg",
+        "Insects_1760.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2419,
+      "split": "valid",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_604.jpg",
+        "Fresh Leaf_800.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2463,
+      "split": "train",
+      "size": 4,
+      "label_counts": {
+        "Black Spot": 3,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_644.jpg",
+        "Black Spot_649.jpg",
+        "Black Spot_658.jpg",
+        "Insects_2115.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2539,
+      "split": "train",
+      "size": 4,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Black Spot_714.jpg",
+        "Black Spot_918.jpg",
+        "Fresh Leaf_149.jpg",
+        "Fresh Leaf_487.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2540,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_715.jpg",
+        "Fresh Leaf_171.jpg",
+        "Insects_2120.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2571,
+      "split": "train",
+      "size": 4,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 2,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_744.jpg",
+        "Fresh Leaf_833.jpg",
+        "Fresh Leaf_837.jpg",
+        "Insects_2129.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2608,
+      "split": "train",
+      "size": 4,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_462.jpg",
+        "Black Spot_778.jpg",
+        "Fresh Leaf_242.jpg",
+        "Insects_1787.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2625,
+      "split": "test",
+      "size": 6,
+      "label_counts": {
+        "Black Spot": 2,
+        "Fresh Leaf": 4
+      },
+      "filenames": [
+        "Black Spot_793.jpg",
+        "Black Spot_920.jpg",
+        "Fresh Leaf_225.jpg",
+        "Fresh Leaf_234.jpg",
+        "Fresh Leaf_489.jpg",
+        "Fresh Leaf_725.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2656,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_824.jpg",
+        "Fresh Leaf_281.jpg",
+        "Insects_1694.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2689,
+      "split": "test",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_855.jpg",
+        "Insects_1835.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2711,
+      "split": "train",
+      "size": 13,
+      "label_counts": {
+        "Black Spot": 5,
+        "Fresh Leaf": 5,
+        "Insect Hole": 3
+      },
+      "filenames": [
+        "Black Spot_599.jpg",
+        "Black Spot_829.jpg",
+        "Black Spot_876.jpg",
+        "Black Spot_987.jpg",
+        "Black Spot_992.jpg",
+        "Fresh Leaf_259.jpg",
+        "Fresh Leaf_268.jpg",
+        "Fresh Leaf_804.jpg",
+        "Fresh Leaf_81.jpg",
+        "Fresh Leaf_813.jpg",
+        "Insects_1698.jpg",
+        "Insects_1748.jpg",
+        "Insects_1994.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2718,
+      "split": "train",
+      "size": 8,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 5,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Black Spot_884.jpg",
+        "Fresh Leaf_258.jpg",
+        "Fresh Leaf_369.jpg",
+        "Fresh Leaf_658.jpg",
+        "Fresh Leaf_799.jpg",
+        "Fresh Leaf_816.jpg",
+        "Insects_1747.jpg",
+        "Insects_2217.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2721,
+      "split": "train",
+      "size": 6,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 5
+      },
+      "filenames": [
+        "Black Spot_887.jpg",
+        "Fresh Leaf_276.jpg",
+        "Fresh Leaf_403.jpg",
+        "Fresh Leaf_469.jpg",
+        "Fresh Leaf_666.jpg",
+        "Fresh Leaf_692.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2723,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_889.jpg",
+        "Insects_2070.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2730,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Black Spot_895.jpg",
+        "Fresh Leaf_497.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2777,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_942.jpg",
+        "Insects_1908.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2826,
+      "split": "train",
+      "size": 9,
+      "label_counts": {
+        "Black Spot": 3,
+        "Fresh Leaf": 3,
+        "Insect Hole": 3
+      },
+      "filenames": [
+        "Black Spot_822.jpg",
+        "Black Spot_985.jpg",
+        "Black Spot_994.jpg",
+        "Fresh Leaf_452.jpg",
+        "Fresh Leaf_626.jpg",
+        "Fresh Leaf_834.jpg",
+        "Insects_1627.jpg",
+        "Insects_1849.jpg",
+        "Insects_2031.jpg"
+      ]
+    },
+    {
+      "cluster_id": 2838,
+      "split": "test",
+      "size": 2,
+      "label_counts": {
+        "Downy Mildew": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Downy_Mildew_1004.jpg",
+        "Fresh Leaf_2264.jpg"
+      ]
+    },
+    {
+      "cluster_id": 3115,
+      "split": "test",
+      "size": 2,
+      "label_counts": {
+        "Downy Mildew": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Downy_Mildew_266.jpg",
+        "Fresh Leaf_1854.jpg"
+      ]
+    },
+    {
+      "cluster_id": 3338,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Downy Mildew": 1,
+        "Fresh Leaf": 1
+      },
+      "filenames": [
+        "Downy_Mildew_47.jpg",
+        "Fresh Leaf_2295.jpg"
+      ]
+    },
+    {
+      "cluster_id": 3478,
+      "split": "test",
+      "size": 4,
+      "label_counts": {
+        "Downy Mildew": 2,
+        "Fresh Leaf": 2
+      },
+      "filenames": [
+        "Downy_Mildew_596.jpg",
+        "Downy_Mildew_652.jpg",
+        "Fresh Leaf_1946.jpg",
+        "Fresh Leaf_2023.jpg"
+      ]
+    },
+    {
+      "cluster_id": 3600,
+      "split": "train",
+      "size": 5,
+      "label_counts": {
+        "Downy Mildew": 1,
+        "Fresh Leaf": 4
+      },
+      "filenames": [
+        "Downy_Mildew_708.jpg",
+        "Fresh Leaf_1919.jpg",
+        "Fresh Leaf_1992.jpg",
+        "Fresh Leaf_2236.jpg",
+        "Fresh Leaf_2306.jpg"
+      ]
+    },
+    {
+      "cluster_id": 4437,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Fresh Leaf": 2,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_1502.JPG",
+        "Fresh Leaf_3165.JPG",
+        "Insects_1179.JPG"
+      ]
+    },
+    {
+      "cluster_id": 4552,
+      "split": "train",
+      "size": 7,
+      "label_counts": {
+        "Fresh Leaf": 5,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Fresh Leaf_161.jpg",
+        "Fresh Leaf_2940.JPG",
+        "Fresh Leaf_2989.JPG",
+        "Fresh Leaf_3068.JPG",
+        "Fresh Leaf_3213.JPG",
+        "Insects_1267.JPG",
+        "Insects_1320.JPG"
+      ]
+    },
+    {
+      "cluster_id": 4669,
+      "split": "train",
+      "size": 5,
+      "label_counts": {
+        "Downy Mildew": 1,
+        "Fresh Leaf": 4
+      },
+      "filenames": [
+        "Downy_Mildew_127.jpg",
+        "Fresh Leaf_1719.jpg",
+        "Fresh Leaf_2173.jpg",
+        "Fresh Leaf_2176.jpg",
+        "Fresh Leaf_2217.jpg"
+      ]
+    },
+    {
+      "cluster_id": 4836,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_1875.jpg",
+        "Insects_366.jpg"
+      ]
+    },
+    {
+      "cluster_id": 5585,
+      "split": "train",
+      "size": 6,
+      "label_counts": {
+        "Fresh Leaf": 4,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Fresh Leaf_2587.JPG",
+        "Fresh Leaf_2663.JPG",
+        "Fresh Leaf_3117.JPG",
+        "Fresh Leaf_5.JPG",
+        "Insects_1029.JPG",
+        "Insects_1453.JPG"
+      ]
+    },
+    {
+      "cluster_id": 5694,
+      "split": "train",
+      "size": 4,
+      "label_counts": {
+        "Fresh Leaf": 3,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_2696.JPG",
+        "Fresh Leaf_2995.JPG",
+        "Fresh Leaf_3271.JPG",
+        "Insects_1600.JPG"
+      ]
+    },
+    {
+      "cluster_id": 5784,
+      "split": "train",
+      "size": 7,
+      "label_counts": {
+        "Black Spot": 1,
+        "Fresh Leaf": 5,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_881.jpg",
+        "Fresh Leaf_278.jpg",
+        "Fresh Leaf_282.jpg",
+        "Fresh Leaf_397.jpg",
+        "Fresh Leaf_637.jpg",
+        "Fresh Leaf_655.jpg",
+        "Insects_2074.jpg"
+      ]
+    },
+    {
+      "cluster_id": 5925,
+      "split": "train",
+      "size": 8,
+      "label_counts": {
+        "Fresh Leaf": 5,
+        "Insect Hole": 3
+      },
+      "filenames": [
+        "Fresh Leaf_116.jpg",
+        "Fresh Leaf_291.jpg",
+        "Fresh Leaf_553.jpg",
+        "Fresh Leaf_672.jpg",
+        "Fresh Leaf_681.jpg",
+        "Insects_2015.jpg",
+        "Insects_2092.jpg",
+        "Insects_2250.jpg"
+      ]
+    },
+    {
+      "cluster_id": 5958,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Fresh Leaf": 2,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_2941.JPG",
+        "Fresh Leaf_2949.JPG",
+        "Insects_1619.JPG"
+      ]
+    },
+    {
+      "cluster_id": 5960,
+      "split": "valid",
+      "size": 12,
+      "label_counts": {
+        "Fresh Leaf": 10,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Fresh Leaf_2691.JPG",
+        "Fresh Leaf_2943.JPG",
+        "Fresh Leaf_2944.JPG",
+        "Fresh Leaf_2954.JPG",
+        "Fresh Leaf_2959.JPG",
+        "Fresh Leaf_2960.JPG",
+        "Fresh Leaf_3051.JPG",
+        "Fresh Leaf_3078.JPG",
+        "Fresh Leaf_3151.JPG",
+        "Fresh Leaf_3295.JPG",
+        "Insects_1108.JPG",
+        "Insects_1333.JPG"
+      ]
+    },
+    {
+      "cluster_id": 6615,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_359.jpg",
+        "Insects_2247.jpg"
+      ]
+    },
+    {
+      "cluster_id": 6875,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_391.jpg",
+        "Insects_2036.jpg"
+      ]
+    },
+    {
+      "cluster_id": 6886,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Fresh Leaf": 2,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_401.jpg",
+        "Fresh Leaf_690.jpg",
+        "Insects_1846.jpg"
+      ]
+    },
+    {
+      "cluster_id": 6889,
+      "split": "test",
+      "size": 3,
+      "label_counts": {
+        "Fresh Leaf": 2,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_405.jpg",
+        "Fresh Leaf_414.jpg",
+        "Insects_1940.jpg"
+      ]
+    },
+    {
+      "cluster_id": 6919,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_437.jpg",
+        "Insects_1265.JPG"
+      ]
+    },
+    {
+      "cluster_id": 6931,
+      "split": "test",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_450.jpg",
+        "Insects_2084.jpg"
+      ]
+    },
+    {
+      "cluster_id": 6936,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_456.jpg",
+        "Insects_2095.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7051,
+      "split": "valid",
+      "size": 6,
+      "label_counts": {
+        "Fresh Leaf": 5,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_112.jpg",
+        "Fresh Leaf_457.jpg",
+        "Fresh Leaf_579.jpg",
+        "Fresh Leaf_668.jpg",
+        "Fresh Leaf_739.jpg",
+        "Insects_1672.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7076,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Fresh Leaf": 2,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_602.jpg",
+        "Fresh Leaf_625.jpg",
+        "Insects_1692.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7090,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Fresh Leaf_617.jpg",
+        "Insects_1697.jpg",
+        "Insects_2212.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7119,
+      "split": "valid",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_650.jpg",
+        "Insects_1770.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7195,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_734.jpg",
+        "Insects_1824.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7199,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Fresh Leaf": 2,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_738.jpg",
+        "Fresh Leaf_803.jpg",
+        "Insects_2241.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7231,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_77.jpg",
+        "Insects_1841.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7305,
+      "split": "train",
+      "size": 5,
+      "label_counts": {
+        "Fresh Leaf": 3,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Fresh Leaf_852.jpg",
+        "Fresh Leaf_854.jpg",
+        "Fresh Leaf_857.jpg",
+        "Insects_1689.jpg",
+        "Insects_2158.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7312,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_861.jpg",
+        "Insects_1696.jpg"
+      ]
+    },
+    {
+      "cluster_id": 7488,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_2660.JPG",
+        "Insects_1020.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7560,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_1717.jpg",
+        "Insects_1087.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7567,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_2497.jpg",
+        "Insects_1093.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7597,
+      "split": "valid",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_39.JPG",
+        "Insects_1120.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7633,
+      "split": "train",
+      "size": 3,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 2
+      },
+      "filenames": [
+        "Black Spot_2244.jpg",
+        "Insects_1153.JPG",
+        "Insects_1423.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7641,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_3037.JPG",
+        "Insects_1160.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7693,
+      "split": "valid",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_2599.JPG",
+        "Insects_1208.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7773,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_3118.JPG",
+        "Insects_1287.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7797,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_1891.JPG",
+        "Insects_1310.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7804,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_652.jpg",
+        "Insects_1317.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7816,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_2563.JPG",
+        "Insects_1329.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7843,
+      "split": "valid",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_323.jpg",
+        "Insects_1354.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7852,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_2413.jpg",
+        "Insects_1363.JPG"
+      ]
+    },
+    {
+      "cluster_id": 7897,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Black Spot": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Black Spot_2297.jpg",
+        "Insects_1405.JPG"
+      ]
+    },
+    {
+      "cluster_id": 8061,
+      "split": "train",
+      "size": 2,
+      "label_counts": {
+        "Fresh Leaf": 1,
+        "Insect Hole": 1
+      },
+      "filenames": [
+        "Fresh Leaf_18.JPG",
+        "Insects_1593.JPG"
+      ]
+    }
+  ]
+}

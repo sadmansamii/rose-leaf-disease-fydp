@@ -1,0 +1,57 @@
+{
+  "total_images": 284,
+  "camera_by_class": {
+    "Black Spot": {
+      "Xiaomi Civi 4 Pro": 12
+    },
+    "Downy Mildew": {
+      "Xiaomi Civi 4 Pro": 81,
+      "iPhone 14 Pro": 27
+    },
+    "Fresh Leaf": {
+      "Xiaomi Civi 4 Pro": 102,
+      "iPhone 14 Pro": 8
+    },
+    "Insect Hole": {
+      "Xiaomi Civi 4 Pro": 35
+    },
+    "Powdery Mildew": {
+      "Xiaomi Civi 4 Pro": 19
+    }
+  },
+  "camera_date_ranges": {
+    "Xiaomi Civi 4 Pro": [
+      "2026:03:30 12:21:44",
+      "2026:03:30 13:04:58",
+      249
+    ],
+    "iPhone 14 Pro": [
+      "2026:03:31 13:59:49",
+      "2026:03:31 14:09:07",
+      35
+    ]
+  },
+  "gps_count": 249,
+  "gps_lat_range": [
+    23.9,
+    23.9
+  ],
+  "gps_lon_range": [
+    90.3,
+    90.3
+  ],
+  "exposure_range_s": [
+    0.000357,
+    0.008696
+  ],
+  "iso_range": [
+    40,
+    80
+  ],
+  "focal_35mm_counts": {
+    "50": 229,
+    "25": 20,
+    "78": 35
+  },
+  "gps_anonymization_note": "Rounded to 0.1 degree (Dhaka Division) for site privacy protection."
+}

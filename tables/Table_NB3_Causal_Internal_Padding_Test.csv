@@ -1,0 +1,7 @@
+backbone,variant,n_conv_layers_reflect,full_test_acc_pct,leaf_corner00_energy,leaf_border_energy,leaf_insertion_auc,leaf_deletion_auc,white_canvas_corner00,white_canvas_border,gray_canvas_corner00,gray_canvas_border
+efficientnet_b3,internal_conv_zeros,0,96.92,0.1443,0.2764,0.8826,0.6414,0.751,0.8895,0.7812,0.8905
+efficientnet_b3,internal_conv_reflect_zeroshot,27,79.01,0.0111,0.1976,0.649,0.3028,0.0,0.0,0.0,0.0
+efficientnet_b3,internal_conv_reflect_finetuned,27,96.22,0.0124,0.2293,0.8659,0.5966,0.0,0.0,0.0,0.0
+resnet50,internal_conv_zeros,0,98.11,0.0045,0.1499,0.8284,0.6277,0.0128,0.1739,0.0235,0.2961
+resnet50,internal_conv_reflect_zeroshot,17,95.04,0.0084,0.1875,0.766,0.5126,0.0,0.0,0.0,0.0
+resnet50,internal_conv_reflect_finetuned,17,98.22,0.0063,0.1791,0.8625,0.5495,0.0,0.0,0.0,0.0

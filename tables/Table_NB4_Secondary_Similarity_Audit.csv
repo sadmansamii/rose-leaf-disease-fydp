@@ -1,0 +1,4 @@
+comparison,dhash_min_dH,dhash_p01_dH,dhash_median_dH,dhash_pairs_dH_eq_0,dhash_pairs_dH_le_2,dhash_pairs_dH_le_4,emb_max_cos,emb_p99_cos,emb_p95_cos,emb_median_cos,emb_n_cos_ge_095,emb_n_cos_ge_098,emb_n_query
+"Primary Test vs Train (1,853 vs 8,640)",0,2.0,9.0,3,44,213,0.99,0.9782,0.9647,0.9101,208,15,1853
+"Ext-284 vs Primary (284 vs 12,349)",5,7.0,17.0,0,0,0,0.9352,0.9212,0.9086,0.8457,0,0,284
+"Ext-C2 vs Primary (3,141 vs 12,349)",1,5.0,12.0,0,6,22,0.9467,0.9261,0.9121,0.8462,0,0,3141

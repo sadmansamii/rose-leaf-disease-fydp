@@ -1,0 +1,268 @@
+{
+  "run_id": "resnet50__pad_reflect__seed202",
+  "backbone": "resnet50",
+  "rotation_pad": "reflect",
+  "seed": 202,
+  "img_size": 224,
+  "total_params": 24560711,
+  "stage1_trainable_params": 1052679,
+  "stage2_trainable_params": 16017415,
+  "checkpoint_sha256": "bf4c8c6453afa9da9cc26d826b0d590c3e49e1455700ce9af2b453609d9e1c3a",
+  "checkpoint_size_mb": 94.0,
+  "best_val_loss": 0.05829,
+  "best_stage2_epoch": 4,
+  "total_epochs_run": 10,
+  "train_seconds": 472.6,
+  "T_star": 1.655576,
+  "latency": {},
+  "internal_test": {
+    "n": 1853,
+    "T_used": 1.655576,
+    "acc_7cls_pct": 98.003,
+    "balanced_acc_7cls_pct": 98.54,
+    "macro_precision": 0.9831,
+    "macro_recall": 0.9854,
+    "macro_f1_present": 0.9842,
+    "macro_f1_union": 0.9842,
+    "acc_subset_pct": 98.003,
+    "balanced_acc_subset_pct": 98.54,
+    "macro_f1_subset": 0.9842,
+    "macro_roc_auc": 0.99885,
+    "false_healthy_pct": 0.39,
+    "ece_before_pct": 1.1501,
+    "ece_after_pct": 0.6284,
+    "nll_before": 0.08754,
+    "nll_after": 0.06728,
+    "brier_before": 0.03172,
+    "brier_after": 0.03087,
+    "aurc_before": 0.00227,
+    "aurc_after": 0.00244,
+    "per_class": {
+      "Black Spot": {
+        "precision": 0.9751,
+        "recall": 0.9707,
+        "f1": 0.9729,
+        "specificity": 0.9922,
+        "support": 443
+      },
+      "Downy Mildew": {
+        "precision": 0.9817,
+        "recall": 0.9877,
+        "f1": 0.9847,
+        "specificity": 0.9982,
+        "support": 163
+      },
+      "Fresh Leaf": {
+        "precision": 0.9912,
+        "recall": 0.9808,
+        "f1": 0.9859,
+        "specificity": 0.9961,
+        "support": 572
+      },
+      "Insect Hole": {
+        "precision": 0.9341,
+        "recall": 0.9586,
+        "f1": 0.9462,
+        "specificity": 0.9887,
+        "support": 266
+      },
+      "Powdery Mildew": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "specificity": 1.0,
+        "support": 141
+      },
+      "Rose Mosaic": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "specificity": 1.0,
+        "support": 145
+      },
+      "Rose Rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "specificity": 1.0,
+        "support": 123
+      }
+    },
+    "abstention_8pts": [
+      {
+        "tau": 0.0,
+        "n_kept": 1853,
+        "coverage_pct": 100.0,
+        "selective_acc_pct": 98.0,
+        "selective_fh_pct": 0.39
+      },
+      {
+        "tau": 0.6,
+        "n_kept": 1830,
+        "coverage_pct": 98.76,
+        "selective_acc_pct": 98.69,
+        "selective_fh_pct": 0.32
+      },
+      {
+        "tau": 0.7,
+        "n_kept": 1818,
+        "coverage_pct": 98.11,
+        "selective_acc_pct": 98.68,
+        "selective_fh_pct": 0.32
+      },
+      {
+        "tau": 0.8,
+        "n_kept": 1801,
+        "coverage_pct": 97.19,
+        "selective_acc_pct": 99.0,
+        "selective_fh_pct": 0.24
+      },
+      {
+        "tau": 0.85,
+        "n_kept": 1793,
+        "coverage_pct": 96.76,
+        "selective_acc_pct": 99.05,
+        "selective_fh_pct": 0.24
+      },
+      {
+        "tau": 0.9,
+        "n_kept": 1772,
+        "coverage_pct": 95.63,
+        "selective_acc_pct": 99.15,
+        "selective_fh_pct": 0.16
+      },
+      {
+        "tau": 0.95,
+        "n_kept": 1725,
+        "coverage_pct": 93.09,
+        "selective_acc_pct": 99.36,
+        "selective_fh_pct": 0.08
+      },
+      {
+        "tau": 0.98,
+        "n_kept": 1647,
+        "coverage_pct": 88.88,
+        "selective_acc_pct": 99.7,
+        "selective_fh_pct": 0.0
+      }
+    ]
+  },
+  "external_ext284": {
+    "n": 284,
+    "T_used": 1.655576,
+    "acc_7cls_pct": 67.958,
+    "balanced_acc_7cls_pct": 49.707,
+    "macro_precision": 0.5425,
+    "macro_recall": 0.4971,
+    "macro_f1_present": 0.4693,
+    "macro_f1_union": 0.4693,
+    "acc_subset_pct": 67.958,
+    "balanced_acc_subset_pct": 49.707,
+    "macro_f1_subset": 0.4693,
+    "macro_roc_auc": 0.82739,
+    "false_healthy_pct": 9.77,
+    "ece_before_pct": 26.1334,
+    "ece_after_pct": 22.5787,
+    "nll_before": 2.57554,
+    "nll_after": 1.63724,
+    "brier_before": 0.5758,
+    "brier_after": 0.54408,
+    "aurc_before": 0.18123,
+    "aurc_after": 0.18021,
+    "per_class": {
+      "Black Spot": {
+        "precision": 0.0938,
+        "recall": 0.5,
+        "f1": 0.1579,
+        "specificity": 0.7868,
+        "support": 12
+      },
+      "Downy Mildew": {
+        "precision": 0.8333,
+        "recall": 0.6944,
+        "f1": 0.7576,
+        "specificity": 0.9148,
+        "support": 108
+      },
+      "Fresh Leaf": {
+        "precision": 0.8522,
+        "recall": 0.8909,
+        "f1": 0.8711,
+        "specificity": 0.9023,
+        "support": 110
+      },
+      "Insect Hole": {
+        "precision": 0.9333,
+        "recall": 0.4,
+        "f1": 0.56,
+        "specificity": 0.996,
+        "support": 35
+      },
+      "Powdery Mildew": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "specificity": 1.0,
+        "support": 19
+      }
+    },
+    "abstention_8pts": [
+      {
+        "tau": 0.0,
+        "n_kept": 284,
+        "coverage_pct": 100.0,
+        "selective_acc_pct": 67.96,
+        "selective_fh_pct": 9.77
+      },
+      {
+        "tau": 0.6,
+        "n_kept": 259,
+        "coverage_pct": 91.2,
+        "selective_acc_pct": 71.43,
+        "selective_fh_pct": 9.49
+      },
+      {
+        "tau": 0.7,
+        "n_kept": 241,
+        "coverage_pct": 84.86,
+        "selective_acc_pct": 73.86,
+        "selective_fh_pct": 10.42
+      },
+      {
+        "tau": 0.8,
+        "n_kept": 226,
+        "coverage_pct": 79.58,
+        "selective_acc_pct": 76.11,
+        "selective_fh_pct": 11.03
+      },
+      {
+        "tau": 0.85,
+        "n_kept": 217,
+        "coverage_pct": 76.41,
+        "selective_acc_pct": 75.58,
+        "selective_fh_pct": 11.28
+      },
+      {
+        "tau": 0.9,
+        "n_kept": 203,
+        "coverage_pct": 71.48,
+        "selective_acc_pct": 76.35,
+        "selective_fh_pct": 9.68
+      },
+      {
+        "tau": 0.95,
+        "n_kept": 182,
+        "coverage_pct": 64.08,
+        "selective_acc_pct": 77.47,
+        "selective_fh_pct": 10.71
+      },
+      {
+        "tau": 0.98,
+        "n_kept": 145,
+        "coverage_pct": 51.06,
+        "selective_acc_pct": 81.38,
+        "selective_fh_pct": 8.7
+      }
+    ]
+  }
+}

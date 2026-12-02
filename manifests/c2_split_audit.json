@@ -1,0 +1,25 @@
+{
+  "dataset_doi": "10.17632/c2hvz3t6t9.1",
+  "total_unique_leaves": 3141,
+  "phash_clusters": 3049,
+  "unseen_test_70pct": 2197,
+  "val_10pct": 315,
+  "adapt_pool_20pct": 629,
+  "min_adapt_test_phash_hamming": 4,
+  "primary_8jtfk9szbg_overlap": 0,
+  "per_class_unseen_test": {
+    "Black Spot": 641,
+    "Fresh Leaf": 958,
+    "Insect Hole": 598
+  },
+  "per_class_val": {
+    "Black Spot": 92,
+    "Fresh Leaf": 137,
+    "Insect Hole": 86
+  },
+  "per_class_adapt20": {
+    "Black Spot": 183,
+    "Fresh Leaf": 274,
+    "Insect Hole": 172
+  }
+}

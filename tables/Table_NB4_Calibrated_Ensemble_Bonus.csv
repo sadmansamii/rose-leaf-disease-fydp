@@ -1,0 +1,13 @@
+cohort,ensemble,acc_pct,bal_acc_pct,fh_pct,wilson_lo,wilson_hi
+Primary_Test_1853,Ensemble_Top3_Diverse (SwinT+ConvNeXtT+ResNet50),98.6,98.99,0.39,97.95,99.04
+Primary_Test_1853,Ensemble_All7_EqualWeight,98.43,98.79,0.62,97.76,98.91
+Primary_Test_1853,Ensemble_EdgeModern (MobNetV3L+ConvNeXtT),97.95,98.35,1.09,97.2,98.5
+Ext284_Outdoor,Ensemble_Top3_Diverse (SwinT+ConvNeXtT+ResNet50),65.14,48.93,7.47,59.43,70.45
+Ext284_Outdoor,Ensemble_All7_EqualWeight,63.73,45.09,10.34,57.99,69.11
+Ext284_Outdoor,Ensemble_EdgeModern (MobNetV3L+ConvNeXtT),64.08,40.82,14.94,58.35,69.44
+ExtC2_0pct_2197,Ensemble_Top3_Diverse (SwinT+ConvNeXtT+ResNet50),70.73,69.82,5.73,68.8,72.6
+ExtC2_0pct_2197,Ensemble_All7_EqualWeight,73.42,72.32,7.1,71.53,75.22
+ExtC2_0pct_2197,Ensemble_EdgeModern (MobNetV3L+ConvNeXtT),73.01,71.92,7.99,71.11,74.82
+ExtC2_20pct_2197,Ensemble_Top3_Diverse (SwinT+ConvNeXtT+ResNet50),90.71,89.77,5.08,89.43,91.86
+ExtC2_20pct_2197,Ensemble_All7_EqualWeight,90.94,89.92,5.17,89.67,92.07
+ExtC2_20pct_2197,Ensemble_EdgeModern (MobNetV3L+ConvNeXtT),90.49,89.46,5.41,89.19,91.64
